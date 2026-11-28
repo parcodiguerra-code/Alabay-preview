@@ -229499,5 +229499,28 @@
       "images/auto_14297_5.jpg"
     ],
     "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14298",
+    "sesso": "M",
+    "name": "VIDZHUN (ow. Parshukov)",
+    "allevatore": "M. PARSHUKOV",
+    "proprietario": "M. PARSHUKOV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2000-08-04",
+    "note": "",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "padre": "auto_1025",
+    "madre": "auto_13459",
+    "foto_list": [
+      "images/auto_14298.jpg",
+      "images/auto_14298_2.jpg",
+      "images/auto_14298_3.jpg",
+      "images/auto_14298_4.jpg",
+      "images/auto_14298_5.jpg"
+    ],
+    "lastModified": "2026-11-28"
   }
 ]
