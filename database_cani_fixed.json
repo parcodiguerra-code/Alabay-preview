@@ -215536,7 +215536,11 @@
     "colore": "WHITE",
     "padre": "dog1379",
     "madre": "auto_14295",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_13459.jpg",
+      "images/auto_13459_2.jpg",
+      "images/auto_13459_3.jpg"
+    ],
     "lastModified": "2026-11-28"
   },
   {
