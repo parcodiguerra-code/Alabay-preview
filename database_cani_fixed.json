@@ -20696,11 +20696,16 @@
     "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF R 0006475",
     "birth": "1994-02-05",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_0962",
     "madre": "auto_0963",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0961.jpg",
+      "images/auto_0961_2.jpg",
+      "images/auto_0961_3.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_0962",
