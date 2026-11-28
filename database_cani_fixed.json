@@ -229563,5 +229563,22 @@
       "images/auto_14300_2.jpg"
     ],
     "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14301",
+    "sesso": "F",
+    "name": "YAROSLAVL SENAT METEL",
+    "allevatore": "N. SMIRNOVA",
+    "proprietario": "S. ZHUKOV",
+    "paese": "RUSSIA",
+    "colore": "WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2327340",
+    "birth": "2007-12-16",
+    "note": "",
+    "padre": "auto_10552",
+    "madre": "auto_14292",
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   }
 ]
