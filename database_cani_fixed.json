@@ -53014,7 +53014,7 @@
   {
     "id": "auto_3350",
     "sesso": "M",
-    "name": "AZHDAR (LORBAS)",
+    "name": "LORBAS (AZHDAR)",
     "allevatore": "T. HABIBULIN",
     "proprietario": "T. HABIBULIN",
     "paese": "RUSSIA",
@@ -53025,7 +53025,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_2792",
     "madre": "auto_3351",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3350.jpg",
+      "images/auto_3350_2.jpg",
+      "images/auto_3350_3.jpg",
+      "images/auto_3350_4.jpg",
+      "images/auto_3350_5.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_3352",
