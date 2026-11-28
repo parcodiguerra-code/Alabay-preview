@@ -229614,5 +229614,24 @@
     "madre": "auto_14292",
     "foto_list": [],
     "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14304",
+    "sesso": "F",
+    "name": "AFEONA BUDUR",
+    "allevatore": "M. PARSHUKOV",
+    "proprietario": "A. KRISHTOPIN",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2004-09-29",
+    "note": "",
+    "padre": "auto_14293",
+    "madre": "auto_14294",
+    "foto_list": [
+      "images/auto_14304.jpg"
+    ],
+    "lastModified": "2026-11-28"
   }
 ]
