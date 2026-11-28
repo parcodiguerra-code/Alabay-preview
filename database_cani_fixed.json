@@ -514,7 +514,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 0014030",
     "birth": "1997-08-17",
-    "note": "[Creato automaticamente come padre]",
+    "note": "Preso dal Turkmenistan.",
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_0432",
     "madre": "auto_3048",
@@ -525,7 +525,8 @@
       "images/auto_0025_4.jpg",
       "images/auto_0025_5.jpg"
     ],
-    "lastModified": "2026-11-15"
+    "lastModified": "2026-11-28",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_0026",
