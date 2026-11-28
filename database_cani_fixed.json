@@ -20717,17 +20717,19 @@
     "id": "auto_0962",
     "sesso": "M",
     "name": "DEV (ow. Kononenko)",
-    "allevatore": "F. BOLKUNOVA",
-    "proprietario": "L. KONONENKO",
+    "allevatore": "T. MUKHAMEDOV",
+    "proprietario": "F. BOLKUNOVA - L. KONONENKO",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 0006460",
     "birth": "",
-    "note": "[Creato automaticamente come padre]",
+    "note": "Preso dal Turkmenistan.",
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0964",
     "madre": "auto_0965",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-28",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_0963",
