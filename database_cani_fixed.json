@@ -108349,7 +108349,7 @@
     "sesso": "M",
     "name": "P-BATYRKHAN IZ ALEKSANDROVOY SLOBODY",
     "allevatore": "V. MARKOV",
-    "proprietario": "V. MARKOV",
+    "proprietario": "V. MARKOV - S. POLETAEV",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1267952",
@@ -108358,7 +108358,8 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_2499",
     "madre": "auto_6810",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_6809",
@@ -229349,6 +229350,26 @@
     "padre": "",
     "madre": "",
     "foto_list": [],
+    "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14292",
+    "sesso": "F",
+    "name": "YAROSLAVL SENAT DABARA KASKANYA",
+    "allevatore": "AKINFIEV",
+    "proprietario": "N. SMIRNOVA",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2003-06-01",
+    "note": "",
+    "colore": "REDDISH WITH WHITE",
+    "padre": "dog1622",
+    "madre": "auto_7913",
+    "foto_list": [
+      "images/auto_14292.jpg",
+      "images/auto_14292_2.jpg"
+    ],
     "lastModified": "2026-11-28"
   }
 ]
