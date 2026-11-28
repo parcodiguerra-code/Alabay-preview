@@ -85571,7 +85571,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog0177",
     "madre": "auto_5346",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5381.jpg",
+      "images/auto_5381_2.jpg",
+      "images/auto_5381_3.jpg",
+      "images/auto_5381_4.jpg",
+      "images/auto_5381_5.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_5382",
