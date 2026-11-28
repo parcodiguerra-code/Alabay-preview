@@ -12020,7 +12020,7 @@
   {
     "id": "dog0728",
     "sesso": "M",
-    "name": "YUL BARS (ow. Smelov)",
+    "name": "YUL-BARS (ow. Smelov)",
     "allevatore": "KENNEL \"KRASNAYA ZVEZDA\"",
     "proprietario": "S. SMELOV",
     "paese": "RUSSIA",
@@ -12031,7 +12031,8 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0501",
     "madre": "auto_1084",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_0595",
@@ -107251,20 +107252,20 @@
   {
     "id": "auto_6742",
     "sesso": "M",
-    "name": "YUL BARS (ow. Barikov)",
+    "name": "YUL-BARS (ow. Barikov)",
     "allevatore": "",
     "proprietario": "V. BARIKOV",
-    "paese": "TURKMENISTAN",
-    "tipo": "PUREBRED TURKMEN ALABAY",
-    "pedigree": "",
+    "paese": "KYRGYZSTAN",
+    "tipo": "KYRGYZ DOBOT",
+    "pedigree": "RKF R 0000546",
     "birth": "",
-    "note": "Importato dal Turkmenistan.",
+    "note": "Preso dal Kirghizistan.",
     "colore": "FAWN WITH WHITE",
     "padre": "",
     "madre": "",
     "foto_list": [],
-    "note_en": "Imported from Turkmenistan.",
-    "lastModified": "2026-10-12"
+    "note_en": "Taken from Kyrgyzistan.",
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_6743",
@@ -107291,14 +107292,15 @@
     "allevatore": "ELTSEV",
     "proprietario": "S. SEMERIKOV",
     "paese": "RUSSIA",
-    "tipo": "PUREBRED TURKMEN ALABAY",
+    "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
     "birth": "",
     "note": "",
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_6742",
     "madre": "auto_6743",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_6745",
