@@ -16775,7 +16775,12 @@
     "colore": "GREY",
     "padre": "auto_1183",
     "madre": "auto_0802",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0800.jpg",
+      "images/auto_0800_2.jpg",
+      "images/auto_0800_3.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_0802",
