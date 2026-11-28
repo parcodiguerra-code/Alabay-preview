@@ -229522,5 +229522,42 @@
       "images/auto_14298_5.jpg"
     ],
     "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14299",
+    "sesso": "F",
+    "name": "AFI-KAYDAR ZHANYM",
+    "allevatore": "A. KRISHTOPIN",
+    "proprietario": "A. KRISHTOPIN",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2001-02-17",
+    "note": "",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "padre": "auto_0956",
+    "madre": "dog1288",
+    "foto_list": [],
+    "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14300",
+    "sesso": "F",
+    "name": "AFI-KAYDAR PURGA",
+    "allevatore": "A. KRISHTOPIN",
+    "proprietario": "M. PARSHUKOV",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2003-10-28",
+    "note": "",
+    "padre": "auto_7525",
+    "madre": "auto_14299",
+    "foto_list": [
+      "images/auto_14300.jpg",
+      "images/auto_14300_2.jpg"
+    ],
+    "lastModified": "2026-11-28"
   }
 ]
