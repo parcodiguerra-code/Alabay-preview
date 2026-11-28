@@ -215541,18 +215541,19 @@
   {
     "id": "auto_13460",
     "sesso": "F",
-    "name": "VAIGYUL (RKF 1132657)",
-    "allevatore": "",
-    "proprietario": "",
+    "name": "VAIGYUL (ow. Parshukov)",
+    "allevatore": "M. PARSHUKOV",
+    "proprietario": "M. PARSHUKOV",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1132657",
-    "birth": "",
+    "birth": "2000-08-04",
     "note": "",
-    "colore": "",
+    "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_1025",
     "madre": "auto_13459",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_13461",
@@ -229386,6 +229387,40 @@
       "images/auto_14292.jpg",
       "images/auto_14292_2.jpg"
     ],
+    "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14293",
+    "sesso": "M",
+    "name": "ELBARS (ow. Krishtopin)",
+    "allevatore": "SERPENEV",
+    "proprietario": "A. KRISHTOPIN",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "padre": "auto_0956",
+    "madre": "auto_8714",
+    "foto_list": [],
+    "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14294",
+    "sesso": "F",
+    "name": "VAHRAT (ow. Parshukov)",
+    "allevatore": "M. PARSHUKOV",
+    "proprietario": "M. PARSHUKOV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1132658",
+    "birth": "2000-08-04",
+    "note": "",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "padre": "auto_1025",
+    "madre": "auto_13459",
+    "foto_list": [],
     "lastModified": "2026-11-28"
   }
 ]
