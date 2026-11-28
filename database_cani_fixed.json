@@ -229468,5 +229468,28 @@
     "madre": "",
     "foto_list": [],
     "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14297",
+    "sesso": "M",
+    "name": "AFEONA ARSTAN",
+    "allevatore": "M. PARSHUKOV",
+    "proprietario": "M. PARSHUKOV",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2002-09-30",
+    "note": "",
+    "padre": "auto_0956",
+    "madre": "auto_14294",
+    "foto_list": [
+      "images/auto_14297.jpg",
+      "images/auto_14297_2.jpg",
+      "images/auto_14297_3.jpg",
+      "images/auto_14297_4.jpg",
+      "images/auto_14297_5.jpg"
+    ],
+    "lastModified": "2026-11-28"
   }
 ]
