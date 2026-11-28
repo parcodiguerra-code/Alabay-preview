@@ -20584,7 +20584,11 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_0957",
     "madre": "auto_0961",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0956.jpg",
+      "images/auto_0956_2.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "dog1290",
