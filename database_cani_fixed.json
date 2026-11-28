@@ -138772,18 +138772,22 @@
   {
     "id": "auto_8715",
     "sesso": "F",
-    "name": "ENYSH (ow. Serpenev)",
+    "name": "ENYSH (ow. Krishtopin)",
     "allevatore": "SERPENEV",
     "proprietario": "SERPENEV - A. KRISHTOPIN",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1245405",
-    "birth": "",
+    "birth": "2001-09-03",
     "note": "",
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_0956",
     "madre": "auto_8714",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8715.jpg",
+      "images/auto_8715_2.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_8716",
