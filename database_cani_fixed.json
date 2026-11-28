@@ -20868,11 +20868,17 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 0007551",
     "birth": "1989-03-11",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "WHITE WITH BROWN",
     "padre": "auto_0003",
     "madre": "auto_2191",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0971.jpg",
+      "images/auto_0971_2.jpg",
+      "images/auto_0971_3.jpg",
+      "images/auto_0971_4.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_0973",
@@ -34698,11 +34704,16 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0003",
     "madre": "auto_2191",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2200.jpg",
+      "images/auto_2200_2.jpg",
+      "images/auto_2200_3.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_2201",
