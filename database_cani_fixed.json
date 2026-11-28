@@ -229580,5 +229580,39 @@
     "madre": "auto_14292",
     "foto_list": [],
     "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14302",
+    "sesso": "M",
+    "name": "YAROSLAVL SENAT OYAZ-TAHIR",
+    "allevatore": "N. SMIRNOVA",
+    "proprietario": "O. ERMURATIEVA",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2009-10-23",
+    "note": "",
+    "padre": "dog1624",
+    "madre": "auto_14292",
+    "foto_list": [],
+    "lastModified": "2026-11-28"
+  },
+  {
+    "id": "auto_14303",
+    "sesso": "M",
+    "name": "YAROSLAVL SENAT ORTASH-TAMERLAN",
+    "allevatore": "N. SMIRNOVA",
+    "proprietario": "N. SMIRNOVA",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2009-10-23",
+    "note": "",
+    "padre": "dog1624",
+    "madre": "auto_14292",
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   }
 ]
