@@ -42924,7 +42924,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0661",
     "madre": "auto_2726",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2727.jpg",
+      "images/auto_2727_2.jpg",
+      "images/auto_2727_3.jpg",
+      "images/auto_2727_4.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_2728",
