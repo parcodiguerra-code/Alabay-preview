@@ -20764,18 +20764,19 @@
   {
     "id": "auto_0965",
     "sesso": "F",
-    "name": "AYKA (ow. Ayzenberg)",
+    "name": "AYKA (br. Mukhamedov)",
     "allevatore": "T. MUKHAMEDOV",
-    "proprietario": "L. KONONENKO - V. AYZENBERG",
+    "proprietario": "T. MUKHAMEDOV - L. KONONENKO - V. AYZENBERG",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0967",
     "madre": "auto_0968",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "auto_0966",
