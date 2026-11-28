@@ -22449,7 +22449,14 @@
     "colore": "REDDISH",
     "padre": "auto_0957",
     "madre": "auto_0961",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1038.jpg",
+      "images/auto_1038_2.jpg",
+      "images/auto_1038_3.jpg",
+      "images/auto_1038_4.jpg",
+      "images/auto_1038_5.jpg"
+    ],
+    "lastModified": "2026-11-28"
   },
   {
     "id": "dog1401",
