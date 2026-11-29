@@ -34946,7 +34946,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "",
-    "note": "",
+    "note": "Presa dal Turkmenistan.",
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2214",
     "madre": "auto_14289",
@@ -34955,7 +34955,12 @@
       "images/auto_2213_2.jpg",
       "images/auto_2213_3.jpg"
     ],
-    "lastModified": "2026-11-29"
+    "lastModified": "2026-11-29",
+    "verifica": {
+      "data": "2026-11-29",
+      "note": ""
+    },
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_2214",
