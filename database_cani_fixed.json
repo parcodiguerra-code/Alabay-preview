@@ -8321,9 +8321,10 @@
     "padre": "auto_0188",
     "madre": "dog0487",
     "foto_list": [
-      "images/auto_0401.jpg"
+      "images/auto_0401.jpg",
+      "images/auto_0401_2.jpg"
     ],
-    "lastModified": "2026-10-28"
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_0402",
