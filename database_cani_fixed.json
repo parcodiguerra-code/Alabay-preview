@@ -4216,7 +4216,14 @@
     "colore": "WHITE WITH BROWN",
     "padre": "auto_0122",
     "madre": "auto_0123",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0191.jpg",
+      "images/auto_0191_2.jpg",
+      "images/auto_0191_3.jpg",
+      "images/auto_0191_4.jpg",
+      "images/auto_0191_5.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_0192",
