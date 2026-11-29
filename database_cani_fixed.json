@@ -118927,7 +118927,10 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog0175",
     "madre": "auto_0126",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7460.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_7461",
