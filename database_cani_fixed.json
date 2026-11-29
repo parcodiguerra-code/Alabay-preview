@@ -113489,7 +113489,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_7293",
     "madre": "auto_7265",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7117.jpg",
+      "images/auto_7117_2.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_7118",
