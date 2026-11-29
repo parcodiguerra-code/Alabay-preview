@@ -5299,7 +5299,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0245",
     "madre": "auto_0240",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0250.jpg",
+      "images/auto_0250_2.jpg",
+      "images/auto_0250_3.jpg",
+      "images/auto_0250_4.jpg",
+      "images/auto_0250_5.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_0251",
