@@ -48592,7 +48592,14 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0742",
     "madre": "auto_2704",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3077.jpg",
+      "images/auto_3077_2.jpg",
+      "images/auto_3077_3.jpg",
+      "images/auto_3077_4.jpg",
+      "images/auto_3077_5.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_3078",
@@ -102189,7 +102196,10 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6422.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_6423",
