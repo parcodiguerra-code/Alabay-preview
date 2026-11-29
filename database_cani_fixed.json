@@ -8984,7 +8984,7 @@
     "pedigree": "",
     "birth": "",
     "note": "",
-    "colore": "WHITE",
+    "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0438",
     "madre": "auto_0439",
     "foto_list": [
@@ -9299,11 +9299,19 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 1107540 / UKU 000218/99",
     "birth": "1995-05-09",
-    "note": "[Creato automaticamente come padre]",
+    "note": "Preso dal Turkmenistan.",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0451",
     "madre": "auto_0452",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0449.jpg",
+      "images/auto_0449_2.jpg",
+      "images/auto_0449_3.jpg",
+      "images/auto_0449_4.jpg",
+      "images/auto_0449_5.jpg"
+    ],
+    "lastModified": "2026-11-29",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "dog0551",
@@ -34954,7 +34962,10 @@
     "colore": "REDDISH WITH WHITE AND BLACK",
     "padre": "auto_2363",
     "madre": "auto_2362",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2214.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_2215",
