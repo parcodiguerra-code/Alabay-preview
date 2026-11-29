@@ -5210,10 +5210,17 @@
     "pedigree": "LOI 01103977",
     "birth": "2001-01-12",
     "note": "",
-    "colore": "ORANGE WITH WHITE",
+    "colore": "REDDISH WITH WHITE",
     "padre": "auto_0245",
     "madre": "auto_0240",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0308.jpg",
+      "images/dog0308_2.jpg",
+      "images/dog0308_3.jpg",
+      "images/dog0308_4.jpg",
+      "images/dog0308_5.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_0247",
