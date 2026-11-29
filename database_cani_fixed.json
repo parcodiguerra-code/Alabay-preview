@@ -5403,8 +5403,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0423",
     "madre": "auto_0424",
-    "foto_list": [],
-    "lastModified": "2026-11-07"
+    "foto_list": [
+      "images/auto_0256.jpg",
+      "images/auto_0256_2.jpg",
+      "images/auto_0256_3.jpg",
+      "images/auto_0256_4.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_0257",
