@@ -25884,11 +25884,12 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 0001427",
     "birth": "",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "TIGER STRIPES WITH WHITE",
     "padre": "auto_1175",
     "madre": "auto_1176",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "dog1629",
