@@ -228214,8 +228214,10 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5885",
     "madre": "auto_4704",
-    "foto_list": [],
-    "lastModified": "2026-10-29"
+    "foto_list": [
+      "images/auto_14220.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_14221",
