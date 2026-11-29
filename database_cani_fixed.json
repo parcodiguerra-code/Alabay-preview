@@ -214664,7 +214664,11 @@
     "colore": "WHITE",
     "padre": "auto_13394",
     "madre": "auto_7564",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_13397.jpg",
+      "images/auto_13397_2.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_13398",
