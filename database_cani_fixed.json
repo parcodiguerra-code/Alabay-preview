@@ -34950,8 +34950,12 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2214",
     "madre": "auto_14289",
-    "foto_list": [],
-    "lastModified": "2026-11-26"
+    "foto_list": [
+      "images/auto_2213.jpg",
+      "images/auto_2213_2.jpg",
+      "images/auto_2213_3.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_2214",
@@ -42849,9 +42853,12 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2717",
     "madre": "auto_2718",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_2719.jpg",
+      "images/auto_2719_2.jpg"
+    ],
     "note_en": "Taken from Turkmenistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_2720",
