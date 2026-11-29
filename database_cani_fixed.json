@@ -75863,7 +75863,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4767",
     "madre": "auto_4411",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4780.jpg",
+      "images/auto_4780_2.jpg",
+      "images/auto_4780_3.jpg",
+      "images/auto_4780_4.jpg",
+      "images/auto_4780_5.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_4781",
