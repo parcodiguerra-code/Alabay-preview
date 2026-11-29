@@ -2894,11 +2894,18 @@
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "LOI 0587702",
     "birth": "2005-03-18",
-    "note": "[Creato automaticamente come padre]",
+    "note": "",
     "colore": "WHITE WITH ORANGE AND BLACK",
     "padre": "auto_0124",
     "madre": "dog0308",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0122.jpg",
+      "images/auto_0122_2.jpg",
+      "images/auto_0122_3.jpg",
+      "images/auto_0122_4.jpg",
+      "images/auto_0122_5.jpg"
+    ],
+    "lastModified": "2026-11-29"
   },
   {
     "id": "auto_0123",
