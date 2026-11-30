@@ -229871,5 +229871,22 @@
     "madre": "auto_0103",
     "foto_list": [],
     "lastModified": "2026-11-30"
+  },
+  {
+    "id": "auto_14308",
+    "sesso": "M",
+    "name": "DAN AKMENU GELE",
+    "allevatore": "A. DERUS",
+    "proprietario": "C. CIRNECO",
+    "paese": "LITHUANIA",
+    "tipo": "TURKMEN ALABAY",
+    "pedigree": "LSVK SO 1425/10",
+    "birth": "2010-11-01",
+    "note": "",
+    "colore": "WHITE WITH BLACK AND LIGHT FAWN",
+    "padre": "auto_0046",
+    "madre": "auto_0103",
+    "foto_list": [],
+    "lastModified": "2026-11-30"
   }
 ]
