@@ -15862,7 +15862,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0628",
     "madre": "auto_0759",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0504.jpg",
+      "images/auto_0504_2.jpg",
+      "images/auto_0504_3.jpg",
+      "images/auto_0504_4.jpg",
+      "images/auto_0504_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "dog0979",
