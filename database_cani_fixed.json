@@ -97236,7 +97236,7 @@
     "sesso": "F",
     "name": "RASHIDA DEL PARCO DI GUERRA",
     "allevatore": "KENNEL \"DEL PARCO DI GUERRA\"",
-    "proprietario": "KENNEL \"DEL PARCO DI GUERRA\"",
+    "proprietario": "",
     "paese": "ITALY",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "LOI 25156900",
@@ -97245,7 +97245,10 @@
     "colore": "WHITE",
     "padre": "auto_0380",
     "madre": "auto_0008",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6099.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_6100",
