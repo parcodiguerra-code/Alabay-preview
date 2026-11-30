@@ -4172,10 +4172,11 @@
     "pedigree": "LOI 0728838",
     "birth": "2006-10-20",
     "note": "",
-    "colore": "WHITE WITH BROWN",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_0122",
     "madre": "auto_0123",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0189",
