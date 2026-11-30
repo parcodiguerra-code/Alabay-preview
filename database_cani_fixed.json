@@ -208389,7 +208389,7 @@
     "sesso": "M",
     "name": "KABUL AKMENU GELE",
     "allevatore": "A. DERUS",
-    "proprietario": "O. GUIVAN",
+    "proprietario": "T. ISAK",
     "paese": "LITHUANIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "LSVK SO 1686/13",
@@ -208398,7 +208398,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_5396",
     "madre": "auto_0324",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12994.jpg",
+      "images/auto_12994_2.jpg",
+      "images/auto_12994_3.jpg",
+      "images/auto_12994_4.jpg",
+      "images/auto_12994_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_12995",
