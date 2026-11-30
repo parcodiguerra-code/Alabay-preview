@@ -34803,11 +34803,18 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "1989-03-11",
-    "note": "[Creato automaticamente come madre]",
-    "colore": "WHITE WITH BROWN",
+    "note": "",
+    "colore": "WHITE",
     "padre": "auto_0003",
     "madre": "auto_2191",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2197.jpg",
+      "images/auto_2197_2.jpg",
+      "images/auto_2197_3.jpg",
+      "images/auto_2197_4.jpg",
+      "images/auto_2197_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_2199",
