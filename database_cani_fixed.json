@@ -17209,8 +17209,14 @@
     "colore": "BLACK WITH REDDISH",
     "padre": "dog1052",
     "madre": "auto_0800",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/auto_0819.jpg",
+      "images/auto_0819_2.jpg",
+      "images/auto_0819_3.jpg",
+      "images/auto_0819_4.jpg",
+      "images/auto_0819_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0820",
