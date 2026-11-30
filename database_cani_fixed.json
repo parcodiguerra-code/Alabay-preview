@@ -7408,10 +7408,13 @@
     "pedigree": "LOI 149968",
     "birth": "2013-10-11",
     "note": "",
-    "colore": "WHITE WITH BLACK",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_0035",
     "madre": "auto_3414",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0354.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0355",
