@@ -26100,9 +26100,14 @@
     "colore": "REDDISH",
     "padre": "auto_14091",
     "madre": "auto_14092",
-    "foto_list": [],
+    "foto_list": [
+      "images/dog1636.jpg",
+      "images/dog1636_2.jpg",
+      "images/dog1636_3.jpg",
+      "images/dog1636_4.jpg"
+    ],
     "note_en": "Taken from Turkmenistan. Long-time enthusiasts of the breed claim that this male dog has blood of German Shepherd Dog (VEO - Vostochno Evropejskaya Ovcharka). At the Union Conference held in Ashgabat in 1990, Turkmen representatives led by A. Nuryagdiyev noted that this male dog has German Shepherd Dog ancestry.",
-    "lastModified": "2026-10-13"
+    "lastModified": "2026-11-30"
   },
   {
     "id": "dog1637",
