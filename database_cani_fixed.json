@@ -2850,7 +2850,14 @@
     "colore": "WHITE",
     "padre": "auto_0120",
     "madre": "auto_0121",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0119.jpg",
+      "images/auto_0119_2.jpg",
+      "images/auto_0119_3.jpg",
+      "images/auto_0119_4.jpg",
+      "images/auto_0119_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0120",
