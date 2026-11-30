@@ -38137,7 +38137,14 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "dog0647",
     "madre": "auto_2406",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2413.jpg",
+      "images/auto_2413_2.jpg",
+      "images/auto_2413_3.jpg",
+      "images/auto_2413_4.jpg",
+      "images/auto_2413_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_2414",
