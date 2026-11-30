@@ -22212,7 +22212,14 @@
     "colore": "WHITE",
     "padre": "auto_1028",
     "madre": "dog1376",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1379.jpg",
+      "images/dog1379_2.jpg",
+      "images/dog1379_3.jpg",
+      "images/dog1379_4.jpg",
+      "images/dog1379_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "dog1380",
