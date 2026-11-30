@@ -34737,10 +34737,17 @@
     "pedigree": "",
     "birth": "",
     "note": "[Creato automaticamente come madre]",
-    "colore": "WHITE WITH GREY",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_0003",
     "madre": "auto_2191",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2192.jpg",
+      "images/auto_2192_2.jpg",
+      "images/auto_2192_3.jpg",
+      "images/auto_2192_4.jpg",
+      "images/auto_2192_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_2193",
