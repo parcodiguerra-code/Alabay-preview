@@ -229869,11 +229869,7 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0046",
     "madre": "auto_0103",
-    "foto_list": [
-      "images/auto_14306.jpg",
-      "images/auto_14306_2.jpg",
-      "images/auto_14306_3.jpg"
-    ],
+    "foto_list": [],
     "lastModified": "2026-11-30"
   }
 ]
