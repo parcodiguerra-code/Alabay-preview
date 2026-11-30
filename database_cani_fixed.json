@@ -81197,7 +81197,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0009",
     "madre": "auto_4213",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5102.jpg",
+      "images/auto_5102_2.jpg",
+      "images/auto_5102_3.jpg",
+      "images/auto_5102_4.jpg",
+      "images/auto_5102_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_5103",
