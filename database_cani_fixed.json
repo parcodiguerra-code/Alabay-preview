@@ -22292,7 +22292,14 @@
     "colore": "LIGHT REDDISH",
     "padre": "auto_0818",
     "madre": "auto_0819",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1386.jpg",
+      "images/dog1386_2.jpg",
+      "images/dog1386_3.jpg",
+      "images/dog1386_4.jpg",
+      "images/dog1386_5.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_1031",
