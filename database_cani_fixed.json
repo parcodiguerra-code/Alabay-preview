@@ -10473,7 +10473,7 @@
     "pedigree": "RKF R 0000229",
     "birth": "",
     "note": "Questo maschio ha sangue di Alano e ascendenti sconosciuti da parte di padre, mentre sua madre è un Pastore del Caucaso.",
-    "colore": "BROWNISH",
+    "colore": "FAWN",
     "padre": "auto_0510",
     "madre": "auto_1268",
     "foto_list": [
@@ -10482,7 +10482,7 @@
       "images/auto_0507_3.jpg"
     ],
     "note_en": "This male has Great Dane blood and unknown paternal ancestry, while his mother is a Caucasian Shepherd Dog.",
-    "lastModified": "2026-11-19"
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0508",
