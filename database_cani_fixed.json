@@ -213460,7 +213460,10 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_13315",
     "madre": "auto_12236",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_13318.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_13319",
