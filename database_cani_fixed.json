@@ -26139,8 +26139,12 @@
     "colore": "BLACK",
     "padre": "auto_0935",
     "madre": "dog1637",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/dog1638.jpg",
+      "images/dog1638_2.jpg",
+      "images/dog1638_3.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "dog1639",
