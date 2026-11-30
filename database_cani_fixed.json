@@ -17232,8 +17232,13 @@
     "colore": "REDDISH",
     "padre": "dog1052",
     "madre": "auto_0800",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/auto_0820.jpg",
+      "images/auto_0820_2.jpg",
+      "images/auto_0820_3.jpg",
+      "images/auto_0820_4.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0821",
