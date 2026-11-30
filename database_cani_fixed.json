@@ -20840,7 +20840,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0419",
     "madre": "dog1312",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0964.jpg",
+      "images/auto_0964_2.jpg",
+      "images/auto_0964_3.jpg",
+      "images/auto_0964_4.jpg"
+    ],
+    "lastModified": "2026-11-30"
   },
   {
     "id": "auto_0965",
