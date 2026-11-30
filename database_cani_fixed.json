@@ -86177,8 +86177,14 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "",
     "madre": "",
-    "foto_list": [],
-    "lastModified": "2026-10-12",
+    "foto_list": [
+      "images/auto_5406.jpg",
+      "images/auto_5406_2.jpg",
+      "images/auto_5406_3.jpg",
+      "images/auto_5406_4.jpg",
+      "images/auto_5406_5.jpg"
+    ],
+    "lastModified": "2026-11-30",
     "note_en": "Taken from Turkmenistan (Chardzhou Region)."
   },
   {
