@@ -229854,5 +229854,26 @@
       "images/auto_14306_3.jpg"
     ],
     "lastModified": "2026-11-30"
+  },
+  {
+    "id": "auto_14307",
+    "sesso": "M",
+    "name": "DOGAN AKMENU GELE",
+    "allevatore": "A. DERUS",
+    "proprietario": "",
+    "paese": "LITHUANIA",
+    "tipo": "TURKMEN ALABAY",
+    "pedigree": "LSVK SO 1424/10",
+    "birth": "2010-11-01",
+    "note": "",
+    "colore": "WHITE WITH FAWN",
+    "padre": "auto_0046",
+    "madre": "auto_0103",
+    "foto_list": [
+      "images/auto_14306.jpg",
+      "images/auto_14306_2.jpg",
+      "images/auto_14306_3.jpg"
+    ],
+    "lastModified": "2026-11-30"
   }
 ]
