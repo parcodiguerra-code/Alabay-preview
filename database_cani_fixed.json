@@ -9150,11 +9150,13 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 1119939",
     "birth": "1997-08-17",
-    "note": "[Creato automaticamente come padre]",
+    "note": "Presa dal Turkmenistan.",
     "colore": "WHITE WITH LIGHT ORANGE",
     "padre": "auto_0432",
     "madre": "auto_0418",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-01",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "dog0538",
