@@ -1599,7 +1599,11 @@
     "colore": "WHITE",
     "padre": "auto_0085",
     "madre": "auto_0086",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0082.jpg",
+      "images/auto_0082_2.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_0083",
