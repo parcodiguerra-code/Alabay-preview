@@ -48096,7 +48096,14 @@
     "colore": "WHITE",
     "padre": "dog1379",
     "madre": "auto_2827",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3032.jpg",
+      "images/auto_3032_2.jpg",
+      "images/auto_3032_3.jpg",
+      "images/auto_3032_4.jpg",
+      "images/auto_3032_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_3033",
