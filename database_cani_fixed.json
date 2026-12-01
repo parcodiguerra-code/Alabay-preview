@@ -1768,16 +1768,22 @@
     "sesso": "F",
     "name": "SHOHRAT KRATOVSKAYA",
     "allevatore": "F. BOLKUNOVA",
-    "proprietario": "I. GOROHOV",
+    "proprietario": "F. BOLKUNOVA - I. GOROHOV",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 0008114",
     "birth": "1997-11-07",
-    "note": "[Creato automaticamente come madre]",
+    "note": "Presa dal Turkmenistan.",
     "colore": "WHITE",
     "padre": "auto_0052",
     "madre": "dog0047",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0092.jpg",
+      "images/auto_0092_2.jpg",
+      "images/auto_0092_3.jpg"
+    ],
+    "lastModified": "2026-12-01",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_0093",
