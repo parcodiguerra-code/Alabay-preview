@@ -35222,8 +35222,10 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "",
     "madre": "",
-    "foto_list": [],
-    "lastModified": "2026-11-26"
+    "foto_list": [
+      "images/auto_2220.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_2221",
