@@ -120857,7 +120857,7 @@
   },
   {
     "id": "auto_7567",
-    "sesso": "M",
+    "sesso": "F",
     "name": "AMINA (ow. Trivieri)",
     "allevatore": "A. ALBANESE",
     "proprietario": "G. TRIVIERI",
@@ -120869,7 +120869,8 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_7560",
     "madre": "auto_7318",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7568",
@@ -120907,7 +120908,7 @@
   },
   {
     "id": "auto_7570",
-    "sesso": "M",
+    "sesso": "F",
     "name": "AKBARA (ow. Cruciani)",
     "allevatore": "A. ALBANESE",
     "proprietario": "B. CRUCIANI",
@@ -120919,7 +120920,14 @@
     "colore": "WHITE WITH LIGHT GREY",
     "padre": "auto_7560",
     "madre": "auto_7318",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7570.jpg",
+      "images/auto_7570_2.jpg",
+      "images/auto_7570_3.jpg",
+      "images/auto_7570_4.jpg",
+      "images/auto_7570_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7571",
