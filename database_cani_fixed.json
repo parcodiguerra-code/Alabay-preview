@@ -47212,7 +47212,14 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_11198",
     "madre": "auto_11199",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2981.jpg",
+      "images/auto_2981_2.jpg",
+      "images/auto_2981_3.jpg",
+      "images/auto_2981_4.jpg",
+      "images/auto_2981_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_2982",
