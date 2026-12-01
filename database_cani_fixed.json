@@ -16052,9 +16052,15 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0765",
     "madre": "auto_0766",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_0764.jpg",
+      "images/auto_0764_2.jpg",
+      "images/auto_0764_3.jpg",
+      "images/auto_0764_4.jpg",
+      "images/auto_0764_5.jpg"
+    ],
     "note_en": "Taken from Kyrgyzistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-01"
   },
   {
     "id": "dog0987",
