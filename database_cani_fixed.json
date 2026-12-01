@@ -119906,7 +119906,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_7505",
     "madre": "auto_7506",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7508.jpg",
+      "images/auto_7508_2.jpg",
+      "images/auto_7508_3.jpg",
+      "images/auto_7508_4.jpg",
+      "images/auto_7508_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7509",
