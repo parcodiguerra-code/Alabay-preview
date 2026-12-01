@@ -905,7 +905,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 0011188",
     "birth": "1991-12-27",
-    "note": "",
+    "note": "Presa dal Turkmenistan.",
     "colore": "WHITE",
     "padre": "auto_0003",
     "madre": "auto_2192",
@@ -916,7 +916,8 @@
       "images/dog0047_4.jpg",
       "images/dog0047_5.jpg"
     ],
-    "lastModified": "2026-12-01"
+    "lastModified": "2026-12-01",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_0046",
