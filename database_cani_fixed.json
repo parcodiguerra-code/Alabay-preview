@@ -671,7 +671,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 0008003",
     "birth": "1992-01-01",
-    "note": "Preso in Turkmenistan.",
+    "note": "Preso dal Turkmenistan.",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0050",
     "madre": "auto_0051",
@@ -683,7 +683,7 @@
       "images/auto_0033_5.jpg"
     ],
     "note_en": "Taken from Turkmenistan.",
-    "lastModified": "2026-10-30"
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_0034",
