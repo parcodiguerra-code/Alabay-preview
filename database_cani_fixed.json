@@ -1807,7 +1807,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0420",
     "madre": "auto_0421",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0093.jpg",
+      "images/auto_0093_2.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_0094",
