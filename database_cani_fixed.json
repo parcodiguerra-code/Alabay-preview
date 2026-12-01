@@ -99316,7 +99316,14 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_4528",
     "madre": "auto_6220",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6221.jpg",
+      "images/auto_6221_2.jpg",
+      "images/auto_6221_3.jpg",
+      "images/auto_6221_4.jpg",
+      "images/auto_6221_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_6222",
