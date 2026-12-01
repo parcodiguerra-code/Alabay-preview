@@ -27318,7 +27318,10 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog1629",
     "madre": "dog1639",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1220.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_1221",
