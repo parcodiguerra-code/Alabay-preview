@@ -120886,7 +120886,12 @@
     "colore": "WHITE WITH LIGHT GREY",
     "padre": "auto_7560",
     "madre": "auto_7318",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_7568.jpg",
+      "images/auto_7568_2.jpg",
+      "images/auto_7568_3.jpg",
+      "images/auto_7568_4.jpg"
+    ],
     "lastModified": "2026-12-01"
   },
   {
