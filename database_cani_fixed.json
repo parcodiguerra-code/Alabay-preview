@@ -120873,10 +120873,10 @@
   },
   {
     "id": "auto_7568",
-    "sesso": "M",
+    "sesso": "F",
     "name": "ALTYN (ow. Coronese)",
     "allevatore": "A. ALBANESE",
-    "proprietario": "D. CORONESE",
+    "proprietario": "A. ALBANESE - D. CORONESE",
     "paese": "ITALY",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "LOI 10187337",
@@ -120885,7 +120885,8 @@
     "colore": "WHITE WITH LIGHT GREY",
     "padre": "auto_7560",
     "madre": "auto_7318",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7569",
