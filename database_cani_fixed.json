@@ -120922,7 +120922,7 @@
   },
   {
     "id": "auto_7571",
-    "sesso": "M",
+    "sesso": "F",
     "name": "ALEXA (ow. Cirneco)",
     "allevatore": "A. ALBANESE",
     "proprietario": "C. CARMELO",
@@ -120934,7 +120934,8 @@
     "colore": "LIGHT FAWN",
     "padre": "auto_7560",
     "madre": "auto_7318",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7572",
