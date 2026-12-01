@@ -1381,7 +1381,10 @@
     "colore": "WHITE",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0068.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_0069",
