@@ -900,7 +900,7 @@
     "sesso": "F",
     "name": "AKBAY (ow. Bolkunova)",
     "allevatore": "F. BOLKUNOVA",
-    "proprietario": "F. BOLKUNOVA",
+    "proprietario": "F. BOLKUNOVA - I. GOROHOV",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 0011188",
@@ -909,7 +909,14 @@
     "colore": "WHITE",
     "padre": "auto_0003",
     "madre": "auto_2192",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0047.jpg",
+      "images/dog0047_2.jpg",
+      "images/dog0047_3.jpg",
+      "images/dog0047_4.jpg",
+      "images/dog0047_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_0046",
