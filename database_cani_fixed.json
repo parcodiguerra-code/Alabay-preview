@@ -1933,10 +1933,17 @@
     "pedigree": "LSVK SO 1968/13",
     "birth": "2012-11-12",
     "note": "",
-    "colore": "WHITE WITH ORANGE",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_0042",
     "madre": "auto_0043",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0108.jpg",
+      "images/dog0108_2.jpg",
+      "images/dog0108_3.jpg",
+      "images/dog0108_4.jpg",
+      "images/dog0108_5.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "dog0109",
