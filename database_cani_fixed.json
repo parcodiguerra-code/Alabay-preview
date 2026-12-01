@@ -116638,8 +116638,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog1161",
     "madre": "auto_7308",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/auto_7300.jpg",
+      "images/auto_7300_2.jpg",
+      "images/auto_7300_3.jpg"
+    ],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7301",
