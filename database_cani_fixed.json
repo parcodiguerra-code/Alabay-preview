@@ -8608,7 +8608,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 0012012",
     "birth": "1992-10-11",
-    "note": "",
+    "note": "Preso dal Turkmenistan.",
     "colore": "BLACK AND WHITE",
     "padre": "auto_0413",
     "madre": "auto_0414",
@@ -8619,7 +8619,8 @@
       "images/auto_0412_4.jpg",
       "images/auto_0412_5.jpg"
     ],
-    "lastModified": "2026-10-24"
+    "lastModified": "2026-12-01",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_0413",
