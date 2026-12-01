@@ -120889,7 +120889,7 @@
   },
   {
     "id": "auto_7569",
-    "sesso": "M",
+    "sesso": "F",
     "name": "AISHA (ow. Trupia)",
     "allevatore": "A. ALBANESE",
     "proprietario": "L. TRUPIA",
@@ -120901,7 +120901,8 @@
     "colore": "LIGHT GREY WITH WHITE",
     "padre": "auto_7560",
     "madre": "auto_7318",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-01"
   },
   {
     "id": "auto_7570",
