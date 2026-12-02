@@ -36784,11 +36784,15 @@
     "pedigree": "",
     "birth": "2000-02-22",
     "note": "",
-    "colore": "WHITE WITH LIGHT FAWN",
+    "colore": "LIGHT REDDISH WITH BLACK",
     "padre": "auto_0099",
     "madre": "auto_0100",
-    "foto_list": [],
-    "lastModified": "2026-10-09"
+    "foto_list": [
+      "images/auto_2316.jpg",
+      "images/auto_2316_2.jpg",
+      "images/auto_2316_3.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_2318",
