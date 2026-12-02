@@ -77932,16 +77932,20 @@
     "sesso": "M",
     "name": "KARA KELLE NUR",
     "allevatore": "I. GOROHOV",
-    "proprietario": "",
+    "proprietario": "T. GOROHOVA",
     "paese": "LITHUANIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "2006-01-28",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "dog0124",
     "madre": "auto_3459",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4893.jpg",
+      "images/auto_4893_2.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_4894",
