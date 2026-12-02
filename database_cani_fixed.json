@@ -14758,7 +14758,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0346",
     "madre": "auto_0710",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0895.jpg",
+      "images/dog0895_2.jpg",
+      "images/dog0895_3.jpg",
+      "images/dog0895_4.jpg",
+      "images/dog0895_5.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_0711",
@@ -19342,9 +19349,11 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0053",
     "madre": "dog1194",
-    "foto_list": [],
+    "foto_list": [
+      "images/dog1195.jpg"
+    ],
     "note_en": "Taken from Turkmenistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-02"
   },
   {
     "id": "dog1196",
@@ -30850,7 +30859,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0278",
     "madre": "dog0895",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1932.jpg",
+      "images/dog1932_2.jpg",
+      "images/dog1932_3.jpg",
+      "images/dog1932_4.jpg",
+      "images/dog1932_5.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_1349",
