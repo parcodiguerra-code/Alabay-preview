@@ -6191,7 +6191,13 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_7009",
     "madre": "auto_0161",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0289.jpg",
+      "images/auto_0289_2.jpg",
+      "images/auto_0289_3.jpg",
+      "images/auto_0289_4.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "dog0360",
