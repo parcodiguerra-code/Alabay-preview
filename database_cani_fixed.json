@@ -3778,9 +3778,13 @@
     "padre": "auto_0013",
     "madre": "auto_0161",
     "foto_list": [
-      "images/auto_0168.jpg"
+      "images/auto_0168.jpg",
+      "images/auto_0168_2.jpg",
+      "images/auto_0168_3.jpg",
+      "images/auto_0168_4.jpg",
+      "images/auto_0168_5.jpg"
     ],
-    "lastModified": "2026-11-21"
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_0169",
