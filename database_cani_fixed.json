@@ -230219,5 +230219,56 @@
       "images/auto_14310_5.jpg"
     ],
     "lastModified": "2026-12-02"
+  },
+  {
+    "id": "auto_14311",
+    "sesso": "M",
+    "name": "JASIR AKMENU GELE",
+    "allevatore": "A. DERUS",
+    "proprietario": "",
+    "paese": "LITHUANIA",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "LSVK SO 1683/13",
+    "birth": "2012-10-28",
+    "note": "",
+    "colore": "WHITE WITH ORANGE",
+    "padre": "auto_4926",
+    "madre": "auto_0329",
+    "foto_list": [],
+    "lastModified": "2026-12-02"
+  },
+  {
+    "id": "auto_14312",
+    "sesso": "M",
+    "name": "JAMAN AKMENU GELE",
+    "allevatore": "A. DERUS",
+    "proprietario": "",
+    "paese": "LITHUANIA",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "LSVK SO 1684/13",
+    "birth": "2012-10-28",
+    "note": "",
+    "colore": "WHITE WITH ORANGE",
+    "padre": "auto_4926",
+    "madre": "auto_0329",
+    "foto_list": [],
+    "lastModified": "2026-12-02"
+  },
+  {
+    "id": "auto_14313",
+    "sesso": "F",
+    "name": "JASMIN AKMENU GELE",
+    "allevatore": "A. DERUS",
+    "proprietario": "",
+    "paese": "LITHUANIA",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "LSVK SO 1685/13",
+    "birth": "2012-10-28",
+    "note": "",
+    "colore": "WHITE WITH ORANGE",
+    "padre": "auto_4926",
+    "madre": "auto_0329",
+    "foto_list": [],
+    "lastModified": "2026-12-02"
   }
 ]
