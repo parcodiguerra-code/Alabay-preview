@@ -2843,7 +2843,12 @@
     "colore": "MATTE WHITE",
     "padre": "auto_0117",
     "madre": "dog0158",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0161.jpg",
+      "images/dog0161_2.jpg",
+      "images/dog0161_3.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_0118",
@@ -3633,7 +3638,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0042",
     "madre": "auto_0138",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0161.jpg",
+      "images/auto_0161_2.jpg",
+      "images/auto_0161_3.jpg",
+      "images/auto_0161_4.jpg",
+      "images/auto_0161_5.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "dog0212",
