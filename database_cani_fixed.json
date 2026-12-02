@@ -208441,7 +208441,11 @@
     "colore": "WHITE WITH LIGHT GREY",
     "padre": "auto_10083",
     "madre": "auto_10084",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12984.jpg",
+      "images/auto_12984_2.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_12985",
