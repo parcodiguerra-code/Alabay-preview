@@ -230196,5 +230196,28 @@
       "images/auto_14309.jpg"
     ],
     "lastModified": "2026-12-02"
+  },
+  {
+    "id": "auto_14310",
+    "sesso": "M",
+    "name": "JALTA AKMENU GELE",
+    "allevatore": "A. DERUS",
+    "proprietario": "",
+    "paese": "LITHUANIA",
+    "colore": "WHITE WITH ORANGE",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "LSVK SO 1682/13",
+    "birth": "2012-10-28",
+    "note": "",
+    "padre": "auto_4926",
+    "madre": "auto_0329",
+    "foto_list": [
+      "images/auto_14310.jpg",
+      "images/auto_14310_2.jpg",
+      "images/auto_14310_3.jpg",
+      "images/auto_14310_4.jpg",
+      "images/auto_14310_5.jpg"
+    ],
+    "lastModified": "2026-12-02"
   }
 ]
