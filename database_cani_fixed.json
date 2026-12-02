@@ -230147,5 +230147,24 @@
     "madre": "auto_0103",
     "foto_list": [],
     "lastModified": "2026-11-30"
+  },
+  {
+    "id": "auto_14309",
+    "sesso": "M",
+    "name": "ALTYNBAY DAURBEK",
+    "allevatore": "V. KARPENKO",
+    "proprietario": "V. BURK",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2009-11-09",
+    "note": "",
+    "colore": "WHITE WITH FAWN",
+    "padre": "auto_0046",
+    "madre": "auto_3726",
+    "foto_list": [
+      "images/auto_14309.jpg"
+    ],
+    "lastModified": "2026-12-02"
   }
 ]
