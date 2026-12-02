@@ -102863,9 +102863,11 @@
     "colore": "WHITE WITH GREY",
     "padre": "",
     "madre": "",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_6444.jpg"
+    ],
     "note_en": "This female is listed as great-granddaughter of Richard.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_6445",
