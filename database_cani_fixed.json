@@ -560,7 +560,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "",
-    "note": "[Creato automaticamente come padre]",
+    "note": "",
     "colore": "WHITE",
     "padre": "auto_0029",
     "madre": "auto_0030",
@@ -571,7 +571,7 @@
       "images/auto_0027_4.jpg",
       "images/auto_0027_5.jpg"
     ],
-    "lastModified": "2026-11-01"
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_0028",
