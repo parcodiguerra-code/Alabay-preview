@@ -59355,7 +59355,7 @@
     "sesso": "M",
     "name": "ALTYNBAY DAMIR",
     "allevatore": "V. KARPENKO",
-    "proprietario": "G. LANZOLLA",
+    "proprietario": "G. LANZOLLA - V. ALBANESE",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 2607880",
@@ -59364,7 +59364,14 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0046",
     "madre": "auto_3726",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3729.jpg",
+      "images/auto_3729_2.jpg",
+      "images/auto_3729_3.jpg",
+      "images/auto_3729_4.jpg",
+      "images/auto_3729_5.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_3730",
