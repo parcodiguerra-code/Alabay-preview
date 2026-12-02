@@ -22232,7 +22232,11 @@
     "colore": "WHITE",
     "padre": "auto_0818",
     "madre": "dog1376",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1377.jpg",
+      "images/dog1377_2.jpg"
+    ],
+    "lastModified": "2026-12-02"
   },
   {
     "id": "auto_1027",
