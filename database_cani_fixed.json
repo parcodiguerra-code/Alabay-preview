@@ -230519,5 +230519,22 @@
     "madre": "auto_14316",
     "foto_list": [],
     "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14319",
+    "sesso": "F",
+    "name": "BLESK URALA HATYRA",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "N. KOKOREV",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2056003",
+    "birth": "",
+    "note": "",
+    "padre": "dog2061",
+    "madre": "auto_14318",
+    "foto_list": [],
+    "lastModified": "2026-12-03"
   }
 ]
