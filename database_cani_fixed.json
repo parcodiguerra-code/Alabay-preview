@@ -22124,7 +22124,12 @@
     "colore": "LIGHT STRAW",
     "padre": "auto_0956",
     "madre": "dog1099",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1368.jpg",
+      "images/dog1368_2.jpg",
+      "images/dog1368_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_1024",
