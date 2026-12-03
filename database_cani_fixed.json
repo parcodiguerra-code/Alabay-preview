@@ -59706,18 +59706,19 @@
   {
     "id": "auto_3743",
     "sesso": "F",
-    "name": "CHARA (br. Ermakov)",
-    "allevatore": "",
-    "proprietario": "",
+    "name": "CHARA (ow. Akimov)",
+    "allevatore": "M. ERMAKOV",
+    "proprietario": "AKIMOV",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
     "birth": "",
     "note": "",
-    "colore": "",
+    "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0788",
     "madre": "auto_3742",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_3744",
@@ -230462,6 +230463,23 @@
       "images/auto_14315.jpg",
       "images/auto_14315_2.jpg"
     ],
+    "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14316",
+    "sesso": "F",
+    "name": "SARMA (ow. Kokorev)",
+    "allevatore": "M. ERMAKOV",
+    "proprietario": "N. KOKOREV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "padre": "auto_0788",
+    "madre": "auto_3742",
+    "foto_list": [],
     "lastModified": "2026-12-03"
   }
 ]
