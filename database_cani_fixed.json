@@ -39984,7 +39984,14 @@
     "colore": "WHITE WITH LIGHT ORANGE",
     "padre": "auto_0483",
     "madre": "auto_2528",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2527.jpg",
+      "images/auto_2527_2.jpg",
+      "images/auto_2527_3.jpg",
+      "images/auto_2527_4.jpg",
+      "images/auto_2527_5.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_2528",
