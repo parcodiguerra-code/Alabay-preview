@@ -101555,7 +101555,13 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_4973",
     "madre": "auto_0323",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6359.jpg",
+      "images/auto_6359_2.jpg",
+      "images/auto_6359_3.jpg",
+      "images/auto_6359_4.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_6360",
