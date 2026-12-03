@@ -17694,8 +17694,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "dog1076",
     "madre": "dog1057",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/dog1087.jpg",
+      "images/dog1087_2.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "dog1088",
