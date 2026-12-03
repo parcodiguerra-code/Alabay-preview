@@ -96497,7 +96497,14 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_3123",
     "madre": "auto_5441",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6040.jpg",
+      "images/auto_6040_2.jpg",
+      "images/auto_6040_3.jpg",
+      "images/auto_6040_4.jpg",
+      "images/auto_6040_5.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_6041",
