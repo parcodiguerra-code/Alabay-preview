@@ -230419,5 +230419,22 @@
     "madre": "auto_0329",
     "foto_list": [],
     "lastModified": "2026-12-02"
+  },
+  {
+    "id": "auto_14314",
+    "sesso": "F",
+    "name": "SALAMANDRA (ow. Kokorev)",
+    "allevatore": "Y. UTESHEV",
+    "proprietario": "N. KOKOREV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH ORANGE",
+    "padre": "auto_0791",
+    "madre": "dog1024",
+    "foto_list": [],
+    "lastModified": "2026-12-03"
   }
 ]
