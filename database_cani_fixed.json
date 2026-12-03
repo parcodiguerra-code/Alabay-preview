@@ -78905,7 +78905,10 @@
     "colore": "WHITE",
     "padre": "auto_3238",
     "madre": "auto_4237",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4946.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_4947",
