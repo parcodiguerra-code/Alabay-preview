@@ -230502,5 +230502,22 @@
       "images/auto_14317_3.jpg"
     ],
     "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14318",
+    "sesso": "F",
+    "name": "BLESK URALA CHERNIKA",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "N. KOKOREV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1717406",
+    "birth": "2004-12-15",
+    "note": "",
+    "colore": "BLACK WITH WHITE AND LIGHT FAWN",
+    "padre": "auto_2170",
+    "madre": "auto_14316",
+    "foto_list": [],
+    "lastModified": "2026-12-03"
   }
 ]
