@@ -32939,7 +32939,14 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_2414",
     "madre": "auto_1292",
-    "foto_list": []
+    "foto_list": [
+      "images/dog2061.jpg",
+      "images/dog2061_2.jpg",
+      "images/dog2061_3.jpg",
+      "images/dog2061_4.jpg",
+      "images/dog2061_5.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_1421",
