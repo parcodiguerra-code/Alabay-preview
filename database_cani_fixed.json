@@ -81033,7 +81033,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5045",
     "madre": "auto_5073",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5074.jpg",
+      "images/auto_5074_2.jpg",
+      "images/auto_5074_3.jpg",
+      "images/auto_5074_4.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_5075",
