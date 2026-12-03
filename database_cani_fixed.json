@@ -61941,16 +61941,21 @@
     "sesso": "M",
     "name": "ZUR IZ ALEKSANDROVOY SLOBODY",
     "allevatore": "V. MARKOV",
-    "proprietario": "",
+    "proprietario": "N. KOKOREV",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1229072",
     "birth": "2001-05-25",
     "note": "",
-    "colore": "BLACK",
+    "colore": "BLACK WITH WHITE",
     "padre": "auto_0788",
     "madre": "auto_3153",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3882.jpg",
+      "images/auto_3882_2.jpg",
+      "images/auto_3882_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_3883",
