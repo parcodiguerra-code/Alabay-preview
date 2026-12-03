@@ -58695,7 +58695,10 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_3681",
     "madre": "auto_2375",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3682.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_3683",
