@@ -102926,7 +102926,11 @@
     "colore": "WHITE",
     "padre": "auto_6432",
     "madre": "auto_6440",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6439.jpg",
+      "images/auto_6439_2.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_6442",
