@@ -106527,7 +106527,12 @@
     "colore": "WHITE",
     "padre": "auto_5582",
     "madre": "auto_5597",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6669.jpg",
+      "images/auto_6669_2.jpg",
+      "images/auto_6669_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_6670",
