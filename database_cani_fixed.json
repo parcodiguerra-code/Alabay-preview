@@ -32534,7 +32534,11 @@
     "colore": "WHITE",
     "padre": "auto_1410",
     "madre": "auto_1412",
-    "foto_list": []
+    "foto_list": [
+      "images/dog2039.jpg",
+      "images/dog2039_2.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "dog2040",
