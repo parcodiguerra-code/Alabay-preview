@@ -81462,7 +81462,10 @@
     "colore": "GREY WITH WHITE AND REDDISH",
     "padre": "auto_5100",
     "madre": "auto_5098",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5101.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_5102",
