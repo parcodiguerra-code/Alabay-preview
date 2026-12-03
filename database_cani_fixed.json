@@ -94353,7 +94353,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2934",
     "madre": "auto_3967",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5907.jpg",
+      "images/auto_5907_2.jpg",
+      "images/auto_5907_3.jpg",
+      "images/auto_5907_4.jpg",
+      "images/auto_5907_5.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_5908",
