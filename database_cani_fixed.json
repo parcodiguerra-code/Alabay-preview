@@ -230436,5 +230436,25 @@
     "madre": "dog1024",
     "foto_list": [],
     "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14315",
+    "sesso": "F",
+    "name": "REZEDA (ow. Kokorev)",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "N. KOKOREV",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "padre": "auto_0112",
+    "madre": "auto_14314",
+    "foto_list": [
+      "images/auto_14315.jpg",
+      "images/auto_14315_2.jpg"
+    ],
+    "lastModified": "2026-12-03"
   }
 ]
