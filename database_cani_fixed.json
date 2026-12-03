@@ -230481,5 +230481,26 @@
     "madre": "auto_3742",
     "foto_list": [],
     "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14317",
+    "sesso": "F",
+    "name": "BLESK URALA CHILOL",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "A. ANTAKOV",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2004-12-15",
+    "note": "",
+    "padre": "auto_2170",
+    "madre": "auto_14316",
+    "foto_list": [
+      "images/auto_14317.jpg",
+      "images/auto_14317_2.jpg",
+      "images/auto_14317_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   }
 ]
