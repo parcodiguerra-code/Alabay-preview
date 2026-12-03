@@ -30876,7 +30876,14 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_4228",
     "madre": "auto_3436",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1348.jpg",
+      "images/auto_1348_2.jpg",
+      "images/auto_1348_3.jpg",
+      "images/auto_1348_4.jpg",
+      "images/auto_1348_5.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "dog1931",
