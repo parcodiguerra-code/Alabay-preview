@@ -230553,5 +230553,22 @@
     "madre": "auto_3909",
     "foto_list": [],
     "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14321",
+    "sesso": "M",
+    "name": "KAPLAN (RKF 2916509)",
+    "allevatore": "",
+    "proprietario": "",
+    "paese": "RUSSIA",
+    "colore": "REDDISH WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2916509",
+    "birth": "",
+    "note": "",
+    "padre": "auto_14320",
+    "madre": "auto_14319",
+    "foto_list": [],
+    "lastModified": "2026-12-03"
   }
 ]
