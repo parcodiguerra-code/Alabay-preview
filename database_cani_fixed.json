@@ -142909,7 +142909,10 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_9957",
     "madre": "auto_3909",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8934.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_8935",
