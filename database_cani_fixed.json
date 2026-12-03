@@ -18684,7 +18684,12 @@
     "colore": "WHITE WITH GREY",
     "padre": "dog0589",
     "madre": "auto_0876",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0879.jpg",
+      "images/auto_0879_2.jpg",
+      "images/auto_0879_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_0880",
