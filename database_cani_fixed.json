@@ -54778,7 +54778,7 @@
   {
     "id": "auto_3436",
     "sesso": "F",
-    "name": "KICHI (br. Habibulin)",
+    "name": "KICHI (ow. Patinskiy)",
     "allevatore": "T. HABIBULIN",
     "proprietario": "B. PATINSKIY - A. GUZ",
     "paese": "RUSSIA",
@@ -54789,7 +54789,14 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_2793",
     "madre": "auto_3397",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3436.jpg",
+      "images/auto_3436_2.jpg",
+      "images/auto_3436_3.jpg",
+      "images/auto_3436_4.jpg",
+      "images/auto_3436_5.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_3437",
