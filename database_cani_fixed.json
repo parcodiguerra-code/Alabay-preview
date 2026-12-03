@@ -16352,7 +16352,10 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0777",
     "madre": "auto_0778",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0774.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_0773",
@@ -128000,7 +128003,13 @@
     "colore": "FAWN",
     "padre": "auto_6684",
     "madre": "auto_6810",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8003.jpg",
+      "images/auto_8003_2.jpg",
+      "images/auto_8003_3.jpg",
+      "images/auto_8003_4.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_8004",
