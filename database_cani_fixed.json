@@ -80303,7 +80303,12 @@
     "colore": "WHITE",
     "padre": "auto_5030",
     "madre": "auto_5027",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5031.jpg",
+      "images/auto_5031_2.jpg",
+      "images/auto_5031_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_5032",
