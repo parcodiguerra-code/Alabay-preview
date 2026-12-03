@@ -18979,7 +18979,12 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_0001",
     "madre": "auto_0892",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1164.jpg",
+      "images/dog1164_2.jpg",
+      "images/dog1164_3.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_0894",
