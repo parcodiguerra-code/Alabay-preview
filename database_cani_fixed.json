@@ -37654,7 +37654,10 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog1142",
     "madre": "auto_2137",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2371.jpg"
+    ],
+    "lastModified": "2026-12-03"
   },
   {
     "id": "auto_2372",
