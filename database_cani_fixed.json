@@ -230780,5 +230780,22 @@
       "images/auto_14325_4.jpg"
     ],
     "lastModified": "2026-12-04"
+  },
+  {
+    "id": "auto_14326",
+    "sesso": "F",
+    "name": "BERENDEY ZABAVA-LYUBAVA",
+    "allevatore": "E. MAKAROVA",
+    "proprietario": "E. MAKAROVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1983002",
+    "birth": "2009-01-12",
+    "note": "",
+    "padre": "dog2057",
+    "madre": "auto_3411",
+    "foto_list": [],
+    "lastModified": "2026-12-04"
   }
 ]
