@@ -222248,7 +222248,7 @@
   {
     "id": "auto_13832",
     "sesso": "F",
-    "name": "SARY SHAITAN NOLA",
+    "name": "SARY SHAYTAN NOLA",
     "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
     "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
     "paese": "RUSSIA",
@@ -222259,12 +222259,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_7956",
     "madre": "auto_13831",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_13833",
     "sesso": "F",
-    "name": "SARY SHAITAN GUL-ALSU",
+    "name": "SARY SHAYTAN GUL-ALSU",
     "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
     "proprietario": "K. REKOWSKI",
     "paese": "RUSSIA",
@@ -222275,7 +222276,8 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_13830",
     "madre": "auto_13832",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_13834",
@@ -230698,5 +230700,22 @@
       "images/auto_14322_3.jpg"
     ],
     "lastModified": "2026-12-03"
+  },
+  {
+    "id": "auto_14323",
+    "sesso": "F",
+    "name": "SARY SHAYTAN NAVAL",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_7956",
+    "madre": "auto_13831",
+    "foto_list": [],
+    "lastModified": "2026-12-04"
   }
 ]
