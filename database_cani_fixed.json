@@ -32147,7 +32147,14 @@
     "colore": "WHITE",
     "padre": "auto_1393",
     "madre": "auto_1394",
-    "foto_list": []
+    "foto_list": [
+      "images/dog2009.jpg",
+      "images/dog2009_2.jpg",
+      "images/dog2009_3.jpg",
+      "images/dog2009_4.jpg",
+      "images/dog2009_5.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_1395",
