@@ -36644,7 +36644,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0075",
     "madre": "auto_2297",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2300.jpg",
+      "images/auto_2300_2.jpg",
+      "images/auto_2300_3.jpg",
+      "images/auto_2300_4.jpg",
+      "images/auto_2300_5.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_2301",
