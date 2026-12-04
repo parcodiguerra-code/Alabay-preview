@@ -16746,7 +16746,14 @@
     "colore": "LIGHT FAWN",
     "padre": "dog1008",
     "madre": "dog1024",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0788.jpg",
+      "images/auto_0788_2.jpg",
+      "images/auto_0788_3.jpg",
+      "images/auto_0788_4.jpg",
+      "images/auto_0788_5.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_0789",
