@@ -119074,7 +119074,10 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0124",
     "madre": "auto_0255",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7438.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_7439",
@@ -196763,7 +196766,7 @@
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF R 1621661",
     "birth": "2003-01-01",
-    "note": "Preso in Kazakistan.",
+    "note": "Preso dal Kazakistan.",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_12227",
     "madre": "auto_12228",
