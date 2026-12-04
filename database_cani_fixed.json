@@ -230803,5 +230803,26 @@
     "madre": "auto_3411",
     "foto_list": [],
     "lastModified": "2026-12-04"
+  },
+  {
+    "id": "auto_14327",
+    "sesso": "M",
+    "name": "BERENDEY BELIY BARS",
+    "allevatore": "E. MAKAROVA",
+    "proprietario": "V. GLUSHENKO",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2435061",
+    "birth": "2009-01-12",
+    "note": "",
+    "padre": "auto_7321",
+    "madre": "auto_14326",
+    "foto_list": [
+      "images/auto_14327.jpg",
+      "images/auto_14327_2.jpg",
+      "images/auto_14327_3.jpg"
+    ],
+    "lastModified": "2026-12-04"
   }
 ]
