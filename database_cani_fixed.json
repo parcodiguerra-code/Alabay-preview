@@ -60523,7 +60523,12 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_3653",
     "madre": "auto_3679",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3789.jpg",
+      "images/auto_3789_2.jpg",
+      "images/auto_3789_3.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_3790",
