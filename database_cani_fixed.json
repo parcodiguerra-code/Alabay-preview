@@ -5549,7 +5549,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0239",
     "madre": "auto_0240",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0259.jpg",
+      "images/auto_0259_2.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_0260",
