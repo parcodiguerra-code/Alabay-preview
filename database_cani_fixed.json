@@ -62305,7 +62305,14 @@
     "colore": "WHITE",
     "padre": "auto_0788",
     "madre": "auto_3899",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3900.jpg",
+      "images/auto_3900_2.jpg",
+      "images/auto_3900_3.jpg",
+      "images/auto_3900_4.jpg",
+      "images/auto_3900_5.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_3901",
