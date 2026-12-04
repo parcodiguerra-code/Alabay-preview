@@ -173860,7 +173860,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_3534",
     "madre": "auto_7962",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10794.jpg",
+      "images/auto_10794_2.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_10795",
