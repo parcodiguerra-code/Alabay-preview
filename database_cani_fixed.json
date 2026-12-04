@@ -60584,13 +60584,17 @@
     "proprietario": "V. VOSKOBOYNIK",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UCHM R 017699",
     "birth": "2001-09-08",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_3795",
     "madre": "auto_0433",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3796.jpg",
+      "images/auto_3796_2.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_3797",
