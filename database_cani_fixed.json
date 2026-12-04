@@ -56285,7 +56285,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3525",
     "madre": "auto_2833",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3526.jpg",
+      "images/auto_3526_2.jpg",
+      "images/auto_3526_3.jpg",
+      "images/auto_3526_4.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_3527",
