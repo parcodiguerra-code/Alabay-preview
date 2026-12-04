@@ -63024,7 +63024,10 @@
     "colore": "BLACK WITH WHITE",
     "padre": "dog1025",
     "madre": "auto_3153",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3947.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_3948",
