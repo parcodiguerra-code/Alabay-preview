@@ -85384,8 +85384,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5323",
     "madre": "auto_4200",
-    "foto_list": [],
-    "lastModified": "2026-10-09"
+    "foto_list": [
+      "images/auto_5339.jpg",
+      "images/auto_5339_2.jpg",
+      "images/auto_5339_3.jpg",
+      "images/auto_5339_4.jpg",
+      "images/auto_5339_5.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_5340",
