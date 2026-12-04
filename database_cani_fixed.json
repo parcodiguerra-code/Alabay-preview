@@ -12026,7 +12026,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0501",
     "madre": "auto_0587",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0716.jpg",
+      "images/dog0716_2.jpg"
+    ],
+    "lastModified": "2026-12-04"
   },
   {
     "id": "auto_0588",
