@@ -230751,5 +230751,27 @@
       "images/auto_14324_2.jpg"
     ],
     "lastModified": "2026-12-04"
+  },
+  {
+    "id": "auto_14325",
+    "sesso": "F",
+    "name": "KAYRAT IT TAGIRA DZHANAN",
+    "allevatore": "L. PERVUSHINA",
+    "proprietario": "L. PERVUSHINA",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH TIGER STRIPES",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 4761916",
+    "birth": "2016-11-04",
+    "note": "",
+    "padre": "auto_8350",
+    "madre": "auto_14324",
+    "foto_list": [
+      "images/auto_14325.jpg",
+      "images/auto_14325_2.jpg",
+      "images/auto_14325_3.jpg",
+      "images/auto_14325_4.jpg"
+    ],
+    "lastModified": "2026-12-04"
   }
 ]
