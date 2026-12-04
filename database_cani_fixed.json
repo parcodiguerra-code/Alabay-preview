@@ -230731,5 +230731,25 @@
     "madre": "auto_13831",
     "foto_list": [],
     "lastModified": "2026-12-04"
+  },
+  {
+    "id": "auto_14324",
+    "sesso": "F",
+    "name": "KAYRAT IT KNYAZHNA",
+    "allevatore": "L. PERVUSHINA",
+    "proprietario": "L. PERVUSHINA",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2549014",
+    "birth": "2009-07-04",
+    "note": "",
+    "padre": "auto_10783",
+    "madre": "dog1769",
+    "foto_list": [
+      "images/auto_14324.jpg",
+      "images/auto_14324_2.jpg"
+    ],
+    "lastModified": "2026-12-04"
   }
 ]
