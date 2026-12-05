@@ -48808,9 +48808,15 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_0052",
     "madre": "dog0047",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_3065.jpg",
+      "images/auto_3065_2.jpg",
+      "images/auto_3065_3.jpg",
+      "images/auto_3065_4.jpg",
+      "images/auto_3065_5.jpg"
+    ],
     "note_en": "Exported from Turkmenistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_3066",
