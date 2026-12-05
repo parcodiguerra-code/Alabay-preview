@@ -113564,7 +113564,14 @@
     "colore": "LIGHT FAWN",
     "padre": "auto_7087",
     "madre": "auto_7084",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7088.jpg",
+      "images/auto_7088_2.jpg",
+      "images/auto_7088_3.jpg",
+      "images/auto_7088_4.jpg",
+      "images/auto_7088_5.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_7089",
