@@ -69663,7 +69663,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_1381",
     "madre": "auto_4361",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4360.jpg",
+      "images/auto_4360_2.jpg",
+      "images/auto_4360_3.jpg",
+      "images/auto_4360_4.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_4361",
