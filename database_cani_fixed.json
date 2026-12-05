@@ -130770,7 +130770,12 @@
     "colore": "WHITE WITH LIGHT REDDISH",
     "padre": "auto_4653",
     "madre": "auto_8167",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8168.jpg",
+      "images/auto_8168_2.jpg",
+      "images/auto_8168_3.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_8169",
