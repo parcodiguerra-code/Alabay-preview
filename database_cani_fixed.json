@@ -88423,7 +88423,12 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_5519",
     "madre": "auto_5520",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5522.jpg",
+      "images/auto_5522_2.jpg",
+      "images/auto_5522_3.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_5526",
