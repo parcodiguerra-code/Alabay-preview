@@ -60073,7 +60073,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_3761",
     "madre": "auto_3762",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3760.jpg",
+      "images/auto_3760_2.jpg",
+      "images/auto_3760_3.jpg",
+      "images/auto_3760_4.jpg",
+      "images/auto_3760_5.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_3759",
