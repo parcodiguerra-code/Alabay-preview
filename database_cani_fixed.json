@@ -87477,7 +87477,14 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "dog1244",
     "madre": "auto_5460",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5461.jpg",
+      "images/auto_5461_2.jpg",
+      "images/auto_5461_3.jpg",
+      "images/auto_5461_4.jpg",
+      "images/auto_5461_5.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_5462",
