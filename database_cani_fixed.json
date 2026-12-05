@@ -41345,7 +41345,10 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_2594",
     "madre": "auto_2585",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2602.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_2604",
