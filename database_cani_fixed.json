@@ -120715,7 +120715,14 @@
     "colore": "LIGHT FAWN",
     "padre": "auto_3032",
     "madre": "auto_7534",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7535.jpg",
+      "images/auto_7535_2.jpg",
+      "images/auto_7535_3.jpg",
+      "images/auto_7535_4.jpg",
+      "images/auto_7535_5.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_7536",
