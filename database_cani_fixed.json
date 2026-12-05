@@ -194005,9 +194005,15 @@
     "colore": "WHITE WITH BLACK",
     "padre": "",
     "madre": "",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_12055.jpg",
+      "images/auto_12055_2.jpg",
+      "images/auto_12055_3.jpg",
+      "images/auto_12055_4.jpg",
+      "images/auto_12055_5.jpg"
+    ],
     "note_en": "Taken from Tajikistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_12056",
