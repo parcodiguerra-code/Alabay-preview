@@ -18383,7 +18383,11 @@
     "colore": "REDDISH WITH BLACK AND WHITE",
     "padre": "auto_0864",
     "madre": "auto_0804",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0860.jpg",
+      "images/auto_0860_2.jpg"
+    ],
+    "lastModified": "2026-12-05"
   },
   {
     "id": "auto_0861",
