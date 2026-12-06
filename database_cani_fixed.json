@@ -171665,7 +171665,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4767",
     "madre": "auto_8760",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10646.jpg",
+      "images/auto_10646_2.jpg",
+      "images/auto_10646_3.jpg",
+      "images/auto_10646_4.jpg"
+    ],
+    "lastModified": "2026-12-06"
   },
   {
     "id": "auto_10647",
