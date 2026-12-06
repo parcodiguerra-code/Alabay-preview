@@ -203193,7 +203193,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_12583",
     "madre": "auto_12166",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12628.jpg",
+      "images/auto_12628_2.jpg"
+    ],
+    "lastModified": "2026-12-06"
   },
   {
     "id": "auto_12629",
