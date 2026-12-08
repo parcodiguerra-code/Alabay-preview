@@ -202505,8 +202505,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_12584",
     "madre": "auto_12586",
-    "foto_list": [],
-    "lastModified": "2026-10-09"
+    "foto_list": [
+      "images/auto_12585.jpg",
+      "images/auto_12585_2.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_12588",
