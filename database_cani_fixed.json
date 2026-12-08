@@ -20181,7 +20181,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog1238",
     "madre": "auto_6792",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1242.jpg",
+      "images/dog1242_2.jpg",
+      "images/dog1242_3.jpg",
+      "images/dog1242_4.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_0933",
