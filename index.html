@@ -1372,7 +1372,10 @@ table.lst.mtCmp td.mtCmpK{min-width:120px}
 </style>
 
 <script>/* splash (11/10/2026): si salta solo se è stato chiuso da meno di 30 minuti (ricarica, cambio lingua, link a un cane);
-   dopo una pausa ricompare, anche nelle schede che sul telefono restano aperte per giorni */try{var _sp=Number(localStorage.getItem('alabaySplashAt')||0);if(_sp&&Date.now()-_sp<30*60000)document.documentElement.className+=' noSplash';}catch(e){}</script>
+   dopo una pausa ricompare, anche nelle schede che sul telefono restano aperte per giorni */try{var _sp=Number(localStorage.getItem('alabaySplashAt')||0);if(_sp&&Date.now()-_sp<30*60000)document.documentElement.className+=' noSplash';}catch(e){}
+/* 08/12/2026: i motori di ricerca non possono «entrare»: senza questo Google vedeva solo la copertina scura.
+   Il contenuto è lo stesso dei visitatori: si salta soltanto la copertina. */
+window.ALABAY_BOT=/bot|crawl|spider|slurp|Google-InspectionTool|Lighthouse|Chrome-Lighthouse|facebookexternalhit|bingpreview|yandex|baidu/i.test(navigator.userAgent||'');if(window.ALABAY_BOT)document.documentElement.className+=' noSplash';</script>
 <style>html.noSplash #splashScreen{display:none!important}</style>
 </head>
 
@@ -1492,7 +1495,8 @@ table.lst.mtCmp td.mtCmpK{min-width:120px}
 
 <script>
 /* lingua: ?lang=en|it, poi la scelta salvata, poi la lingua del browser */
-var LANG=(function(){ try{ var q=/[?&]lang=(it|en|ru)\b/.exec(location.search); if(q){ localStorage.setItem('alabayLang',q[1]); return q[1]; } var v=localStorage.getItem('alabayLang'); if(v==='it'||v==='en'||v==='ru') return v; }catch(e){} var nl=navigator.language||'it'; return /^it\b/i.test(nl)?'it':/^(ru|uk|be|kk|ky|tg|uz)\b/i.test(nl)?'ru':'en'; })();
+var LANG=(function(){ try{ var q=/[?&]lang=(it|en|ru)\b/.exec(location.search); if(q){ localStorage.setItem('alabayLang',q[1]); return q[1]; } var v=localStorage.getItem('alabayLang'); if(v==='it'||v==='en'||v==='ru') return v; }catch(e){} if(window.ALABAY_BOT) return 'it';  /* 08/12/2026: per i motori di ricerca la versione italiana (come la descrizione della pagina) */
+ var nl=navigator.language||'it'; return /^it\b/i.test(nl)?'it':/^(ru|uk|be|kk|ky|tg|uz)\b/i.test(nl)?'ru':'en'; })();
 var LOC=LANG==='en'?'en-GB':LANG==='ru'?'ru-RU':'it-IT';
 /* 19/10/2026: titolo nelle tre lingue (la lingua scelta in grande, le altre due in piccolo) */
 var LANG_TITLES={it:['Database genealogico','Database genealogico dei cani da pastore dell’Asia Centrale'],en:['Pedigree database','Pedigree database of Central Asian Shepherd dogs'],ru:['Генеалогическая база данных','Генеалогическая база данных среднеазиатских овчарок']};
