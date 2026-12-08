@@ -50304,7 +50304,14 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3140",
     "madre": "auto_3141",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3153.jpg",
+      "images/auto_3153_2.jpg",
+      "images/auto_3153_3.jpg",
+      "images/auto_3153_4.jpg",
+      "images/auto_3153_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_3154",
