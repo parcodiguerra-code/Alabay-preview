@@ -142459,7 +142459,14 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_8884",
     "madre": "auto_8887",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8888.jpg",
+      "images/auto_8888_2.jpg",
+      "images/auto_8888_3.jpg",
+      "images/auto_8888_4.jpg",
+      "images/auto_8888_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_8889",
