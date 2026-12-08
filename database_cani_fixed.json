@@ -46174,7 +46174,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog0337",
     "madre": "auto_2898",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2904.jpg",
+      "images/auto_2904_2.jpg",
+      "images/auto_2904_3.jpg",
+      "images/auto_2904_4.jpg",
+      "images/auto_2904_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_2905",
