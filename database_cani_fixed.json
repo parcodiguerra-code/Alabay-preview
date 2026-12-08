@@ -52200,7 +52200,14 @@
     "colore": "REDDISH WITH WHITE AND BLACK",
     "padre": "auto_3267",
     "madre": "auto_3264",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3266.jpg",
+      "images/auto_3266_2.jpg",
+      "images/auto_3266_3.jpg",
+      "images/auto_3266_4.jpg",
+      "images/auto_3266_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_3267",
