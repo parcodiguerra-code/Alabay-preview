@@ -38505,10 +38505,17 @@
     "pedigree": "",
     "birth": "1994-01-07",
     "note": "",
-    "colore": "WHITE WITH BLACK",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_0001",
     "madre": "auto_0002",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2418.jpg",
+      "images/auto_2418_2.jpg",
+      "images/auto_2418_3.jpg",
+      "images/auto_2418_4.jpg",
+      "images/auto_2418_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_2419",
