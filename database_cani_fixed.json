@@ -88439,7 +88439,14 @@
     "colore": "WHITE",
     "padre": "auto_5515",
     "madre": "auto_5437",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5518.jpg",
+      "images/auto_5518_2.jpg",
+      "images/auto_5518_3.jpg",
+      "images/auto_5518_4.jpg",
+      "images/auto_5518_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_5519",
