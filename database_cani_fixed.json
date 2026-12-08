@@ -70590,7 +70590,14 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_2475",
     "madre": "auto_2900",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4415.jpg",
+      "images/auto_4415_2.jpg",
+      "images/auto_4415_3.jpg",
+      "images/auto_4415_4.jpg",
+      "images/auto_4415_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_4416",
