@@ -120667,7 +120667,14 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_7525",
     "madre": "auto_7521",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7526.jpg",
+      "images/auto_7526_2.jpg",
+      "images/auto_7526_3.jpg",
+      "images/auto_7526_4.jpg",
+      "images/auto_7526_5.jpg"
+    ],
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_7527",
