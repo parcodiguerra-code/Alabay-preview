@@ -99,7 +99,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 0001727",
     "birth": "",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "WHITE",
     "padre": "auto_0079",
     "madre": "auto_0080",
@@ -107,7 +107,7 @@
       "images/auto_0004.jpg",
       "images/auto_0004_2.jpg"
     ],
-    "lastModified": "2026-11-07"
+    "lastModified": "2026-12-08"
   },
   {
     "id": "auto_0005",
