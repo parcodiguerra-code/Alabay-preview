@@ -206687,8 +206687,12 @@
     "colore": "REDDISH",
     "padre": "",
     "madre": "",
-    "foto_list": [],
-    "lastModified": "2026-10-09"
+    "foto_list": [
+      "images/auto_12836.jpg",
+      "images/auto_12836_2.jpg",
+      "images/auto_12836_3.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_12837",
