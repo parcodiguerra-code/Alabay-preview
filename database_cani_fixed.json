@@ -202841,7 +202841,14 @@
     "colore": "DARK FAWN WITH LIGHT FAWN",
     "padre": "auto_12178",
     "madre": "auto_12593",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12598.jpg",
+      "images/auto_12598_2.jpg",
+      "images/auto_12598_3.jpg",
+      "images/auto_12598_4.jpg",
+      "images/auto_12598_5.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_12599",
