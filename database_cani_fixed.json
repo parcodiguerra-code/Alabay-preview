@@ -196183,9 +196183,15 @@
     "colore": "FAWN WITH WHITE",
     "padre": "auto_12588",
     "madre": "auto_12589",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_12177.jpg",
+      "images/auto_12177_2.jpg",
+      "images/auto_12177_3.jpg",
+      "images/auto_12177_4.jpg",
+      "images/auto_12177_5.jpg"
+    ],
     "note_en": "Taken from Afghanistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_12178",
