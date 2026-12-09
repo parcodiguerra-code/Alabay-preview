@@ -52542,7 +52542,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2792",
     "madre": "auto_3285",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3286.jpg",
+      "images/auto_3286_2.jpg",
+      "images/auto_3286_3.jpg",
+      "images/auto_3286_4.jpg",
+      "images/auto_3286_5.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_3287",
