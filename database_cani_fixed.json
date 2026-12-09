@@ -202603,9 +202603,15 @@
     "colore": "FAWN WITH WHITE",
     "padre": "",
     "madre": "",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_12583.jpg",
+      "images/auto_12583_2.jpg",
+      "images/auto_12583_3.jpg",
+      "images/auto_12583_4.jpg",
+      "images/auto_12583_5.jpg"
+    ],
     "note_en": "Taken from Kyrgyzistan (Batken Region).",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_12584",
