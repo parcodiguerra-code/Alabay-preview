@@ -61939,7 +61939,14 @@
     "colore": "FAWN WITH WHITE",
     "padre": "auto_3787",
     "madre": "auto_3854",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3870.jpg",
+      "images/auto_3870_2.jpg",
+      "images/auto_3870_3.jpg",
+      "images/auto_3870_4.jpg",
+      "images/auto_3870_5.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_3871",
