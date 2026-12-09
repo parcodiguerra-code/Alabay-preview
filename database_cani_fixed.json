@@ -73840,7 +73840,14 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_0450",
     "madre": "auto_2857",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4618.jpg",
+      "images/auto_4618_2.jpg",
+      "images/auto_4618_3.jpg",
+      "images/auto_4618_4.jpg",
+      "images/auto_4618_5.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_4619",
