@@ -36398,7 +36398,12 @@
     "colore": "WHITE WITH DARK GREY",
     "padre": "auto_2283",
     "madre": "auto_2284",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2282.jpg",
+      "images/auto_2282_2.jpg",
+      "images/auto_2282_3.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_2283",
