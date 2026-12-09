@@ -74738,7 +74738,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2719",
     "madre": "auto_3767",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4673.jpg",
+      "images/auto_4673_2.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_4674",
