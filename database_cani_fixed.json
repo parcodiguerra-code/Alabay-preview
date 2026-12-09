@@ -18763,7 +18763,14 @@
     "colore": "WHITE WITH BROWN AND BLACK",
     "padre": "auto_0001",
     "madre": "auto_0881",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0880.jpg",
+      "images/auto_0880_2.jpg",
+      "images/auto_0880_3.jpg",
+      "images/auto_0880_4.jpg",
+      "images/auto_0880_5.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_0881",
