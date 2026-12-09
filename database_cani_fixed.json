@@ -61962,7 +61962,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_3870",
     "madre": "auto_3869",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3871.jpg",
+      "images/auto_3871_2.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_3872",
