@@ -78059,7 +78059,10 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0581",
     "madre": "auto_3069",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4877.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_4878",
