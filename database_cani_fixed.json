@@ -181289,7 +181289,11 @@
     "colore": "WHITE WITH BLACK AND LIGHT FAWN",
     "padre": "auto_3534",
     "madre": "auto_4442",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_11247.jpg",
+      "images/auto_11247_2.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_11248",
