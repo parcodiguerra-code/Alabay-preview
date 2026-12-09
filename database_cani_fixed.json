@@ -39908,8 +39908,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2513",
     "madre": "auto_2478",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_2512.jpg",
+      "images/auto_2512_2.jpg"
+    ],
+    "lastModified": "2026-12-09"
   },
   {
     "id": "auto_2514",
