@@ -1457,7 +1457,12 @@
     "colore": "WHITE WITH ORANGE AND BLACK",
     "padre": "auto_0069",
     "madre": "auto_0070",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0077.jpg",
+      "images/dog0077_2.jpg",
+      "images/dog0077_3.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_0071",
