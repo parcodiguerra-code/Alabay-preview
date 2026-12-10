@@ -38525,7 +38525,7 @@
   {
     "id": "auto_2416",
     "sesso": "F",
-    "name": "ALADZHA (ow. Fetisov)",
+    "name": "ALADZHA (ow. Patinskiy), b. 1997",
     "allevatore": "O. MELNICHENKO",
     "proprietario": "A. FETISOV - B. PATINSKIY",
     "paese": "UKRAINE",
@@ -38533,10 +38533,17 @@
     "pedigree": "UKU R 00227798",
     "birth": "1997-01-10",
     "note": "",
-    "colore": "REDDISH WITH WHITE",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_2413",
     "madre": "auto_0002",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2416.jpg",
+      "images/auto_2416_2.jpg",
+      "images/auto_2416_3.jpg",
+      "images/auto_2416_4.jpg",
+      "images/auto_2416_5.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_2417",
