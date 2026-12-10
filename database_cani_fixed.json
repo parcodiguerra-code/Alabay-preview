@@ -236,18 +236,22 @@
   {
     "id": "auto_0011",
     "sesso": "M",
-    "name": "TOHMET (ow. Vasiliev)",
+    "name": "TOHMET (ow. Elohina)",
     "allevatore": "A. VASILIEV",
-    "proprietario": "A. VASILIEV",
+    "proprietario": "A. VASILIEV - Y. ELOHINA",
     "paese": "RUSSIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF 1850419",
     "birth": "2004-12-08",
-    "note": "[Creato automaticamente come padre]",
-    "colore": "WHITE WITH ORANGE",
+    "note": "",
+    "colore": "WHITE WITH REDDISH",
     "padre": "auto_0069",
     "madre": "auto_0070",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0011.jpg",
+      "images/auto_0011_2.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_0012",
