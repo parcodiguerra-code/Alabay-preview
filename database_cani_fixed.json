@@ -202840,9 +202840,15 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_12592",
     "madre": "auto_12585",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_12593.jpg",
+      "images/auto_12593_2.jpg",
+      "images/auto_12593_3.jpg",
+      "images/auto_12593_4.jpg",
+      "images/auto_12593_5.jpg"
+    ],
     "note_en": "Taken from Kazakhstan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_12594",
