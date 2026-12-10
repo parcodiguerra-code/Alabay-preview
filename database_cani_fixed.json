@@ -10588,7 +10588,7 @@
       "images/auto_0507_5.jpg"
     ],
     "note_en": "This male has Great Dane blood and unknown paternal ancestry, while his mother is a Caucasian Shepherd Dog.",
-    "lastModified": "2026-12-08"
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_0508",
@@ -115592,12 +115592,8 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2081",
     "madre": "auto_2082",
-    "foto_list": [
-      "images/auto_7202.jpg",
-      "images/auto_7202_2.jpg",
-      "images/auto_7202_3.jpg"
-    ],
-    "lastModified": "2026-10-30"
+    "foto_list": [],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_7203",
