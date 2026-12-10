@@ -10066,7 +10066,14 @@
     "colore": "WHITE",
     "padre": "dog1123",
     "madre": "auto_0859",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0478.jpg",
+      "images/auto_0478_2.jpg",
+      "images/auto_0478_3.jpg",
+      "images/auto_0478_4.jpg",
+      "images/auto_0478_5.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "dog0589",
