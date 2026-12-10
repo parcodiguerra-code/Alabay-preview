@@ -36926,9 +36926,14 @@
     "colore": "BLACK WITH WHITE AND REDDISH",
     "padre": "auto_2254",
     "madre": "auto_2311",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_2314.jpg",
+      "images/auto_2314_2.jpg",
+      "images/auto_2314_3.jpg",
+      "images/auto_2314_4.jpg"
+    ],
     "note_en": "Taken from Kazakhstan.",
-    "lastModified": "2026-10-20"
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_2315",
