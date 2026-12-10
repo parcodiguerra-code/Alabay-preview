@@ -351,9 +351,15 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0048",
     "madre": "auto_0049",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_0016.jpg",
+      "images/auto_0016_2.jpg",
+      "images/auto_0016_3.jpg",
+      "images/auto_0016_4.jpg",
+      "images/auto_0016_5.jpg"
+    ],
     "note_en": "Exported from Turkmenistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_0017",
