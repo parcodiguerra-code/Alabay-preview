@@ -97446,7 +97446,14 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_4971",
     "madre": "auto_6072",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6074.jpg",
+      "images/auto_6074_2.jpg",
+      "images/auto_6074_3.jpg",
+      "images/auto_6074_4.jpg",
+      "images/auto_6074_5.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_6076",
