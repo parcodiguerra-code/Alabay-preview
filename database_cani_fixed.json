@@ -198348,8 +198348,10 @@
     "colore": "WHITE WITH LIGHT GREY",
     "padre": "auto_12313",
     "madre": "auto_12314",
-    "foto_list": [],
-    "lastModified": "2026-10-11"
+    "foto_list": [
+      "images/auto_12315.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_12316",
