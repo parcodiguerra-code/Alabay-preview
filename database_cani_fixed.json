@@ -86929,7 +86929,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_3476",
     "madre": "auto_5394",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5420.jpg",
+      "images/auto_5420_2.jpg",
+      "images/auto_5420_3.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_5421",
