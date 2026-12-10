@@ -203325,7 +203325,13 @@
     "colore": "LIGHT GREY",
     "padre": "auto_12623",
     "madre": "auto_12624",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12621.jpg",
+      "images/auto_12621_2.jpg",
+      "images/auto_12621_3.jpg",
+      "images/auto_12621_4.jpg"
+    ],
+    "lastModified": "2026-12-10"
   },
   {
     "id": "auto_12622",
