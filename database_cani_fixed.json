@@ -116010,18 +116010,22 @@
   {
     "id": "auto_7223",
     "sesso": "M",
-    "name": "AKGUSH (ow. Kenon)",
+    "name": "AGUSH (ow. Vedenin)",
     "allevatore": "Y. VALKOSOVSKIY",
-    "proprietario": "KENON",
+    "proprietario": "KENON - V. VEDENIN",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU 0054438",
     "birth": "2008-12-05",
     "note": "",
     "colore": "WHITE",
     "padre": "auto_5049",
     "madre": "auto_7213",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7223.jpg",
+      "images/auto_7223_2.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_7224",
