@@ -79986,16 +79986,23 @@
     "sesso": "F",
     "name": "BAGANA KAN ATILA",
     "allevatore": "I. STOYCHEV",
-    "proprietario": "P. NEMETH",
+    "proprietario": "G. KUN - P. NEMETH",
     "paese": "BULGARIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "2013-02-06",
     "note": "",
-    "colore": "WHITE WITH ORANGE",
+    "colore": "WHITE WITH REDDISH",
     "padre": "auto_3756",
     "madre": "auto_4986",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4987.jpg",
+      "images/auto_4987_2.jpg",
+      "images/auto_4987_3.jpg",
+      "images/auto_4987_4.jpg",
+      "images/auto_4987_5.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_4988",
