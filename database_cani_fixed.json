@@ -231379,5 +231379,28 @@
       "images/auto_14330.jpg"
     ],
     "lastModified": "2026-12-11"
+  },
+  {
+    "id": "auto_14331",
+    "sesso": "F",
+    "name": "S- AKIRA (ow. Tudorie)",
+    "allevatore": "S. TRETYAK",
+    "proprietario": "M. TUDORIE",
+    "paese": "UKRAINE",
+    "colore": "WHITE",
+    "tipo": "",
+    "pedigree": "UKU 0090149",
+    "birth": "2010-03-01",
+    "note": "",
+    "padre": "",
+    "madre": "auto_5634",
+    "foto_list": [
+      "images/auto_14331.jpg",
+      "images/auto_14331_2.jpg",
+      "images/auto_14331_3.jpg",
+      "images/auto_14331_4.jpg",
+      "images/auto_14331_5.jpg"
+    ],
+    "lastModified": "2026-12-11"
   }
 ]
