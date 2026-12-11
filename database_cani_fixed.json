@@ -14997,7 +14997,13 @@
     "colore": "REDDISH",
     "padre": "auto_0719",
     "madre": "auto_0720",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0716.jpg",
+      "images/auto_0716_2.jpg",
+      "images/auto_0716_3.jpg",
+      "images/auto_0716_4.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "dog0906",
