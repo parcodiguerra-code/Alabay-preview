@@ -9247,8 +9247,14 @@
     "colore": "WHITE WITH LIGHT ORANGE",
     "padre": "auto_0432",
     "madre": "auto_0418",
-    "foto_list": [],
-    "lastModified": "2026-12-01",
+    "foto_list": [
+      "images/auto_0440.jpg",
+      "images/auto_0440_2.jpg",
+      "images/auto_0440_3.jpg",
+      "images/auto_0440_4.jpg",
+      "images/auto_0440_5.jpg"
+    ],
+    "lastModified": "2026-12-11",
     "note_en": "Taken from Turkmenistan."
   },
   {
