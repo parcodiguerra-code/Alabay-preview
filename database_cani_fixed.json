@@ -231281,5 +231281,24 @@
       "images/auto_14327_3.jpg"
     ],
     "lastModified": "2026-12-04"
+  },
+  {
+    "id": "auto_14328",
+    "sesso": "F",
+    "name": "AZERI HARCOS TALIBAH",
+    "allevatore": "G. KUN",
+    "proprietario": "G. KOMAROMI",
+    "paese": "HUNGARY",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_6987",
+    "madre": "auto_4987",
+    "foto_list": [
+      "images/auto_14328.jpg"
+    ],
+    "lastModified": "2026-12-11"
   }
 ]
