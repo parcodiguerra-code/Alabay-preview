@@ -198423,7 +198423,13 @@
     "colore": "LIGHT FAWN",
     "padre": "auto_12315",
     "madre": "auto_7535",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12316.jpg",
+      "images/auto_12316_2.jpg",
+      "images/auto_12316_3.jpg",
+      "images/auto_12316_4.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_12317",
