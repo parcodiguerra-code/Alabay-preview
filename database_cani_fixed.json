@@ -22709,7 +22709,11 @@
     "colore": "WHITE WITH TIGER STRIPES",
     "padre": "auto_0791",
     "madre": "auto_1155",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1034.jpg",
+      "images/auto_1034_2.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "dog1394",
