@@ -14994,7 +14994,7 @@
     "pedigree": "RKF R 0006142",
     "birth": "",
     "note": "",
-    "colore": "REDDISH",
+    "colore": "REDDISH WITH WHITE",
     "padre": "auto_0719",
     "madre": "auto_0720",
     "foto_list": [
@@ -37949,7 +37949,11 @@
     "colore": "DARK GREY WITH WHITE",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2378.jpg",
+      "images/auto_2378_2.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_2379",
