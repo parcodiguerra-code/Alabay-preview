@@ -231323,5 +231323,24 @@
       "images/auto_14329_5.jpg"
     ],
     "lastModified": "2026-12-11"
+  },
+  {
+    "id": "auto_14330",
+    "sesso": "M",
+    "name": "AZERI HARCOS TIMURKHAN",
+    "allevatore": "G. KUN",
+    "proprietario": "S. PAP",
+    "paese": "HUNGARY",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH FAWN",
+    "padre": "auto_6987",
+    "madre": "auto_4987",
+    "foto_list": [
+      "images/auto_14330.jpg"
+    ],
+    "lastModified": "2026-12-11"
   }
 ]
