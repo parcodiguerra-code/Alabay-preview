@@ -38330,7 +38330,13 @@
     "colore": "WHITE WITH LIGHT ORANGE",
     "padre": "auto_0412",
     "madre": "auto_0971",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2398.jpg",
+      "images/auto_2398_2.jpg",
+      "images/auto_2398_3.jpg",
+      "images/auto_2398_4.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_2399",
