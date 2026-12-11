@@ -15032,7 +15032,10 @@
     "colore": "WHITE",
     "padre": "auto_2378",
     "madre": "auto_2377",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0718.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "dog0909",
