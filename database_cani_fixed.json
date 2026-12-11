@@ -223359,7 +223359,13 @@
     "colore": "LIGHT FAWN",
     "padre": "auto_12583",
     "madre": "auto_12593",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_13872.jpg",
+      "images/auto_13872_2.jpg",
+      "images/auto_13872_3.jpg",
+      "images/auto_13872_4.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_13873",
