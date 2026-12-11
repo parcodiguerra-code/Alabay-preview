@@ -25918,7 +25918,13 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_0775",
     "madre": "auto_0773",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1604.jpg",
+      "images/dog1604_2.jpg",
+      "images/dog1604_3.jpg",
+      "images/dog1604_4.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "dog1606",
