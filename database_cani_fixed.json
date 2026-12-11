@@ -15051,7 +15051,14 @@
     "colore": "WHITE",
     "padre": "auto_0716",
     "madre": "auto_0718",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0909.jpg",
+      "images/dog0909_2.jpg",
+      "images/dog0909_3.jpg",
+      "images/dog0909_4.jpg",
+      "images/dog0909_5.jpg"
+    ],
+    "lastModified": "2026-12-11"
   },
   {
     "id": "auto_0719",
