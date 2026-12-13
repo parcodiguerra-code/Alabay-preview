@@ -55071,7 +55071,7 @@
   {
     "id": "auto_3434",
     "sesso": "M",
-    "name": "SHERHAN (ow. Abramov)",
+    "name": "SHER-HAN (ow. Abramov)",
     "allevatore": "M. ASANOV",
     "proprietario": "A. ZHIGUN - P. ABRAMOV",
     "paese": "RUSSIA",
@@ -55082,7 +55082,14 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_3428",
     "madre": "auto_3433",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3434.jpg",
+      "images/auto_3434_2.jpg",
+      "images/auto_3434_3.jpg",
+      "images/auto_3434_4.jpg",
+      "images/auto_3434_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_3435",
