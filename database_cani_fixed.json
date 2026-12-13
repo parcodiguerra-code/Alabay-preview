@@ -19367,7 +19367,14 @@
     "colore": "WHITE WITH REDDISH AND BLACK",
     "padre": "dog0778",
     "madre": "auto_3013",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1182.jpg",
+      "images/dog1182_2.jpg",
+      "images/dog1182_3.jpg",
+      "images/dog1182_4.jpg",
+      "images/dog1182_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "dog1185",
