@@ -72388,7 +72388,7 @@
   {
     "id": "auto_4515",
     "sesso": "F",
-    "name": "ALISA (ow. Abramov)",
+    "name": "U-ALISA (ow. Abramov)",
     "allevatore": "BOBRENKO",
     "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
     "paese": "RUSSIA",
@@ -72408,7 +72408,7 @@
     "id": "auto_4516",
     "sesso": "F",
     "name": "SARY SHAYTAN TANA",
-    "allevatore": "P. ABRAMOV",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
     "proprietario": "KENNEL \"AK BULAK\"",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -72418,7 +72418,8 @@
     "colore": "WHITE WITH FAWN AND BLACK",
     "padre": "auto_3012",
     "madre": "auto_4515",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_4517",
@@ -231697,6 +231698,27 @@
       "images/auto_14339_2.jpg",
       "images/auto_14339_3.jpg",
       "images/auto_14339_4.jpg"
+    ],
+    "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14340",
+    "sesso": "F",
+    "name": "SARY SHAYTAN O-UMKA",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2002-11-07",
+    "note": "",
+    "padre": "auto_6684",
+    "madre": "auto_4515",
+    "foto_list": [
+      "images/auto_14340.jpg",
+      "images/auto_14340_2.jpg",
+      "images/auto_14340_3.jpg"
     ],
     "lastModified": "2026-12-13"
   }
