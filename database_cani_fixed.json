@@ -127912,7 +127912,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_6684",
     "madre": "auto_3554",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7965.jpg",
+      "images/auto_7965_2.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_7966",
