@@ -127882,7 +127882,14 @@
     "colore": "WHITE",
     "padre": "auto_7526",
     "madre": "auto_7960",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7961.jpg",
+      "images/auto_7961_2.jpg",
+      "images/auto_7961_3.jpg",
+      "images/auto_7961_4.jpg",
+      "images/auto_7961_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_7962",
