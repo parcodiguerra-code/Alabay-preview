@@ -202440,7 +202440,14 @@
     "colore": "WHITE",
     "padre": "auto_12557",
     "madre": "auto_12558",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12559.jpg",
+      "images/auto_12559_2.jpg",
+      "images/auto_12559_3.jpg",
+      "images/auto_12559_4.jpg",
+      "images/auto_12559_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_12560",
