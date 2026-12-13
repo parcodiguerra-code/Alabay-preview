@@ -165130,7 +165130,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_6684",
     "madre": "auto_7052",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10207.jpg",
+      "images/auto_10207_2.jpg",
+      "images/auto_10207_3.jpg",
+      "images/auto_10207_4.jpg",
+      "images/auto_10207_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_10208",
