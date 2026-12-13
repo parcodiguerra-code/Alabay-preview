@@ -231674,5 +231674,27 @@
       "images/auto_14338_3.jpg"
     ],
     "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14339",
+    "sesso": "F",
+    "name": "SARY SHAYTAN FARIDA",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "proprietario": "N. TSIMBALOV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1695255",
+    "birth": "2004-11-04",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "padre": "auto_6684",
+    "madre": "auto_7052",
+    "foto_list": [
+      "images/auto_14339.jpg",
+      "images/auto_14339_2.jpg",
+      "images/auto_14339_3.jpg",
+      "images/auto_14339_4.jpg"
+    ],
+    "lastModified": "2026-12-13"
   }
 ]
