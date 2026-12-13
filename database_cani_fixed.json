@@ -231464,5 +231464,25 @@
       "images/auto_14331_5.jpg"
     ],
     "lastModified": "2026-12-11"
+  },
+  {
+    "id": "auto_14332",
+    "sesso": "F",
+    "name": "SARY SHAYTAN ELGIN",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2010-01-01",
+    "note": "",
+    "colore": "REDDISH WITH WHITE",
+    "padre": "auto_3434",
+    "madre": "auto_7052",
+    "foto_list": [
+      "images/auto_14332.jpg",
+      "images/auto_14332_2.jpg"
+    ],
+    "lastModified": "2026-12-13"
   }
 ]
