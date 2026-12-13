@@ -231517,5 +231517,27 @@
       "images/auto_14333_5.jpg"
     ],
     "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14334",
+    "sesso": "F",
+    "name": "SARY SHAYTAN GULAYIM",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "proprietario": "K. REKOWSKI",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2015-07-02",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "padre": "auto_13830",
+    "madre": "auto_13832",
+    "foto_list": [
+      "images/auto_14334.jpg",
+      "images/auto_14334_2.jpg",
+      "images/auto_14334_3.jpg",
+      "images/auto_14334_4.jpg"
+    ],
+    "lastModified": "2026-12-13"
   }
 ]
