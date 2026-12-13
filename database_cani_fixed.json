@@ -231574,5 +231574,28 @@
       "images/auto_14334_4.jpg"
     ],
     "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14335",
+    "sesso": "F",
+    "name": "FIRYUZA OT ORLOVYH",
+    "allevatore": "G. ORLOVA",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2008-11-23",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_7526",
+    "madre": "auto_7960",
+    "foto_list": [
+      "images/auto_14335.jpg",
+      "images/auto_14335_2.jpg",
+      "images/auto_14335_3.jpg",
+      "images/auto_14335_4.jpg",
+      "images/auto_14335_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   }
 ]
