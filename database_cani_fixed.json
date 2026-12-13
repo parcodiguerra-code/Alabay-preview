@@ -222860,8 +222860,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_7956",
     "madre": "auto_13831",
-    "foto_list": [],
-    "lastModified": "2026-12-04"
+    "foto_list": [
+      "images/auto_13832.jpg",
+      "images/auto_13832_2.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_13833",
@@ -231322,8 +231325,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_7956",
     "madre": "auto_13831",
-    "foto_list": [],
-    "lastModified": "2026-12-04"
+    "foto_list": [
+      "images/auto_14323.jpg",
+      "images/auto_14323_2.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_14324",
