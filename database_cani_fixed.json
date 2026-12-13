@@ -231619,5 +231619,22 @@
       "images/auto_14335_5.jpg"
     ],
     "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14336",
+    "sesso": "F",
+    "name": "GYULLI VIRAN AZAZEL",
+    "allevatore": "A. VESELOV",
+    "proprietario": "",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1169792",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH REDDISH",
+    "padre": "dog0778",
+    "madre": "auto_3945",
+    "foto_list": [],
+    "lastModified": "2026-12-13"
   }
 ]
