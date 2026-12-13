@@ -231636,5 +231636,22 @@
     "madre": "auto_3945",
     "foto_list": [],
     "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14337",
+    "sesso": "F",
+    "name": "ALABANDA AZAZEL II",
+    "allevatore": "",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH REDDISH",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1326327",
+    "birth": "",
+    "note": "",
+    "padre": "auto_3606",
+    "madre": "auto_14336",
+    "foto_list": [],
+    "lastModified": "2026-12-13"
   }
 ]
