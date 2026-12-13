@@ -53569,7 +53569,7 @@
   {
     "id": "auto_3339",
     "sesso": "M",
-    "name": "SHEYH IZ KONVOYA SUGUTKE",
+    "name": "SHEYH IZ KONVOYA NA SUGUTKE",
     "allevatore": "A. ARSENTYEV",
     "proprietario": "E. KUTSEL - A. ARSENTYEV - N. PAVLYUKOVA",
     "paese": "RUSSIA",
@@ -53580,7 +53580,8 @@
     "colore": "WHITE",
     "padre": "dog0589",
     "madre": "auto_3338",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_3340",
@@ -174403,7 +174404,7 @@
   {
     "id": "auto_10795",
     "sesso": "M",
-    "name": "SAGAT IZ KONVOYA SUGUTKE",
+    "name": "SAGAT IZ KONVOYA NA SUGUTKE",
     "allevatore": "A. ARSENTYEV",
     "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
     "paese": "RUSSIA",
@@ -174414,7 +174415,8 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0589",
     "madre": "auto_3338",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_10796",
@@ -231726,6 +231728,29 @@
       "images/auto_14340.jpg",
       "images/auto_14340_2.jpg",
       "images/auto_14340_3.jpg"
+    ],
+    "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14341",
+    "sesso": "F",
+    "name": "SARHANA IZ KONVOYA NA SUGUTKE",
+    "allevatore": "A. ARSENTYEV",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2004-07-27",
+    "note": "",
+    "padre": "auto_6684",
+    "madre": "auto_3338",
+    "foto_list": [
+      "images/auto_14341.jpg",
+      "images/auto_14341_2.jpg",
+      "images/auto_14341_3.jpg",
+      "images/auto_14341_4.jpg",
+      "images/auto_14341_5.jpg"
     ],
     "lastModified": "2026-12-13"
   }
