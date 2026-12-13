@@ -142311,7 +142311,14 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_5462",
     "madre": "auto_8860",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8861.jpg",
+      "images/auto_8861_2.jpg",
+      "images/auto_8861_3.jpg",
+      "images/auto_8861_4.jpg",
+      "images/auto_8861_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_8862",
