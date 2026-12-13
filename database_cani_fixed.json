@@ -231661,14 +231661,18 @@
     "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\"",
     "proprietario": "B. BROMBERG",
     "paese": "RUSSIA",
-    "colore": "REDDISH WITH WHITE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 2025447",
     "birth": "2007-02-02",
     "note": "",
+    "colore": "REDDISH WITH WHITE",
     "padre": "auto_6684",
     "madre": "auto_14337",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_14338.jpg",
+      "images/auto_14338_2.jpg",
+      "images/auto_14338_3.jpg"
+    ],
     "lastModified": "2026-12-13"
   }
 ]
