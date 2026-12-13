@@ -127788,7 +127788,14 @@
     "colore": "WHITE",
     "padre": "dog1622",
     "madre": "auto_7954",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7956.jpg",
+      "images/auto_7956_2.jpg",
+      "images/auto_7956_3.jpg",
+      "images/auto_7956_4.jpg",
+      "images/auto_7956_5.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "auto_7957",
