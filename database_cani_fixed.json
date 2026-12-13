@@ -22470,18 +22470,23 @@
   {
     "id": "auto_1028",
     "sesso": "M",
-    "name": "AFI-KAYDAR SHEYH ALI",
+    "name": "AFI-KAYDAR SHEYH-ALI",
     "allevatore": "KENNEL \"AFI\"",
     "proprietario": "V. LIPUKHIN",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
     "birth": "1991-11-29",
-    "note": "[Creato automaticamente come padre]",
-    "colore": "LIGHT BROWN WITH WHITE",
+    "note": "",
+    "colore": "FAWN WITH WHITE",
     "padre": "auto_1095",
     "madre": "dog1475",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1028.jpg",
+      "images/auto_1028_2.jpg",
+      "images/auto_1028_3.jpg"
+    ],
+    "lastModified": "2026-12-13"
   },
   {
     "id": "dog1379",
