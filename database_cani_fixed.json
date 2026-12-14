@@ -231799,5 +231799,22 @@
       "images/auto_14341_5.jpg"
     ],
     "lastModified": "2026-12-13"
+  },
+  {
+    "id": "auto_14342",
+    "sesso": "M",
+    "name": "HOSHKHOBAR (ow. Zamiralova)",
+    "allevatore": "M. MAREEVA",
+    "proprietario": "ZAMIRALOVA",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1519602",
+    "birth": "",
+    "note": "",
+    "padre": "auto_6665",
+    "madre": "auto_4553",
+    "foto_list": [],
+    "lastModified": "2026-12-14"
   }
 ]
