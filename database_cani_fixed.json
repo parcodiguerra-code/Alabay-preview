@@ -13756,7 +13756,7 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "RKF R 0000165",
     "birth": "1983-01-01",
-    "note": "Preso in Turkmenistan.",
+    "note": "Preso dal Turkmenistan.",
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0663",
     "madre": "auto_0664",
@@ -13767,7 +13767,8 @@
       "images/dog0821_4.jpg"
     ],
     "lastModified": "2026-12-14",
-    "note_en": "Taken from Turkmenistan."
+    "note_en": "Taken from Turkmenistan.",
+    "segnala_discendenza": true
   },
   {
     "id": "auto_0665",
