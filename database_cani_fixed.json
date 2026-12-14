@@ -196450,9 +196450,15 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_12170",
     "madre": "auto_12171",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_12169.jpg",
+      "images/auto_12169_2.jpg",
+      "images/auto_12169_3.jpg",
+      "images/auto_12169_4.jpg",
+      "images/auto_12169_5.jpg"
+    ],
     "note_en": "Taken from Tajikistan to Kazakhstan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_12173",
