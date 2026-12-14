@@ -1048,13 +1048,16 @@
     "proprietario": "DZHORAEV",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
-    "pedigree": "RKF P 0008002",
+    "pedigree": "RKF R 0008002",
     "birth": "",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "dog0071",
     "madre": "dog0565",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0051.jpg"
+    ],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_0052",
