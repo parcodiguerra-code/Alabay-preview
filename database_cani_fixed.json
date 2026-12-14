@@ -206782,7 +206782,12 @@
     "colore": "WHITE",
     "padre": "auto_8077",
     "madre": "auto_8075",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12813.jpg",
+      "images/auto_12813_2.jpg",
+      "images/auto_12813_3.jpg"
+    ],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_12814",
