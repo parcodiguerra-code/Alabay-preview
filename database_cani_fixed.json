@@ -196628,9 +196628,15 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "",
     "madre": "",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_12182.jpg",
+      "images/auto_12182_2.jpg",
+      "images/auto_12182_3.jpg",
+      "images/auto_12182_4.jpg",
+      "images/auto_12182_5.jpg"
+    ],
     "note_en": "Taken from Kyrgyzistan (Batken Region).",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_12183",
