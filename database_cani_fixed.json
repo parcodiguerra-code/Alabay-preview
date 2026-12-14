@@ -138800,9 +138800,15 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "",
     "madre": "",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_8644.jpg",
+      "images/auto_8644_2.jpg",
+      "images/auto_8644_3.jpg",
+      "images/auto_8644_4.jpg",
+      "images/auto_8644_5.jpg"
+    ],
     "note_en": "Five times Champion of Tajikistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_8645",
