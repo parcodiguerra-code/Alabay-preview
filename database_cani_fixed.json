@@ -94459,7 +94459,13 @@
     "colore": "WHITE",
     "padre": "auto_5876",
     "madre": "auto_5873",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5877.jpg",
+      "images/auto_5877_2.jpg",
+      "images/auto_5877_3.jpg",
+      "images/auto_5877_4.jpg"
+    ],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_5878",
