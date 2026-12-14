@@ -8570,9 +8570,13 @@
     "padre": "auto_0046",
     "madre": "auto_0110",
     "foto_list": [
-      "images/dog0500.jpg"
+      "images/dog0500.jpg",
+      "images/dog0500_2.jpg",
+      "images/dog0500_3.jpg",
+      "images/dog0500_4.jpg",
+      "images/dog0500_5.jpg"
     ],
-    "lastModified": "2026-11-18"
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_0407",
