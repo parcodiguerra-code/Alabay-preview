@@ -15179,7 +15179,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0719",
     "madre": "auto_0720",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0722.jpg",
+      "images/auto_0722_2.jpg",
+      "images/auto_0722_3.jpg",
+      "images/auto_0722_4.jpg",
+      "images/auto_0722_5.jpg"
+    ],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "dog0914",
