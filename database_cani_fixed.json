@@ -58791,13 +58791,14 @@
     "proprietario": "LEVIT",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU 00226198",
     "birth": "1999-06-09",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "dog0337",
     "madre": "auto_2456",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_3667",
@@ -58834,18 +58835,19 @@
   {
     "id": "auto_3669",
     "sesso": "M",
-    "name": "BATYR ALEKS UA",
+    "name": "BAY ALEKS UA",
     "allevatore": "A. LEMESHKO",
     "proprietario": "A. LEMESHKO",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU 00085603",
     "birth": "",
     "note": "",
     "colore": "TIGER STRIPES WITH WHITE",
     "padre": "auto_3666",
     "madre": "auto_3668",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_3670",
