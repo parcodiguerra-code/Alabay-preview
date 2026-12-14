@@ -13760,8 +13760,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0663",
     "madre": "auto_0664",
-    "foto_list": [],
-    "lastModified": "2026-10-12",
+    "foto_list": [
+      "images/dog0821.jpg",
+      "images/dog0821_2.jpg",
+      "images/dog0821_3.jpg",
+      "images/dog0821_4.jpg"
+    ],
+    "lastModified": "2026-12-14",
     "note_en": "Taken from Turkmenistan."
   },
   {
