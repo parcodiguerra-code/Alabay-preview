@@ -37949,7 +37949,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "dog0806",
     "madre": "auto_2371",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2372.jpg",
+      "images/auto_2372_2.jpg",
+      "images/auto_2372_3.jpg",
+      "images/auto_2372_4.jpg"
+    ],
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_2373",
