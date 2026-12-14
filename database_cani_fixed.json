@@ -231816,5 +231816,28 @@
     "madre": "auto_4553",
     "foto_list": [],
     "lastModified": "2026-12-14"
+  },
+  {
+    "id": "auto_14343",
+    "sesso": "F",
+    "name": "SARY SHAYTAN SURRAYA",
+    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "proprietario": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "paese": "RUSSIA",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2010566",
+    "birth": "2006-11-09",
+    "note": "",
+    "padre": "auto_14342",
+    "madre": "auto_7052",
+    "foto_list": [
+      "images/auto_14343.jpg",
+      "images/auto_14343_2.jpg",
+      "images/auto_14343_3.jpg",
+      "images/auto_14343_4.jpg",
+      "images/auto_14343_5.jpg"
+    ],
+    "lastModified": "2026-12-14"
   }
 ]
