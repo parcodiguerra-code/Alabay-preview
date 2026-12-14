@@ -94583,9 +94583,15 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_5877",
     "madre": "auto_5884",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_5885.jpg",
+      "images/auto_5885_2.jpg",
+      "images/auto_5885_3.jpg",
+      "images/auto_5885_4.jpg",
+      "images/auto_5885_5.jpg"
+    ],
     "note_en": "Imported from Turkmenistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-14"
   },
   {
     "id": "auto_5887",
