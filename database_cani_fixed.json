@@ -9599,7 +9599,10 @@
     "colore": "WHITE",
     "padre": "dog0559",
     "madre": "dog0560",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0454.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "dog0558",
