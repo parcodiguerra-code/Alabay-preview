@@ -10688,7 +10688,11 @@
     "colore": "ORANGE WITH WHITE AND BLACK",
     "padre": "auto_0626",
     "madre": "dog1601",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0509.jpg",
+      "images/auto_0509_2.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "dog0628",
