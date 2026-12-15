@@ -50331,7 +50331,12 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0033",
     "madre": "auto_3139",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3138.jpg",
+      "images/auto_3138_2.jpg",
+      "images/auto_3138_3.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_3139",
