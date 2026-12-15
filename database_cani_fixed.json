@@ -64444,7 +64444,10 @@
     "colore": "WHITE",
     "padre": "auto_0069",
     "madre": "auto_0034",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4009.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_4010",
