@@ -32490,7 +32490,10 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0647",
     "madre": "dog0631",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1399.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "dog2017",
