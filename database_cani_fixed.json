@@ -86335,7 +86335,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4528",
     "madre": "auto_0473",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5365.jpg",
+      "images/auto_5365_2.jpg",
+      "images/auto_5365_3.jpg",
+      "images/auto_5365_4.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_5366",
