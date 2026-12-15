@@ -36832,9 +36832,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2295",
     "madre": "auto_2298",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_2297.jpg"
+    ],
     "note_en": "81 cm at the withers.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_2298",
