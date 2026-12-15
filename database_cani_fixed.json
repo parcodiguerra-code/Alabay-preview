@@ -231938,5 +231938,24 @@
       "images/auto_14343_5.jpg"
     ],
     "lastModified": "2026-12-14"
+  },
+  {
+    "id": "auto_14344",
+    "sesso": "F",
+    "name": "TARA (ow. Kurbanov)",
+    "allevatore": "A. VASILIEV",
+    "proprietario": "B. KURBANOV",
+    "paese": "RUSSIA",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "2008-01-11",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_4533",
+    "madre": "auto_0047",
+    "foto_list": [
+      "images/auto_14344.jpg"
+    ],
+    "lastModified": "2026-12-15"
   }
 ]
