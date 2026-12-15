@@ -10977,7 +10977,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_0495",
     "madre": "auto_0524",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0647.jpg",
+      "images/dog0647_2.jpg",
+      "images/dog0647_3.jpg",
+      "images/dog0647_4.jpg",
+      "images/dog0647_5.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_0525",
