@@ -35942,11 +35942,15 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "UCHM R 013896",
     "birth": "1998-11-28",
-    "note": "[Creato automaticamente come madre]",
+    "note": "",
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0412",
     "madre": "auto_2221",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2237.jpg",
+      "images/auto_2237_2.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_2238",
