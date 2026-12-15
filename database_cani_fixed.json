@@ -201692,7 +201692,10 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3138",
     "madre": "auto_3136",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12495.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_12496",
