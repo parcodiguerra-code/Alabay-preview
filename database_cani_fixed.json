@@ -57103,7 +57103,7 @@
   {
     "id": "auto_3557",
     "sesso": "F",
-    "name": "VADIR-NISA (ow. Ananyeva)",
+    "name": "BADIR-NISA (ow. Ananyeva)",
     "allevatore": "T. RYBACHKO",
     "proprietario": "L. ANANYEVA",
     "paese": "UKRAINE",
@@ -57114,7 +57114,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog1251",
     "madre": "auto_0938",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3557.jpg",
+      "images/auto_3557_2.jpg",
+      "images/auto_3557_3.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_3558",
