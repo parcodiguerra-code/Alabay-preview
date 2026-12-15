@@ -85832,7 +85832,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5321",
     "madre": "auto_5339",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5340.jpg",
+      "images/auto_5340_2.jpg",
+      "images/auto_5340_3.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_5341",
