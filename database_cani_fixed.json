@@ -13004,8 +13004,12 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0420",
     "madre": "auto_0421",
-    "foto_list": [],
-    "lastModified": "2026-10-09"
+    "foto_list": [
+      "images/auto_0637.jpg",
+      "images/auto_0637_2.jpg",
+      "images/auto_0637_3.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_0477",
