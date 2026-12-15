@@ -9342,7 +9342,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0069",
     "madre": "auto_0034",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0541.jpg",
+      "images/dog0541_2.jpg",
+      "images/dog0541_3.jpg",
+      "images/dog0541_4.jpg",
+      "images/dog0541_5.jpg"
+    ],
+    "lastModified": "2026-12-15"
   },
   {
     "id": "auto_0443",
