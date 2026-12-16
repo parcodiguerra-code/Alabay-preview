@@ -141933,7 +141933,13 @@
     "colore": "WHITE",
     "padre": "auto_8047",
     "madre": "auto_8815",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8817.jpg",
+      "images/auto_8817_2.jpg",
+      "images/auto_8817_3.jpg",
+      "images/auto_8817_4.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_8818",
