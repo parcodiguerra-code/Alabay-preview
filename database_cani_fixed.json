@@ -53995,7 +53995,7 @@
     "sesso": "F",
     "name": "IZARA (ow. Kucherova)",
     "allevatore": "A. ARSENTYEV",
-    "proprietario": "I. KUCHEROVA",
+    "proprietario": "I. KUCHEROVA - KENNEL \"MEDZHAL ALA\"",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF R 1266388",
@@ -54004,7 +54004,8 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2792",
     "madre": "auto_3358",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_3360",
@@ -88521,7 +88522,7 @@
     "id": "auto_5495",
     "sesso": "M",
     "name": "CH-LUBIM MEDZHAL ALA",
-    "allevatore": "KENNEK \"MEDZHAL ALA\"",
+    "allevatore": "KENNEL \"MEDZHAL ALA\"",
     "proprietario": "P. NEMETH",
     "paese": "CZECH REPUBLIC",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -88531,7 +88532,8 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_3310",
     "madre": "dog1836",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_5496",
@@ -121290,7 +121292,7 @@
     "id": "auto_7531",
     "sesso": "M",
     "name": "BAY-TAGAN MEDZHAL ALA",
-    "allevatore": "I. KUCHEROVA",
+    "allevatore": "KENNEL \"MEDZHAL ALA\"",
     "proprietario": "I. KUCHEROVA",
     "paese": "CZECH REPUBLIC",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -121300,13 +121302,14 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_2083",
     "madre": "auto_3359",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_7532",
     "sesso": "F",
     "name": "BYUL-DZHANAY MEDZHAL ALA",
-    "allevatore": "I. KUCHEROVA",
+    "allevatore": "KENNEL \"MEDZHAL ALA\"",
     "proprietario": "PROHAZKOVA",
     "paese": "CZECH REPUBLIC",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -121316,7 +121319,8 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_2083",
     "madre": "auto_3359",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_7533",
@@ -170575,7 +170579,7 @@
     "id": "auto_10533",
     "sesso": "F",
     "name": "DAURA MEDZHAL ALA",
-    "allevatore": "KENNEK \"MEDZHAL ALA\"",
+    "allevatore": "KENNEL \"MEDZHAL ALA\"",
     "proprietario": "G. STEFAN",
     "paese": "CZECH REPUBLIC",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -170585,7 +170589,8 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_5462",
     "madre": "dog1836",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_10534",
@@ -196230,7 +196235,7 @@
     "id": "auto_12143",
     "sesso": "M",
     "name": "DANISH MEDZHAL ALA",
-    "allevatore": "KENNEK \"MEDZHAL ALA\"",
+    "allevatore": "KENNEL \"MEDZHAL ALA\"",
     "proprietario": "C. DOBRE",
     "paese": "CZECH REPUBLIC",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -196240,7 +196245,8 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_5462",
     "madre": "dog1836",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_12144",
