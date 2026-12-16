@@ -232216,5 +232216,24 @@
       "images/auto_14345.jpg"
     ],
     "lastModified": "2026-12-16"
+  },
+  {
+    "id": "auto_14346",
+    "sesso": "F",
+    "name": "TURANI GLADIATOR LJUBOVA",
+    "allevatore": "L. VARSANYI",
+    "proprietario": "L. VARSANYI",
+    "paese": "HUNGARY",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2008-02-21",
+    "note": "",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "padre": "auto_3310",
+    "madre": "auto_7597",
+    "foto_list": [
+      "images/auto_14346.jpg"
+    ],
+    "lastModified": "2026-12-16"
   }
 ]
