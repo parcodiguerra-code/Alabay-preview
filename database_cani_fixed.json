@@ -108626,7 +108626,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0915",
     "madre": "auto_6751",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6752.jpg",
+      "images/auto_6752_2.jpg",
+      "images/auto_6752_3.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_6753",
