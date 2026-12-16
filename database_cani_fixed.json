@@ -141829,7 +141829,10 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "dog0924",
     "madre": "auto_8804",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8812.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_8813",
