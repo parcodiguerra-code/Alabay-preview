@@ -232178,5 +232178,24 @@
       "images/auto_14344.jpg"
     ],
     "lastModified": "2026-12-15"
+  },
+  {
+    "id": "auto_14345",
+    "sesso": "M",
+    "name": "ALI ALADZHA AYAKS",
+    "allevatore": "T. HARITONOVA",
+    "proprietario": "T. HARITONOVA",
+    "paese": "KYRGYZSTAN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2010-03-05",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_10008",
+    "madre": "auto_8808",
+    "foto_list": [
+      "images/auto_14345.jpg"
+    ],
+    "lastModified": "2026-12-16"
   }
 ]
