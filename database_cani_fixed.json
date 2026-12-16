@@ -67260,7 +67260,10 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_4174",
     "madre": "auto_4181",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4182.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_4183",
