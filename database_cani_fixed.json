@@ -57919,8 +57919,10 @@
     "colore": "WHITE WITH DARK FAWN",
     "padre": "dog0337",
     "madre": "auto_2456",
-    "foto_list": [],
-    "lastModified": "2026-10-18"
+    "foto_list": [
+      "images/auto_3604.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_3605",
