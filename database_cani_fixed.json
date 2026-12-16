@@ -9130,7 +9130,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0412",
     "madre": "auto_2221",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0433.jpg",
+      "images/auto_0433_2.jpg",
+      "images/auto_0433_3.jpg",
+      "images/auto_0433_4.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_0434",
