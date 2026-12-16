@@ -114031,7 +114031,14 @@
     "colore": "FAWN WITH WHITE",
     "padre": "dog1489",
     "madre": "dog1952",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7084.jpg",
+      "images/auto_7084_2.jpg",
+      "images/auto_7084_3.jpg",
+      "images/auto_7084_4.jpg",
+      "images/auto_7084_5.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_7085",
