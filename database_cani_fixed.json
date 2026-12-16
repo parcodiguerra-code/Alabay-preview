@@ -232235,5 +232235,28 @@
       "images/auto_14346.jpg"
     ],
     "lastModified": "2026-12-16"
+  },
+  {
+    "id": "auto_14347",
+    "sesso": "M",
+    "name": "SEJBAN (ow. Varsanyi)",
+    "allevatore": "I. KUCHEROVA",
+    "proprietario": "L. VARSANYI",
+    "paese": "CZECH REPUBLIC",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "REDDISH WITH WHITE",
+    "padre": "auto_2083",
+    "madre": "auto_3359",
+    "foto_list": [
+      "images/auto_14347.jpg",
+      "images/auto_14347_2.jpg",
+      "images/auto_14347_3.jpg",
+      "images/auto_14347_4.jpg",
+      "images/auto_14347_5.jpg"
+    ],
+    "lastModified": "2026-12-16"
   }
 ]
