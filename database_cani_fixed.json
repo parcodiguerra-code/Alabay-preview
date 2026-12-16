@@ -187898,9 +187898,15 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_11619",
     "madre": "auto_11620",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_11618.jpg",
+      "images/auto_11618_2.jpg",
+      "images/auto_11618_3.jpg",
+      "images/auto_11618_4.jpg",
+      "images/auto_11618_5.jpg"
+    ],
     "note_en": "Taken from Tajikistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_11621",
