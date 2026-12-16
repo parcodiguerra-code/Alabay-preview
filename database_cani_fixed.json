@@ -28285,9 +28285,12 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2210",
     "madre": "auto_2209",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_1232.jpg",
+      "images/auto_1232_2.jpg"
+    ],
     "note_en": "Taken from Turkmenistan.",
-    "lastModified": "2026-11-26"
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_1234",
