@@ -16339,7 +16339,11 @@
     "colore": "TRICOLOURED",
     "padre": "auto_0764",
     "madre": "dog0923",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0990.jpg",
+      "images/dog0990_2.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_0767",
