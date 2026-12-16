@@ -19972,7 +19972,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog1595",
     "madre": "auto_1181",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0915.jpg",
+      "images/auto_0915_2.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "dog1215",
