@@ -141751,7 +141751,14 @@
     "colore": "WHITE",
     "padre": "auto_4789",
     "madre": "auto_4181",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8808.jpg",
+      "images/auto_8808_2.jpg",
+      "images/auto_8808_3.jpg",
+      "images/auto_8808_4.jpg",
+      "images/auto_8808_5.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_8809",
