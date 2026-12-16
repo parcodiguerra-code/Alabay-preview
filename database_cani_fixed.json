@@ -225748,8 +225748,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_13937",
     "madre": "auto_13976",
-    "foto_list": [],
-    "lastModified": "2026-10-10"
+    "foto_list": [
+      "images/auto_13982.jpg",
+      "images/auto_13982_2.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_13983",
