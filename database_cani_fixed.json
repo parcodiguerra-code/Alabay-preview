@@ -67126,7 +67126,13 @@
     "colore": "WHITE WITH DARK FAWN AND REDDISH",
     "padre": "auto_2550",
     "madre": "auto_4172",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4174.jpg",
+      "images/auto_4174_2.jpg",
+      "images/auto_4174_3.jpg",
+      "images/auto_4174_4.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_4175",
