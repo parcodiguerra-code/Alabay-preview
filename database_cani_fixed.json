@@ -108642,7 +108642,13 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "dog1244",
     "madre": "auto_6752",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6753.jpg",
+      "images/auto_6753_2.jpg",
+      "images/auto_6753_3.jpg",
+      "images/auto_6753_4.jpg"
+    ],
+    "lastModified": "2026-12-16"
   },
   {
     "id": "auto_6754",
