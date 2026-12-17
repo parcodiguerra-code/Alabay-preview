@@ -160751,7 +160751,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3689",
     "madre": "auto_9904",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_9905.jpg",
+      "images/auto_9905_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_9906",
