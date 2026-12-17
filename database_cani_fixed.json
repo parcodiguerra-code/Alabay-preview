@@ -59914,9 +59914,12 @@
     "padre": "auto_3723",
     "madre": "dog1260",
     "foto_list": [
-      "images/auto_3724.jpg"
+      "images/auto_3724.jpg",
+      "images/auto_3724_2.jpg",
+      "images/auto_3724_3.jpg",
+      "images/auto_3724_4.jpg"
     ],
-    "lastModified": "2026-11-03"
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_3725",
