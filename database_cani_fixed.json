@@ -164917,7 +164917,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_10158",
     "madre": "auto_4164",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10169.jpg",
+      "images/auto_10169_2.jpg",
+      "images/auto_10169_3.jpg",
+      "images/auto_10169_4.jpg",
+      "images/auto_10169_5.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_10170",
