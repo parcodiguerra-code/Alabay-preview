@@ -59239,21 +59239,21 @@
   {
     "id": "auto_3682",
     "sesso": "F",
-    "name": "BAYKA (ow. Timoshenko)",
+    "name": "BAYKA (ow. Borisenko)",
     "allevatore": "Y. TIMOSHENKO",
-    "proprietario": "Y. TIMOSHENKO",
+    "proprietario": "V. BORISENKO",
     "paese": "BELARUS",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "BKO 335-001507",
     "birth": "",
     "note": "",
-    "colore": "WHITE WITH GREY",
+    "colore": "WHITE WITH FAWN",
     "padre": "auto_3681",
     "madre": "auto_2375",
     "foto_list": [
       "images/auto_3682.jpg"
     ],
-    "lastModified": "2026-12-03"
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_3683",
