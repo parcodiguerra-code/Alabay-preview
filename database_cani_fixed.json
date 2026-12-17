@@ -15408,7 +15408,12 @@
     "colore": "WHITE AND LIGHT ORANGE",
     "padre": "auto_0726",
     "madre": "auto_0727",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0923.jpg",
+      "images/dog0923_2.jpg",
+      "images/dog0923_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "dog0924",
