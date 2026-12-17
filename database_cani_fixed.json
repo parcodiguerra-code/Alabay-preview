@@ -232414,5 +232414,27 @@
       "images/auto_14349_2.jpg"
     ],
     "lastModified": "2026-12-17"
+  },
+  {
+    "id": "auto_14350",
+    "sesso": "M",
+    "name": "DAR AZII BARHAN",
+    "allevatore": "I. YAVOSRKAYA",
+    "proprietario": "I. YAVOSRKAYA",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2014-12-01",
+    "note": "",
+    "colore": "BLACK WITH WHITE",
+    "padre": "auto_14348",
+    "madre": "auto_10607",
+    "foto_list": [
+      "images/auto_14350.jpg",
+      "images/auto_14350_2.jpg",
+      "images/auto_14350_3.jpg",
+      "images/auto_14350_4.jpg"
+    ],
+    "lastModified": "2026-12-17"
   }
 ]
