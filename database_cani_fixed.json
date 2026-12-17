@@ -133255,7 +133255,12 @@
     "colore": "WHITE",
     "padre": "auto_7625",
     "madre": "auto_8281",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8282.jpg",
+      "images/auto_8282_2.jpg",
+      "images/auto_8282_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_8283",
