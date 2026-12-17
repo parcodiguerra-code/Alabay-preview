@@ -72069,7 +72069,14 @@
     "colore": "WHITE",
     "padre": "auto_4233",
     "madre": "auto_3819",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4481.jpg",
+      "images/auto_4481_2.jpg",
+      "images/auto_4481_3.jpg",
+      "images/auto_4481_4.jpg",
+      "images/auto_4481_5.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_4482",
