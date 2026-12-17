@@ -171920,14 +171920,20 @@
     "colore": "BLACK WITH WHITE AND REDDISH",
     "padre": "auto_10601",
     "madre": "auto_10607",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10609.jpg",
+      "images/auto_10609_2.jpg",
+      "images/auto_10609_3.jpg",
+      "images/auto_10609_4.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_10610",
     "sesso": "M",
     "name": "DAR AZII VAYDAR",
     "allevatore": "I. YAVORSKAYA",
-    "proprietario": "",
+    "proprietario": "I. YAVORSKAYA",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
