@@ -171904,7 +171904,11 @@
     "colore": "BLACK WITH LIGHT FAWN",
     "padre": "auto_10601",
     "madre": "auto_10607",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10608.jpg",
+      "images/auto_10608_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_10609",
