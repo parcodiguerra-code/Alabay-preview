@@ -131419,7 +131419,12 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_8165",
     "madre": "auto_7620",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8167.jpg",
+      "images/auto_8167_2.jpg",
+      "images/auto_8167_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_8168",
