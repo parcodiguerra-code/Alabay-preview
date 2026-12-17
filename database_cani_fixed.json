@@ -53826,7 +53826,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2792",
     "madre": "auto_2237",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3343.jpg",
+      "images/auto_3343_2.jpg",
+      "images/auto_3343_3.jpg",
+      "images/auto_3343_4.jpg",
+      "images/auto_3343_5.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_3345",
