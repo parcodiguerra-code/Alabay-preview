@@ -232473,5 +232473,25 @@
       "images/auto_14351_4.jpg"
     ],
     "lastModified": "2026-12-17"
+  },
+  {
+    "id": "auto_14352",
+    "sesso": "F",
+    "name": "SABIRA (ow. Borisenko)",
+    "allevatore": "Y. TIMOSHENKO",
+    "proprietario": "D. BORISENKO",
+    "paese": "RUSSIA",
+    "colore": "REDDISH WITH WHITE AND BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "BKO 335-003722",
+    "birth": "2010-02-04",
+    "note": "",
+    "padre": "auto_3689",
+    "madre": "auto_3682",
+    "foto_list": [
+      "images/auto_14352.jpg",
+      "images/auto_14352_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   }
 ]
