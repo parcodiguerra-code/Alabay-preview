@@ -5747,7 +5747,11 @@
     "colore": "WHITE",
     "padre": "auto_0001",
     "madre": "auto_0002",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0267.jpg",
+      "images/auto_0267_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_0268",
