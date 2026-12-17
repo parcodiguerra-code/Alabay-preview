@@ -171974,7 +171974,12 @@
     "colore": "BLACK WITH WHITE AND REDDISH",
     "padre": "auto_10601",
     "madre": "auto_10607",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10611.jpg",
+      "images/auto_10611_2.jpg",
+      "images/auto_10611_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_10612",
