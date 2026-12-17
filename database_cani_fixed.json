@@ -5779,7 +5779,12 @@
     "colore": "WHITE WITH BROWN",
     "padre": "auto_0267",
     "madre": "auto_0268",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0332.jpg",
+      "images/dog0332_2.jpg",
+      "images/dog0332_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_0269",
