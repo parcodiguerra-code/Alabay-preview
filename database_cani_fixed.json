@@ -38564,7 +38564,12 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0778",
     "madre": "auto_2189",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2401.jpg",
+      "images/auto_2401_2.jpg",
+      "images/auto_2401_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_2402",
