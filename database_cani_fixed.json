@@ -232394,5 +232394,25 @@
       "images/auto_14348_3.jpg"
     ],
     "lastModified": "2026-12-17"
+  },
+  {
+    "id": "auto_14349",
+    "sesso": "F",
+    "name": "DAR AZII BRIANNA",
+    "allevatore": "I. YAVOSRKAYA",
+    "proprietario": "L. SHULGA",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2014-12-01",
+    "note": "",
+    "padre": "auto_14348",
+    "madre": "auto_10607",
+    "foto_list": [
+      "images/auto_14349.jpg",
+      "images/auto_14349_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   }
 ]
