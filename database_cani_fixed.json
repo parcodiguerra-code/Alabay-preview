@@ -184018,7 +184018,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3689",
     "madre": "auto_11357",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_11368.jpg",
+      "images/auto_11368_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_11369",
