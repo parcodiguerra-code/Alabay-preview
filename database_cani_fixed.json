@@ -40405,7 +40405,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0449",
     "madre": "auto_2520",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2523.jpg",
+      "images/auto_2523_2.jpg",
+      "images/auto_2523_3.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_2525",
