@@ -232368,5 +232368,22 @@
       "images/auto_14347_5.jpg"
     ],
     "lastModified": "2026-12-16"
+  },
+  {
+    "id": "auto_14348",
+    "sesso": "M",
+    "name": "SHAY SEP BUZGUN",
+    "allevatore": "V. MUHA",
+    "proprietario": "G. OZHOGA - G. MASLOVSKIY",
+    "paese": "BELARUS",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2012-05-01",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_3689",
+    "madre": "auto_11461",
+    "foto_list": [],
+    "lastModified": "2026-12-17"
   }
 ]
