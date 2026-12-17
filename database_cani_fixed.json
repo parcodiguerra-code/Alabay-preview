@@ -54048,8 +54048,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2792",
     "madre": "auto_3358",
-    "foto_list": [],
-    "lastModified": "2026-12-16"
+    "foto_list": [
+      "images/auto_3359.jpg",
+      "images/auto_3359_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_3360",
