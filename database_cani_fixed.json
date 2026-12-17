@@ -232436,5 +232436,27 @@
       "images/auto_14350_4.jpg"
     ],
     "lastModified": "2026-12-17"
+  },
+  {
+    "id": "auto_14351",
+    "sesso": "F",
+    "name": "DAR AZII HELGA",
+    "allevatore": "I. YAVORSKAYA",
+    "proprietario": "J. BARTON",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2020-11-08",
+    "note": "",
+    "padre": "auto_14350",
+    "madre": "auto_10606",
+    "foto_list": [
+      "images/auto_14351.jpg",
+      "images/auto_14351_2.jpg",
+      "images/auto_14351_3.jpg",
+      "images/auto_14351_4.jpg"
+    ],
+    "lastModified": "2026-12-17"
   }
 ]
