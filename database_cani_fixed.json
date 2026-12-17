@@ -183988,7 +183988,11 @@
     "colore": "LIGHT REDDISH WITH WHITE AND FAWN",
     "padre": "auto_11355",
     "madre": "auto_11363",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_11367.jpg",
+      "images/auto_11367_2.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_11368",
