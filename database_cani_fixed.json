@@ -103725,7 +103725,14 @@
     "colore": "WHITE WITH GREY",
     "padre": "dog0997",
     "madre": "auto_6444",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6445.jpg",
+      "images/auto_6445_2.jpg",
+      "images/auto_6445_3.jpg",
+      "images/auto_6445_4.jpg",
+      "images/auto_6445_5.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_6446",
