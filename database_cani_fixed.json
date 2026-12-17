@@ -35198,7 +35198,14 @@
     "colore": "WHITE",
     "padre": "dog0003",
     "madre": "auto_2398",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2189.jpg",
+      "images/auto_2189_2.jpg",
+      "images/auto_2189_3.jpg",
+      "images/auto_2189_4.jpg",
+      "images/auto_2189_5.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_2190",
