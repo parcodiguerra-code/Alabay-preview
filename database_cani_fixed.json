@@ -171888,7 +171888,13 @@
     "colore": "BLACK WITH REDDISH AND WHITE",
     "padre": "auto_10601",
     "madre": "auto_10607",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10606.jpg",
+      "images/auto_10606_2.jpg",
+      "images/auto_10606_3.jpg",
+      "images/auto_10606_4.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_10608",
