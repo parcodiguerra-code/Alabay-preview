@@ -98119,7 +98119,10 @@
     "colore": "WHITE",
     "padre": "auto_0143",
     "madre": "auto_0017",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6093.jpg"
+    ],
+    "lastModified": "2026-12-17"
   },
   {
     "id": "auto_6094",
