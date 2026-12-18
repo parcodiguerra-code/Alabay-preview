@@ -88875,13 +88875,19 @@
     "proprietario": "L. ZUDINA",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "RKF 1326311",
     "birth": "2002-02-10",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_3606",
     "madre": "auto_3600",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5510.jpg",
+      "images/auto_5510_2.jpg",
+      "images/auto_5510_3.jpg",
+      "images/auto_5510_4.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_5511",
