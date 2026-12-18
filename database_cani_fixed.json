@@ -117053,7 +117053,7 @@
     "sesso": "M",
     "name": "AK NUKER DZHOVAD",
     "allevatore": "I. SUHACHEV",
-    "proprietario": "I. SUHACHEV - G- ONISHENKO",
+    "proprietario": "I. SUHACHEV - G. ONISHENKO",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
@@ -117062,7 +117062,9 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_2792",
     "madre": "auto_2103",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_7262.jpg"
+    ],
     "lastModified": "2026-12-18"
   },
   {
