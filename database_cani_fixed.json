@@ -72778,7 +72778,12 @@
     "colore": "WHITE WITH BLACK AND FAWN",
     "padre": "auto_3606",
     "madre": "auto_3600",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4521.jpg",
+      "images/auto_4521_2.jpg",
+      "images/auto_4521_3.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_4522",
