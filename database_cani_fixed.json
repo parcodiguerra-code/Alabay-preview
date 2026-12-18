@@ -24300,7 +24300,14 @@
     "colore": "REDDISH",
     "padre": "dog1481",
     "madre": "auto_0820",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1484.jpg",
+      "images/dog1484_2.jpg",
+      "images/dog1484_3.jpg",
+      "images/dog1484_4.jpg",
+      "images/dog1484_5.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_1099",
