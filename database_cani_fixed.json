@@ -107872,9 +107872,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog0979",
     "madre": "auto_6698",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_6699.jpg"
+    ],
     "note_en": "Imported from Kyrgyzistan.",
-    "lastModified": "2026-10-12"
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_6700",
