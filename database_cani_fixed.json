@@ -54029,7 +54029,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2792",
     "madre": "dog1664",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3357.jpg",
+      "images/auto_3357_2.jpg",
+      "images/auto_3357_3.jpg",
+      "images/auto_3357_4.jpg",
+      "images/auto_3357_5.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_3358",
