@@ -135557,7 +135557,11 @@
     "colore": "FAWN WITH WHITE",
     "padre": "auto_8418",
     "madre": "auto_8421",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8422.jpg",
+      "images/auto_8422_2.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_8423",
