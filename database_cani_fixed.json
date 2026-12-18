@@ -141921,7 +141921,13 @@
     "colore": "WHITE",
     "padre": "dog0995",
     "madre": "auto_8808",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8810.jpg",
+      "images/auto_8810_2.jpg",
+      "images/auto_8810_3.jpg",
+      "images/auto_8810_4.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_8811",
