@@ -117051,7 +117051,7 @@
   {
     "id": "auto_7262",
     "sesso": "M",
-    "name": "AK NUKER DZHAVAD",
+    "name": "AK NUKER DZHOVAD",
     "allevatore": "I. SUHACHEV",
     "proprietario": "I. SUHACHEV - G- ONISHENKO",
     "paese": "RUSSIA",
@@ -117062,7 +117062,8 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_2792",
     "madre": "auto_2103",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_7263",
