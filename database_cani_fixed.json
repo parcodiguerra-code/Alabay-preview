@@ -180114,7 +180114,13 @@
     "colore": "WHITE",
     "padre": "auto_10996",
     "madre": "auto_10879",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_11121.jpg",
+      "images/auto_11121_2.jpg",
+      "images/auto_11121_3.jpg",
+      "images/auto_11121_4.jpg"
+    ],
+    "lastModified": "2026-12-18"
   },
   {
     "id": "auto_11122",
