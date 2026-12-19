@@ -32199,7 +32199,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "dog1977",
     "madre": "dog0635",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1989.jpg",
+      "images/dog1989_2.jpg",
+      "images/dog1989_3.jpg",
+      "images/dog1989_4.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_1382",
