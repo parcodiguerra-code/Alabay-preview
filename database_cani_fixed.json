@@ -140427,7 +140427,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_8186",
     "madre": "auto_8715",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8717.jpg",
+      "images/auto_8717_2.jpg",
+      "images/auto_8717_3.jpg",
+      "images/auto_8717_4.jpg",
+      "images/auto_8717_5.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_8718",
