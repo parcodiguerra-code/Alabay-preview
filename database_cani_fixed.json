@@ -232722,14 +232722,18 @@
     "allevatore": "I. DIGTYAR",
     "proprietario": "A. KRASNOSHEK",
     "paese": "UKRAINE",
-    "colore": "WHITE WITH BLACK",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
     "birth": "2017-10-19",
     "note": "",
+    "colore": "WHITE WITH BLACK",
     "padre": "auto_14353",
     "madre": "auto_8123",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_14354.jpg",
+      "images/auto_14354_2.jpg",
+      "images/auto_14354_3.jpg"
+    ],
     "lastModified": "2026-12-19"
   }
 ]
