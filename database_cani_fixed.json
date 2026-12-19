@@ -24693,8 +24693,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_0978",
     "madre": "auto_1117",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/auto_1113.jpg",
+      "images/auto_1113_2.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_1114",
