@@ -37875,7 +37875,12 @@
     "colore": "WHITE WITH LIGHT ORANGE",
     "padre": "auto_2102",
     "madre": "auto_2358",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2357.jpg",
+      "images/auto_2357_2.jpg",
+      "images/auto_2357_3.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_2356",
