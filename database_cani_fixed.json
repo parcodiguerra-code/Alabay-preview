@@ -83575,7 +83575,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5180",
     "madre": "auto_2167",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5185.jpg",
+      "images/auto_5185_2.jpg",
+      "images/auto_5185_3.jpg",
+      "images/auto_5185_4.jpg",
+      "images/auto_5185_5.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_5186",
