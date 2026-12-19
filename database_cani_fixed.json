@@ -232814,5 +232814,24 @@
     "madre": "",
     "foto_list": [],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14359",
+    "sesso": "F",
+    "name": "AYBET (UKU 0020123)",
+    "allevatore": "",
+    "proprietario": "",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH FAWN",
+    "tipo": "",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "padre": "auto_7823",
+    "madre": "auto_14358",
+    "foto_list": [
+      "images/auto_14359.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
