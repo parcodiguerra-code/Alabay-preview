@@ -232735,5 +232735,26 @@
       "images/auto_14354_3.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14355",
+    "sesso": "M",
+    "name": "TOBOL TYLLA ACHAR",
+    "allevatore": "I. DIGTYAR",
+    "proprietario": "I. DIGTYAR",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2017-10-19",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_14353",
+    "madre": "auto_8123",
+    "foto_list": [
+      "images/auto_14355.jpg",
+      "images/auto_14355_2.jpg",
+      "images/auto_14355_3.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
