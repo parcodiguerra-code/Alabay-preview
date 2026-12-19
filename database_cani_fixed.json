@@ -232691,5 +232691,28 @@
       "images/auto_14352_2.jpg"
     ],
     "lastModified": "2026-12-17"
+  },
+  {
+    "id": "auto_14353",
+    "sesso": "M",
+    "name": "NARZAN YASMIN GYULI",
+    "allevatore": "E. TESLENKO",
+    "proprietario": "A. KASIMOV",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0256779",
+    "birth": "2015-10-27",
+    "note": "",
+    "padre": "auto_8498",
+    "madre": "auto_8872",
+    "foto_list": [
+      "images/auto_14353.jpg",
+      "images/auto_14353_2.jpg",
+      "images/auto_14353_3.jpg",
+      "images/auto_14353_4.jpg",
+      "images/auto_14353_5.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
