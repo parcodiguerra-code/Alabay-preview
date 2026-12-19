@@ -42303,7 +42303,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog1989",
     "madre": "auto_2633",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2634.jpg",
+      "images/auto_2634_2.jpg",
+      "images/auto_2634_3.jpg",
+      "images/auto_2634_4.jpg",
+      "images/auto_2634_5.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_2635",
