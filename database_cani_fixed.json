@@ -33846,7 +33846,11 @@
     "colore": "TIGER STRIPES WITH WHITE",
     "padre": "dog1989",
     "madre": "dog1988",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2097.jpg",
+      "images/auto_2097_2.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_2098",
