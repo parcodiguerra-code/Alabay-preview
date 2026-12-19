@@ -126973,7 +126973,13 @@
     "colore": "WHITE WITH BLACK AND LIGHT FAWN",
     "padre": "auto_2634",
     "madre": "auto_7872",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7874.jpg",
+      "images/auto_7874_2.jpg",
+      "images/auto_7874_3.jpg",
+      "images/auto_7874_4.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_7875",
