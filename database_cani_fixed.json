@@ -232880,14 +232880,19 @@
     "allevatore": "R. RYBALKA",
     "proprietario": "V. GONCHARENKO",
     "paese": "UKRAINE",
-    "colore": "BLACK WITH WHITE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "UKU 0305074",
     "birth": "2016-09-05",
     "note": "",
+    "colore": "BLACK WITH WHITE",
     "padre": "auto_8383",
     "madre": "auto_14361",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_14362.jpg",
+      "images/auto_14362_2.jpg",
+      "images/auto_14362_3.jpg",
+      "images/auto_14362_4.jpg"
+    ],
     "lastModified": "2026-12-19"
   }
 ]
