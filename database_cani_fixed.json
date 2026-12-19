@@ -232872,5 +232872,22 @@
       "images/auto_14361.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14362",
+    "sesso": "F",
+    "name": "DYUNA (ow. Goncharenko)",
+    "allevatore": "R. RYBALKA",
+    "proprietario": "V. GONCHARENKO",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0305074",
+    "birth": "2016-09-05",
+    "note": "",
+    "padre": "auto_8383",
+    "madre": "auto_14361",
+    "foto_list": [],
+    "lastModified": "2026-12-19"
   }
 ]
