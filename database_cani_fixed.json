@@ -232833,5 +232833,24 @@
       "images/auto_14359.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14360",
+    "sesso": "F",
+    "name": "HATIZ (UKU 0114811)",
+    "allevatore": "",
+    "proprietario": "R. RYBALKA",
+    "paese": "UKRAINE",
+    "colore": "WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0114811",
+    "birth": "",
+    "note": "",
+    "padre": "auto_8635",
+    "madre": "auto_14359",
+    "foto_list": [
+      "images/auto_14360.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
