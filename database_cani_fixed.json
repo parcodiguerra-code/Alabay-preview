@@ -232714,5 +232714,22 @@
       "images/auto_14353_5.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14354",
+    "sesso": "F",
+    "name": "TAYGA TYLLA ACHAR",
+    "allevatore": "I. DIGTYAR",
+    "proprietario": "A. KRASNOSHEK",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2017-10-19",
+    "note": "",
+    "padre": "auto_14353",
+    "madre": "auto_8123",
+    "foto_list": [],
+    "lastModified": "2026-12-19"
   }
 ]
