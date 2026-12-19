@@ -232853,5 +232853,24 @@
       "images/auto_14360.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14361",
+    "sesso": "F",
+    "name": "BINAY (ow. Rybalka)",
+    "allevatore": "R. RYBALKA",
+    "proprietario": "R. RYBALKA",
+    "paese": "UKRAINE",
+    "colore": "REDDISH WITH WHITE AND BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0194389",
+    "birth": "2013-10-01",
+    "note": "",
+    "padre": "auto_8628",
+    "madre": "auto_14360",
+    "foto_list": [
+      "images/auto_14361.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
