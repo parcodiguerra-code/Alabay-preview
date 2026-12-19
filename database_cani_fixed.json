@@ -232894,5 +232894,27 @@
       "images/auto_14362_4.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14363",
+    "sesso": "F",
+    "name": "BARTA (ow. Samoylenko)",
+    "allevatore": "R. RYBALKA",
+    "proprietario": "V. SAMOYLENKO",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2013-10-01",
+    "note": "",
+    "colore": "REDDISH WITH WHITE AND BLACK",
+    "padre": "auto_8628",
+    "madre": "auto_14360",
+    "foto_list": [
+      "images/auto_14363.jpg",
+      "images/auto_14363_2.jpg",
+      "images/auto_14363_3.jpg",
+      "images/auto_14363_4.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
