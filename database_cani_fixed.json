@@ -232756,5 +232756,26 @@
       "images/auto_14355_3.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14356",
+    "sesso": "F",
+    "name": "TOYOTA TYLLA ACHAR",
+    "allevatore": "I. DIGTYAR",
+    "proprietario": "I. DIGTYAR",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2017-10-19",
+    "note": "",
+    "colore": "BLACK WITH WHITE",
+    "padre": "auto_14353",
+    "madre": "auto_8123",
+    "foto_list": [
+      "images/auto_14356.jpg",
+      "images/auto_14356_2.jpg",
+      "images/auto_14356_3.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
