@@ -10831,7 +10831,10 @@
     "colore": "BLACK",
     "padre": "auto_0620",
     "madre": "auto_0515",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0635.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_0515",
