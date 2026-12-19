@@ -232777,5 +232777,25 @@
       "images/auto_14356_3.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14357",
+    "sesso": "F",
+    "name": "YUSTITSIYA TYLLA ACHAR",
+    "allevatore": "I. DIGTYAR",
+    "proprietario": "V. GORDIENKO",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0443835",
+    "birth": "2019-11-06",
+    "note": "",
+    "padre": "auto_8416",
+    "madre": "auto_14356",
+    "foto_list": [
+      "images/auto_14357.jpg",
+      "images/auto_14357_2.jpg"
+    ],
+    "lastModified": "2026-12-19"
   }
 ]
