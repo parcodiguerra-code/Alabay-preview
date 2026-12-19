@@ -126424,7 +126424,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "dog0920",
     "madre": "auto_7838",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7839.jpg",
+      "images/auto_7839_2.jpg"
+    ],
+    "lastModified": "2026-12-19"
   },
   {
     "id": "auto_7840",
