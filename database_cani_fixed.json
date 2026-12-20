@@ -232057,15 +232057,15 @@
   {
     "id": "auto_14322",
     "sesso": "F",
-    "name": "HAMAN DABAR YARA DLYA STRAZH SIBIRI",
+    "name": "HAMAR DABAN YARA DLYA STRAZH SIBIRI",
     "allevatore": "E. SILAKOVA",
     "proprietario": "O. VYGUZOVA",
     "paese": "RUSSIA",
-    "colore": "BLACK WITH WHITE AND LIGHT FAWN",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 3265621",
     "birth": "2011-09-28",
     "note": "",
+    "colore": "BLACK WITH WHITE AND LIGHT FAWN",
     "padre": "auto_14321",
     "madre": "auto_8003",
     "foto_list": [
@@ -232073,7 +232073,7 @@
       "images/auto_14322_2.jpg",
       "images/auto_14322_3.jpg"
     ],
-    "lastModified": "2026-12-03"
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_14323",
