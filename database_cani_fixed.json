@@ -114717,7 +114717,7 @@
   {
     "id": "auto_7111",
     "sesso": "F",
-    "name": "CITTA RUZOWA CESTA",
+    "name": "CITTA RUZOVA CESTA",
     "allevatore": "V. VRABEL",
     "proprietario": "",
     "paese": "SLOVAKIA",
@@ -114728,7 +114728,8 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_7128",
     "madre": "auto_7129",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_7112",
@@ -115001,7 +115002,7 @@
   {
     "id": "auto_7130",
     "sesso": "M",
-    "name": "AJAX RUZOWA CESTA",
+    "name": "AJAX RUZOVA CESTA",
     "allevatore": "V. VRABEL",
     "proprietario": "",
     "paese": "SLOVAKIA",
@@ -115012,12 +115013,13 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_7128",
     "madre": "auto_7132",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_7131",
     "sesso": "M",
-    "name": "BRUTUS RUZOWA CESTA",
+    "name": "BRUTUS RUZOVA CESTA",
     "allevatore": "V. VRABEL",
     "proprietario": "H. HRU",
     "paese": "SLOVAKIA",
@@ -115031,7 +115033,7 @@
     "foto_list": [
       "images/auto_7131.jpg"
     ],
-    "lastModified": "2026-10-28"
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_7132",
@@ -115936,7 +115938,7 @@
   {
     "id": "auto_7188",
     "sesso": "F",
-    "name": "BELINDA RUZOWA CESTA",
+    "name": "BELINDA RUZOVA CESTA",
     "allevatore": "V. VRABEL",
     "proprietario": "V. VRABEL",
     "paese": "SLOVAKIA",
@@ -115947,12 +115949,13 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_7128",
     "madre": "auto_7132",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_7189",
     "sesso": "M",
-    "name": "CITAR RUZOWA CESTA",
+    "name": "CITAR RUZOVA CESTA",
     "allevatore": "V. VRABEL",
     "proprietario": "",
     "paese": "SLOVAKIA",
@@ -115963,7 +115966,8 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_7128",
     "madre": "auto_7129",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_7190",
@@ -116790,7 +116794,7 @@
   {
     "id": "auto_7241",
     "sesso": "F",
-    "name": "OALA RUZOWA CESTA",
+    "name": "OALA RUZOVA CESTA",
     "allevatore": "V. VRABEL",
     "proprietario": "E. MAYEROVA",
     "paese": "CZECH REPUBLIC",
@@ -116801,7 +116805,8 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_3591",
     "madre": "auto_7188",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_7242",
@@ -208381,7 +208386,7 @@
   {
     "id": "auto_12877",
     "sesso": "M",
-    "name": "JASIR RUZOWA CESTA XXX",
+    "name": "JASIR RUZOVA CESTA XXX",
     "allevatore": "",
     "proprietario": "",
     "paese": "CZECH REPUBLIC",
@@ -208392,7 +208397,8 @@
     "colore": "",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_12878",
@@ -219063,7 +219069,7 @@
   {
     "id": "auto_13549",
     "sesso": "F",
-    "name": "DESSY RUZOWA CESTA",
+    "name": "DESSY RUZOVA CESTA",
     "allevatore": "",
     "proprietario": "",
     "paese": "CZECH REPUBLIC",
@@ -219074,7 +219080,8 @@
     "colore": "",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_13548",
