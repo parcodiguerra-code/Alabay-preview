@@ -233022,5 +233022,28 @@
     ],
     "lastModified": "2026-12-20",
     "note_en": "This male, born in 1961, was given as a gift by the king and ruler (Padishah) of Afghanistan, Mohammed Zahir Shah, to the government of the USSR."
+  },
+  {
+    "id": "auto_14369",
+    "sesso": "M",
+    "name": "E-EZGER AK EZGER",
+    "allevatore": "H. KOSTADINOV",
+    "proprietario": "D. MREKAJ",
+    "paese": "BULGARIA",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "2009-06-09",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_0015",
+    "madre": "auto_0016",
+    "foto_list": [
+      "images/auto_14369.jpg",
+      "images/auto_14369_2.jpg",
+      "images/auto_14369_3.jpg",
+      "images/auto_14369_4.jpg",
+      "images/auto_14369_5.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
