@@ -232939,5 +232939,22 @@
       "images/auto_14364_5.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14365",
+    "sesso": "M",
+    "name": "FOR DEL SHARM ELNINYO AK-GUSH LAYSAN",
+    "allevatore": "S. IVANTSOV",
+    "proprietario": "E. BUSLAV",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0265057",
+    "birth": "2015-12-25",
+    "note": "",
+    "padre": "auto_7981",
+    "madre": "auto_14364",
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   }
 ]
