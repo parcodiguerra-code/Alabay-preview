@@ -233191,5 +233191,26 @@
       "images/auto_14377_3.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14378",
+    "sesso": "F",
+    "name": "STRAZH SIBIRI ZIBA KARA-OK ESGER",
+    "allevatore": "T. OSKOLKOVA",
+    "proprietario": "M. DOBRYNINA",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 3821715",
+    "birth": "2013-09-20",
+    "note": "",
+    "padre": "auto_14377",
+    "madre": "auto_14322",
+    "foto_list": [
+      "images/auto_14378.jpg",
+      "images/auto_14378_2.jpg",
+      "images/auto_14378_3.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
