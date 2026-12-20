@@ -232947,14 +232947,17 @@
     "allevatore": "S. IVANTSOV",
     "proprietario": "E. BUSLAV",
     "paese": "UKRAINE",
-    "colore": "WHITE WITH BLACK",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "UKU 0265057",
     "birth": "2015-12-25",
     "note": "",
+    "colore": "WHITE WITH BLACK",
     "padre": "auto_7981",
     "madre": "auto_14364",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_14365.jpg",
+      "images/auto_14365_2.jpg"
+    ],
     "lastModified": "2026-12-20"
   }
 ]
