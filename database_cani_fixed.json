@@ -233119,5 +233119,22 @@
       "images/auto_14373.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14374",
+    "sesso": "M",
+    "name": "RUSSKIY RISK MANLYLY",
+    "allevatore": "T. YAGODKINA",
+    "proprietario": "",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2137908",
+    "birth": "2007-01-03",
+    "note": "",
+    "colore": "BLACK WITH WHITE",
+    "padre": "auto_10073",
+    "madre": "auto_10097",
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   }
 ]
