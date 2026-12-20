@@ -232959,5 +232959,27 @@
       "images/auto_14365_2.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14366",
+    "sesso": "M",
+    "name": "GABBAS LAYSAN",
+    "allevatore": "S. IVANTSOV",
+    "proprietario": "V. SOLONYNA",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0351979",
+    "birth": "2017-12-20",
+    "note": "",
+    "colore": "BLACK WITH WHITE",
+    "padre": "auto_7981",
+    "madre": "auto_14364",
+    "foto_list": [
+      "images/auto_14366.jpg",
+      "images/auto_14366_2.jpg",
+      "images/auto_14366_3.jpg",
+      "images/auto_14366_4.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
