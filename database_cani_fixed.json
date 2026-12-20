@@ -233009,17 +233009,18 @@
     "allevatore": "",
     "proprietario": "KENNEL \"KRASNAYA ZVEZDA\"",
     "paese": "AFGHANISTAN",
-    "colore": "LIGHT FAWN",
     "tipo": "AFGHAN KOOCHEE",
     "pedigree": "",
     "birth": "1961-01-01",
-    "note": "",
+    "note": "Questo maschio, nato nel 1961, fu donato dal re e sovrano (Padishah) dell’Afghanistan Mohammed Zahir Shah al governo dell’URSS.",
+    "colore": "LIGHT FAWN",
     "padre": "",
     "madre": "",
     "foto_list": [
       "images/auto_14368.jpg",
       "images/auto_14368_2.jpg"
     ],
-    "lastModified": "2026-12-20"
+    "lastModified": "2026-12-20",
+    "note_en": "This male, born in 1961, was given as a gift by the king and ruler (Padishah) of Afghanistan, Mohammed Zahir Shah, to the government of the USSR."
   }
 ]
