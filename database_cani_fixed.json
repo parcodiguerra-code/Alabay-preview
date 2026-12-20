@@ -233045,5 +233045,26 @@
       "images/auto_14369_5.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14370",
+    "sesso": "F",
+    "name": "ASIDA NURDZHAHAN",
+    "allevatore": "T. LYAHOVA",
+    "proprietario": "T. LYAHOVA",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0308367",
+    "birth": "2016-10-11",
+    "note": "",
+    "padre": "auto_8796",
+    "madre": "auto_8391",
+    "foto_list": [
+      "images/auto_14370.jpg",
+      "images/auto_14370_2.jpg",
+      "images/auto_14370_3.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
