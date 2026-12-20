@@ -233136,5 +233136,22 @@
     "madre": "auto_10097",
     "foto_list": [],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14375",
+    "sesso": "M",
+    "name": "ALAN IZ ALEKSANDROVOY SLOBODY",
+    "allevatore": "V. MARKOV",
+    "proprietario": "E. SILAKOVA",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2216245",
+    "birth": "",
+    "note": "",
+    "padre": "auto_4064",
+    "madre": "auto_7620",
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   }
 ]
