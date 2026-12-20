@@ -232916,5 +232916,28 @@
       "images/auto_14363_4.jpg"
     ],
     "lastModified": "2026-12-19"
+  },
+  {
+    "id": "auto_14364",
+    "sesso": "F",
+    "name": "BAYAZET (ow. Ivantsov)",
+    "allevatore": "R. RYBALKA",
+    "proprietario": "S. IVANTSOV",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0194388",
+    "birth": "2013-10-01",
+    "note": "",
+    "colore": "WHITE WITH TIGER STRIPES",
+    "padre": "auto_8628",
+    "madre": "auto_14360",
+    "foto_list": [
+      "images/auto_14364.jpg",
+      "images/auto_14364_2.jpg",
+      "images/auto_14364_3.jpg",
+      "images/auto_14364_4.jpg",
+      "images/auto_14364_5.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
