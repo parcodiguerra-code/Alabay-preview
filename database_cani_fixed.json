@@ -233153,5 +233153,22 @@
     "madre": "auto_7620",
     "foto_list": [],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14376",
+    "sesso": "F",
+    "name": "LAZZAT (ow. Silakova)",
+    "allevatore": "E. SILAKOVA",
+    "proprietario": "E. SILAKOVA",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2662544",
+    "birth": "",
+    "note": "",
+    "padre": "auto_14375",
+    "madre": "auto_8003",
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   }
 ]
