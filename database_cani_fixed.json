@@ -233212,5 +233212,26 @@
       "images/auto_14378_3.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14379",
+    "sesso": "M",
+    "name": "STRAZH SIBIRI ZALKAR DANZU AL",
+    "allevatore": "T. OSKOLKOVA",
+    "proprietario": "O. ASMAKOVSKAYA",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 3821713",
+    "birth": "2013-09-20",
+    "note": "",
+    "colore": "BLACK WITH WHITE AND LIGHT FAWN",
+    "padre": "auto_14377",
+    "madre": "auto_14322",
+    "foto_list": [
+      "images/auto_14379.jpg",
+      "images/auto_14379_2.jpg",
+      "images/auto_14379_3.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
