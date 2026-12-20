@@ -233170,5 +233170,26 @@
     "madre": "auto_8003",
     "foto_list": [],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14377",
+    "sesso": "M",
+    "name": "AKIM DLYA HAMAR DABAN",
+    "allevatore": "E. SILAKOVA",
+    "proprietario": "E. SILAKOVA",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE AND LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 3229755",
+    "birth": "2011-09-30",
+    "note": "",
+    "padre": "auto_14374",
+    "madre": "auto_14376",
+    "foto_list": [
+      "images/auto_14377.jpg",
+      "images/auto_14377_2.jpg",
+      "images/auto_14377_3.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
