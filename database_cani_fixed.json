@@ -233233,5 +233233,26 @@
       "images/auto_14379_3.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14380",
+    "sesso": "M",
+    "name": "STRAZH SIBIRI ZUR-RADZH",
+    "allevatore": "T. OSKOLKOVA",
+    "proprietario": "A. AYRAPETYAN",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 3821712",
+    "birth": "2013-09-20",
+    "note": "",
+    "colore": "DARK FAWN WITH WHITE AND LIGHT FAWN",
+    "padre": "auto_14377",
+    "madre": "auto_14322",
+    "foto_list": [
+      "images/auto_14380.jpg",
+      "images/auto_14380_2.jpg",
+      "images/auto_14380_3.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
