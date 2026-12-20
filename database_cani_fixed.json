@@ -233254,5 +233254,26 @@
       "images/auto_14380_3.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14381",
+    "sesso": "F",
+    "name": "STRAZH SIBIRI ORZU DZHAMILA",
+    "allevatore": "T. OSKOLKOVA",
+    "proprietario": "V. MAKSIMOV",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 4423708",
+    "birth": "2015-10-10",
+    "note": "",
+    "padre": "auto_11512",
+    "madre": "auto_14322",
+    "foto_list": [
+      "images/auto_14381.jpg",
+      "images/auto_14381_2.jpg",
+      "images/auto_14381_3.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
