@@ -186483,7 +186483,7 @@
   {
     "id": "auto_11509",
     "sesso": "F",
-    "name": "STRAZ SIBIRI DAANA KUNSLI",
+    "name": "STRAZH SIBIRI DAANA KUNSLI",
     "allevatore": "T. OSKOLKOVA",
     "proprietario": "E. PAVLOVA",
     "paese": "RUSSIA",
@@ -186494,7 +186494,8 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_8436",
     "madre": "auto_11481",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_11510",
@@ -186537,7 +186538,7 @@
   {
     "id": "auto_11512",
     "sesso": "M",
-    "name": "STRAZ SIBIRI DZHAFAR",
+    "name": "STRAZH SIBIRI DZHAFAR",
     "allevatore": "T. OSKOLKOVA",
     "proprietario": "M. GORYASHIN",
     "paese": "RUSSIA",
@@ -186548,7 +186549,8 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_8436",
     "madre": "auto_11481",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-20"
   },
   {
     "id": "auto_11513",
