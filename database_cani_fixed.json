@@ -233001,5 +233001,25 @@
       "images/auto_14367_2.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14368",
+    "sesso": "M",
+    "name": "AFGHAN (ow. Kennel \"Krasnaya Zvezda\")",
+    "allevatore": "",
+    "proprietario": "KENNEL \"KRASNAYA ZVEZDA\"",
+    "paese": "AFGHANISTAN",
+    "colore": "LIGHT FAWN",
+    "tipo": "AFGHAN KOOCHEE",
+    "pedigree": "",
+    "birth": "1961-01-01",
+    "note": "",
+    "padre": "",
+    "madre": "",
+    "foto_list": [
+      "images/auto_14368.jpg",
+      "images/auto_14368_2.jpg"
+    ],
+    "lastModified": "2026-12-20"
   }
 ]
