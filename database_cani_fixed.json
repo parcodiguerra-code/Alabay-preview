@@ -233306,5 +233306,27 @@
       "images/auto_14382_4.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14383",
+    "sesso": "M",
+    "name": "MALHAZ DLYA IMPERII SUMII KARA-YULDUZ",
+    "allevatore": "V. KOROPETS",
+    "proprietario": "D. ZAKUTAYLO",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2022-01-19",
+    "note": "",
+    "padre": "auto_14382",
+    "madre": "auto_5798",
+    "foto_list": [
+      "images/auto_14383.jpg",
+      "images/auto_14383_2.jpg",
+      "images/auto_14383_3.jpg",
+      "images/auto_14383_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
