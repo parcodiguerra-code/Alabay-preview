@@ -233284,5 +233284,27 @@
       "images/auto_14381_3.jpg"
     ],
     "lastModified": "2026-12-20"
+  },
+  {
+    "id": "auto_14382",
+    "sesso": "F",
+    "name": "DOBRYNIA KARA-YULDUZ",
+    "allevatore": "V. KOROPETS",
+    "proprietario": "V. KOROPETS",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0438491",
+    "birth": "2019-09-20",
+    "note": "",
+    "padre": "auto_14353",
+    "madre": "auto_8386",
+    "foto_list": [
+      "images/auto_14382.jpg",
+      "images/auto_14382_2.jpg",
+      "images/auto_14382_3.jpg",
+      "images/auto_14382_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
