@@ -91399,7 +91399,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_2888",
     "madre": "auto_4676",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5664.jpg",
+      "images/auto_5664_2.jpg",
+      "images/auto_5664_3.jpg",
+      "images/auto_5664_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5665",
