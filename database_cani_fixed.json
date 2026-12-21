@@ -91335,8 +91335,11 @@
     "colore": "WHITE",
     "padre": "auto_5661",
     "madre": "auto_5660",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_5662.jpg",
+      "images/auto_5662_2.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5663",
