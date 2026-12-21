@@ -83203,7 +83203,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5150",
     "madre": "auto_5154",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5158.jpg",
+      "images/auto_5158_2.jpg",
+      "images/auto_5158_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5159",
