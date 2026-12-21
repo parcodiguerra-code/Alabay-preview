@@ -90554,7 +90554,14 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_4006",
     "madre": "auto_4932",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5614.jpg",
+      "images/auto_5614_2.jpg",
+      "images/auto_5614_3.jpg",
+      "images/auto_5614_4.jpg",
+      "images/auto_5614_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5615",
