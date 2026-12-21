@@ -233478,5 +233478,26 @@
       "images/auto_14386_2.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14387",
+    "sesso": "F",
+    "name": "ACHAK ASY PADZHA",
+    "allevatore": "T. KOBZEVA",
+    "proprietario": "T. KOBZEVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "padre": "auto_4882",
+    "madre": "auto_5745",
+    "foto_list": [
+      "images/auto_14387.jpg",
+      "images/auto_14387_2.jpg",
+      "images/auto_14387_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
