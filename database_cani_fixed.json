@@ -233726,5 +233726,25 @@
       "images/auto_14392_5.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14393",
+    "sesso": "F",
+    "name": "BLESK URALA SATI",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "I. BAYBURINA",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2016311",
+    "birth": "2006-10-21",
+    "note": "",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "padre": "auto_2095",
+    "madre": "auto_11285",
+    "foto_list": [
+      "images/auto_14393.jpg",
+      "images/auto_14393_2.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
