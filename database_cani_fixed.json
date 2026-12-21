@@ -92710,8 +92710,14 @@
     "colore": "WHITE",
     "padre": "auto_5746",
     "madre": "auto_5748",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_5747.jpg",
+      "images/auto_5747_2.jpg",
+      "images/auto_5747_3.jpg",
+      "images/auto_5747_4.jpg",
+      "images/auto_5747_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5748",
