@@ -233655,5 +233655,28 @@
       "images/auto_14391_3.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14392",
+    "sesso": "M",
+    "name": "ACHAK ASY YANICHAR",
+    "allevatore": "T. KOBZEVA",
+    "proprietario": "T. KOBZEVA",
+    "paese": "RUSSIA",
+    "tipo": "TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "padre": "auto_4938",
+    "madre": "auto_5664",
+    "foto_list": [
+      "images/auto_14392.jpg",
+      "images/auto_14392_2.jpg",
+      "images/auto_14392_3.jpg",
+      "images/auto_14392_4.jpg",
+      "images/auto_14392_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
