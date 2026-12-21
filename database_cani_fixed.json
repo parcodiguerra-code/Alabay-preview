@@ -86502,7 +86502,7 @@
   {
     "id": "auto_5362",
     "sesso": "F",
-    "name": "AYRA (ow. Kobzeva)",
+    "name": "AYRA (KNOPA)",
     "allevatore": "V. CHERNIY",
     "proprietario": "T. KOBZEVA",
     "paese": "RUSSIA",
@@ -86513,7 +86513,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4528",
     "madre": "auto_0473",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5362.jpg",
+      "images/auto_5362_2.jpg",
+      "images/auto_5362_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5363",
