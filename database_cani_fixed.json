@@ -92836,7 +92836,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_5363",
     "madre": "auto_5614",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5751.jpg",
+      "images/auto_5751_2.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5752",
