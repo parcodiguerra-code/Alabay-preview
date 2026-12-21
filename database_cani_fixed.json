@@ -233608,5 +233608,27 @@
       "images/auto_14389_3.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14390",
+    "sesso": "M",
+    "name": "ACHAK ASY LAL",
+    "allevatore": "T. KOBZEVA",
+    "proprietario": "T. KOBZEVA",
+    "paese": "RUSSIA",
+    "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_5768",
+    "madre": "auto_4937",
+    "foto_list": [
+      "images/auto_14390.jpg",
+      "images/auto_14390_2.jpg",
+      "images/auto_14390_3.jpg",
+      "images/auto_14390_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
