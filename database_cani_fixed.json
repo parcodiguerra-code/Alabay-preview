@@ -92783,7 +92783,13 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_5363",
     "madre": "auto_5614",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5752.jpg",
+      "images/auto_5752_2.jpg",
+      "images/auto_5752_3.jpg",
+      "images/auto_5752_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5753",
