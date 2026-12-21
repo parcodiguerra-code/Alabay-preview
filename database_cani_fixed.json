@@ -91273,7 +91273,14 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_5658",
     "madre": "auto_4883",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5659.jpg",
+      "images/auto_5659_2.jpg",
+      "images/auto_5659_3.jpg",
+      "images/auto_5659_4.jpg",
+      "images/auto_5659_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5660",
