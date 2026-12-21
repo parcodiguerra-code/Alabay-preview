@@ -78683,7 +78683,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4880",
     "madre": "auto_4881",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4883.jpg",
+      "images/auto_4883_2.jpg",
+      "images/auto_4883_3.jpg",
+      "images/auto_4883_4.jpg",
+      "images/auto_4883_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_4884",
