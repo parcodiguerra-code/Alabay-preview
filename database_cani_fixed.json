@@ -93003,7 +93003,11 @@
     "colore": "WHITE",
     "padre": "auto_5755",
     "madre": "auto_5664",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5762.jpg",
+      "images/auto_5762_2.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5763",
