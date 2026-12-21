@@ -233794,5 +233794,26 @@
       "images/auto_14396_2.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14397",
+    "sesso": "M",
+    "name": "BLESK URALA LUKMAN",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "V. KALININ",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 3530300",
+    "birth": "2013-01-07",
+    "note": "",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "padre": "auto_14395",
+    "madre": "auto_11170",
+    "foto_list": [
+      "images/auto_14397.jpg",
+      "images/auto_14397_2.jpg",
+      "images/auto_14397_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
