@@ -233532,5 +233532,26 @@
       "images/auto_14388_3.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14389",
+    "sesso": "F",
+    "name": "ACHAK ASY ROKSANA",
+    "allevatore": "T. KOBZEVA",
+    "proprietario": "T. KOBZEVA",
+    "paese": "RUSSIA",
+    "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_4938",
+    "madre": "auto_5158",
+    "foto_list": [
+      "images/auto_14389.jpg",
+      "images/auto_14389_2.jpg",
+      "images/auto_14389_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
