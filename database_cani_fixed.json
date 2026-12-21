@@ -233351,5 +233351,26 @@
       "images/auto_14384_5.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14385",
+    "sesso": "M",
+    "name": "KORD ZUL-KADAR",
+    "allevatore": "N. BARANYUK",
+    "proprietario": "S. SUKHINENKO",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0547163",
+    "birth": "2021-11-17",
+    "note": "",
+    "padre": "auto_14353",
+    "madre": "auto_14384",
+    "foto_list": [
+      "images/auto_14385.jpg",
+      "images/auto_14385_2.jpg",
+      "images/auto_14385_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
