@@ -93232,7 +93232,14 @@
     "colore": "WHITE",
     "padre": "auto_5044",
     "madre": "auto_4283",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5773.jpg",
+      "images/auto_5773_2.jpg",
+      "images/auto_5773_3.jpg",
+      "images/auto_5773_4.jpg",
+      "images/auto_5773_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5774",
