@@ -91377,7 +91377,13 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_5658",
     "madre": "auto_5664",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5665.jpg",
+      "images/auto_5665_2.jpg",
+      "images/auto_5665_3.jpg",
+      "images/auto_5665_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5666",
