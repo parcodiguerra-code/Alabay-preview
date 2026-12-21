@@ -141956,7 +141956,14 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_8789",
     "madre": "auto_7553",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8796.jpg",
+      "images/auto_8796_2.jpg",
+      "images/auto_8796_3.jpg",
+      "images/auto_8796_4.jpg",
+      "images/auto_8796_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_8797",
