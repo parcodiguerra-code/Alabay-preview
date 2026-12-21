@@ -33820,7 +33820,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2081",
     "madre": "auto_2091",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2094.jpg",
+      "images/auto_2094_2.jpg",
+      "images/auto_2094_3.jpg",
+      "images/auto_2094_4.jpg",
+      "images/auto_2094_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_2095",
