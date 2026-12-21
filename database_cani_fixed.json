@@ -93233,8 +93233,11 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_5661",
     "madre": "auto_5754",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_5775.jpg",
+      "images/auto_5775_2.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5776",
