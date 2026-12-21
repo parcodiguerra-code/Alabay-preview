@@ -93271,8 +93271,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5363",
     "madre": "auto_5775",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_5781.jpg",
+      "images/auto_5781_2.jpg",
+      "images/auto_5781_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5782",
