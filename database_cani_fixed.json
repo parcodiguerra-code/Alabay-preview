@@ -233511,5 +233511,26 @@
       "images/auto_14387_3.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14388",
+    "sesso": "F",
+    "name": "ACHAK ASY RADA",
+    "allevatore": "T. KOBZEVA",
+    "proprietario": "T. KOBZEVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "padre": "auto_4938",
+    "madre": "auto_5158",
+    "foto_list": [
+      "images/auto_14388.jpg",
+      "images/auto_14388_2.jpg",
+      "images/auto_14388_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
