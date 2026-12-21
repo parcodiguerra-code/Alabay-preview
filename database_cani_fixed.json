@@ -205412,8 +205412,12 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_5746",
     "madre": "auto_5748",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_12681.jpg",
+      "images/auto_12681_2.jpg",
+      "images/auto_12681_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_12682",
