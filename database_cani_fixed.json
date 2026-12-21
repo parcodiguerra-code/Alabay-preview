@@ -117298,9 +117298,12 @@
     "padre": "auto_2792",
     "madre": "auto_2103",
     "foto_list": [
-      "images/auto_7262.jpg"
+      "images/auto_7262.jpg",
+      "images/auto_7262_2.jpg",
+      "images/auto_7262_3.jpg",
+      "images/auto_7262_4.jpg"
     ],
-    "lastModified": "2026-12-18"
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_7263",
