@@ -93180,7 +93180,14 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_4939",
     "madre": "auto_5754",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5771.jpg",
+      "images/auto_5771_2.jpg",
+      "images/auto_5771_3.jpg",
+      "images/auto_5771_4.jpg",
+      "images/auto_5771_5.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5772",
