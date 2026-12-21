@@ -93023,7 +93023,12 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_4938",
     "madre": "auto_5664",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5766.jpg",
+      "images/auto_5766_2.jpg",
+      "images/auto_5766_3.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_5767",
