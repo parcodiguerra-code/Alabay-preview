@@ -127192,7 +127192,13 @@
     "colore": "ORANGE WITH WHITE",
     "padre": "auto_7875",
     "madre": "auto_7873",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7876.jpg",
+      "images/auto_7876_2.jpg",
+      "images/auto_7876_3.jpg",
+      "images/auto_7876_4.jpg"
+    ],
+    "lastModified": "2026-12-21"
   },
   {
     "id": "auto_7877",
