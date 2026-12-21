@@ -233747,5 +233747,25 @@
       "images/auto_14393_2.jpg"
     ],
     "lastModified": "2026-12-21"
+  },
+  {
+    "id": "auto_14394",
+    "sesso": "F",
+    "name": "BLESK URALA MELE GUSH",
+    "allevatore": "I. BAYBURINA",
+    "proprietario": "I. BAYBURINA",
+    "paese": "RUSSIA",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2471880",
+    "birth": "",
+    "note": "",
+    "padre": "auto_11167",
+    "madre": "auto_14393",
+    "foto_list": [
+      "images/auto_14394.jpg",
+      "images/auto_14394_2.jpg"
+    ],
+    "lastModified": "2026-12-21"
   }
 ]
