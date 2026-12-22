@@ -9421,7 +9421,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0124",
     "madre": "dog0541",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0543.jpg",
+      "images/dog0543_2.jpg",
+      "images/dog0543_3.jpg",
+      "images/dog0543_4.jpg",
+      "images/dog0543_5.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_0142",
