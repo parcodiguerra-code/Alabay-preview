@@ -199096,7 +199096,11 @@
     "colore": "GREY WITH WHITE",
     "padre": "auto_3032",
     "madre": "auto_12279",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12281.jpg",
+      "images/auto_12281_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_12282",
