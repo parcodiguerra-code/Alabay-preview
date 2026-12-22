@@ -198911,7 +198911,11 @@
     "colore": "",
     "padre": "auto_6195",
     "madre": "auto_8651",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12275.jpg",
+      "images/auto_12275_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_12276",
