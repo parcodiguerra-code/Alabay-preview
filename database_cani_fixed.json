@@ -85531,13 +85531,16 @@
     "proprietario": "N. KOVALENKO",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU 0031496",
     "birth": "2009-12-22",
     "note": "",
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_5049",
     "madre": "auto_5301",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5302.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_5303",
