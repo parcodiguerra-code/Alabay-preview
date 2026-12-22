@@ -72090,7 +72090,12 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "dog0589",
     "madre": "auto_4360",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4472.jpg",
+      "images/auto_4472_2.jpg",
+      "images/auto_4472_3.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_4473",
