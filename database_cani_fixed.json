@@ -234133,5 +234133,26 @@
     "madre": "auto_4283",
     "foto_list": [],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14408",
+    "sesso": "M",
+    "name": "GAY GATY-HOZ",
+    "allevatore": "E. BEGUN",
+    "proprietario": "S. TARANENKO",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH ORANGE",
+    "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "439-04310/2015 REG. UKF",
+    "birth": "2014-09-26",
+    "note": "",
+    "padre": "auto_5452",
+    "madre": "auto_14407",
+    "foto_list": [
+      "images/auto_14408.jpg",
+      "images/auto_14408_2.jpg",
+      "images/auto_14408_3.jpg"
+    ],
+    "lastModified": "2026-12-22"
   }
 ]
