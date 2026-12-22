@@ -116644,7 +116644,12 @@
     "colore": "",
     "padre": "auto_5049",
     "madre": "auto_5301",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7220.jpg",
+      "images/auto_7220_2.jpg",
+      "images/auto_7220_3.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_7221",
