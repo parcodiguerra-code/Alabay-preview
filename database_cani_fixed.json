@@ -121886,7 +121886,11 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_3032",
     "madre": "auto_7539",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7543.jpg",
+      "images/auto_7543_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_7544",
