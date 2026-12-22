@@ -234116,5 +234116,22 @@
       "images/auto_14406_4.jpg"
     ],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14407",
+    "sesso": "F",
+    "name": "V-ZHULYETTA GATY-HOZ",
+    "allevatore": "V. CHERNIY",
+    "proprietario": "E. BEGUN",
+    "paese": "UKRAINE",
+    "tipo": "TURKMEN ALABAY",
+    "pedigree": "439-03311/2015 REG. UKF",
+    "birth": "",
+    "note": "",
+    "colore": "WHITE WITH REDDISH",
+    "padre": "auto_5231",
+    "madre": "auto_4283",
+    "foto_list": [],
+    "lastModified": "2026-12-22"
   }
 ]
