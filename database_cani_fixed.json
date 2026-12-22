@@ -234029,5 +234029,27 @@
       "images/auto_14405_3.jpg"
     ],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14406",
+    "sesso": "F",
+    "name": "HOLLI (ow. Zakutaylo)",
+    "allevatore": "Y. FEDORUSHIN",
+    "proprietario": "D. ZAKUTAYLO",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU R 0056583",
+    "birth": "2018-09-30",
+    "note": "",
+    "padre": "auto_8385",
+    "madre": "auto_14405",
+    "foto_list": [
+      "images/auto_14406.jpg",
+      "images/auto_14406_2.jpg",
+      "images/auto_14406_3.jpg",
+      "images/auto_14406_4.jpg"
+    ],
+    "lastModified": "2026-12-22"
   }
 ]
