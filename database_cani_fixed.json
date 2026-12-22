@@ -165457,7 +165457,11 @@
     "colore": "WHITE",
     "padre": "auto_7625",
     "madre": "auto_10178",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10179.jpg",
+      "images/auto_10179_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_10180",
