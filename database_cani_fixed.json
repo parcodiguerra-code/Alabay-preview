@@ -72070,7 +72070,11 @@
     "colore": "WHITE",
     "padre": "dog0589",
     "madre": "auto_4360",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4471.jpg",
+      "images/auto_4471_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_4472",
