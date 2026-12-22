@@ -80430,13 +80430,14 @@
     "proprietario": "H. VLADIMIROV - I. STOYCHEV",
     "paese": "RUSSIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
-    "pedigree": "",
+    "pedigree": "PK 18020/11",
     "birth": "2011-10-12",
     "note": "",
     "colore": "WHITE WITH TIGER STRIPES",
     "padre": "auto_4339",
     "madre": "auto_4961",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_4987",
