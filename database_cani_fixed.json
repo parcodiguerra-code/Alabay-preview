@@ -233859,5 +233859,22 @@
       "images/auto_14398_5.jpg"
     ],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14399",
+    "sesso": "F",
+    "name": "LAYNAB CHERVONIY",
+    "allevatore": "N. SCHUTT",
+    "proprietario": "N. SCHUTT",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 00301099",
+    "birth": "",
+    "note": "",
+    "padre": "auto_2418",
+    "madre": "auto_6786",
+    "foto_list": [],
+    "lastModified": "2026-12-22"
   }
 ]
