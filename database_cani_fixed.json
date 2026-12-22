@@ -131003,7 +131003,11 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_8116",
     "madre": "auto_6733",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8119.jpg",
+      "images/auto_8119_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_8120",
