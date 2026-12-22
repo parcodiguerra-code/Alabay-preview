@@ -233893,5 +233893,24 @@
     "madre": "auto_14399",
     "foto_list": [],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14401",
+    "sesso": "F",
+    "name": "CHANEL (ow. Kuzik)",
+    "allevatore": "S. GORBACHEVA",
+    "proprietario": "V. KUZIK",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0216268",
+    "birth": "2008-11-18",
+    "note": "",
+    "padre": "auto_8619",
+    "madre": "auto_14400",
+    "foto_list": [
+      "images/auto_14401.jpg"
+    ],
+    "lastModified": "2026-12-22"
   }
 ]
