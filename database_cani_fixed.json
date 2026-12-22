@@ -138991,7 +138991,7 @@
     "sesso": "M",
     "name": "IRAT IZ DOMA ZBUDSKIH",
     "allevatore": "K. ZBUTSKIY",
-    "proprietario": "RABINOVIC",
+    "proprietario": "S. RABINOVICH",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "UKU 00117407",
@@ -139000,7 +139000,8 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_7666",
     "madre": "auto_4445",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_8620",
