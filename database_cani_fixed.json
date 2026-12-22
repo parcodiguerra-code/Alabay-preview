@@ -234008,5 +234008,26 @@
       "images/auto_14404_3.jpg"
     ],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14405",
+    "sesso": "F",
+    "name": "IRMA (ow. Fedorushin)",
+    "allevatore": "N. KOVALENKO",
+    "proprietario": "Y. FEDORUSHIN",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU R 0013566",
+    "birth": "2010-11-24",
+    "note": "",
+    "colore": "BLACK WITH WHITE",
+    "padre": "auto_4890",
+    "madre": "auto_5302",
+    "foto_list": [
+      "images/auto_14405.jpg",
+      "images/auto_14405_2.jpg",
+      "images/auto_14405_3.jpg"
+    ],
+    "lastModified": "2026-12-22"
   }
 ]
