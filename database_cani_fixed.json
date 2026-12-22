@@ -233933,5 +233933,27 @@
       "images/auto_14401.jpg"
     ],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14402",
+    "sesso": "F",
+    "name": "BAYAZET (ow. Donin)",
+    "allevatore": "A. FEDKIN",
+    "proprietario": "A. DONIN",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0061132",
+    "birth": "2010-03-31",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_4409",
+    "madre": "auto_4917",
+    "foto_list": [
+      "images/auto_14402.jpg",
+      "images/auto_14402_2.jpg",
+      "images/auto_14402_3.jpg",
+      "images/auto_14402_4.jpg"
+    ],
+    "lastModified": "2026-12-22"
   }
 ]
