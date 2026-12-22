@@ -193012,7 +193012,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_6861",
     "madre": "auto_8157",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_11902.jpg",
+      "images/auto_11902_2.jpg"
+    ],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_11903",
