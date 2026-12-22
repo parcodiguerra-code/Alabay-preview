@@ -99103,7 +99103,7 @@
   {
     "id": "auto_6134",
     "sesso": "F",
-    "name": "MANYA II (ow. Zoltan)",
+    "name": "MANYA II MAXIMUS HAN MO",
     "allevatore": "H. KOSTADINOV",
     "proprietario": "N. ZOLTAN",
     "paese": "BULGARIA",
@@ -99114,7 +99114,8 @@
     "colore": "WHITE",
     "padre": "auto_4339",
     "madre": "auto_4961",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-22"
   },
   {
     "id": "auto_6135",
