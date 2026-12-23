@@ -170383,7 +170383,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_10463",
     "madre": "auto_9024",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10476.jpg",
+      "images/auto_10476_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_10477",
