@@ -65147,7 +65147,14 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3932",
     "madre": "auto_3812",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4034.jpg",
+      "images/auto_4034_2.jpg",
+      "images/auto_4034_3.jpg",
+      "images/auto_4034_4.jpg",
+      "images/auto_4034_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_4035",
