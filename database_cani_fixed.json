@@ -131727,7 +131727,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_7048",
     "madre": "auto_8147",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8160.jpg",
+      "images/auto_8160_2.jpg",
+      "images/auto_8160_3.jpg",
+      "images/auto_8160_4.jpg",
+      "images/auto_8160_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_8161",
