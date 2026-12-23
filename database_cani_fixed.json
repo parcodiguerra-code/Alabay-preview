@@ -110112,7 +110112,10 @@
     "colore": "BLACK WITH WHITE AND REDDISH",
     "padre": "dog0778",
     "madre": "auto_3153",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_6809.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_6810",
