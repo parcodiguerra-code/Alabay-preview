@@ -144627,7 +144627,11 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_6686",
     "madre": "auto_4500",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8939.jpg",
+      "images/auto_8939_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_8940",
