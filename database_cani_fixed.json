@@ -47285,7 +47285,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0490",
     "madre": "auto_2943",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2945.jpg",
+      "images/auto_2945_2.jpg",
+      "images/auto_2945_3.jpg",
+      "images/auto_2945_4.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_2946",
