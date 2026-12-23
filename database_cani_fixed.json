@@ -40057,7 +40057,12 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_2494",
     "madre": "auto_2454",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2495.jpg",
+      "images/auto_2495_2.jpg",
+      "images/auto_2495_3.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_2496",
