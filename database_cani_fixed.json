@@ -34280,9 +34280,10 @@
     "padre": "dog1636",
     "madre": "auto_0804",
     "foto_list": [
-      "images/auto_2121.jpg"
+      "images/auto_2121.jpg",
+      "images/auto_2121_2.jpg"
     ],
-    "lastModified": "2026-10-16"
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_2122",
