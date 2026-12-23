@@ -8991,18 +8991,19 @@
   {
     "id": "auto_0425",
     "sesso": "M",
-    "name": "AZHDAR (KARAKUM)",
+    "name": "AZHDAR (ow. Collective Farm \"Leningrad\")",
     "allevatore": "",
-    "proprietario": "",
+    "proprietario": "COLLECTIVE FARM \"LENINGRAD\"",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "",
-    "note": "[Creato automaticamente come padre]",
+    "note": "",
     "colore": "BLACK WITH WHITE",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_0426",
