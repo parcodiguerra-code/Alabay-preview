@@ -9007,9 +9007,9 @@
   {
     "id": "auto_0426",
     "sesso": "F",
-    "name": "AKSHA (Turkmenistan)",
+    "name": "AKSHA (ow. Collective Farm \"Leningrad\")",
     "allevatore": "",
-    "proprietario": "",
+    "proprietario": "COLLECTIVE FARM \"LENINGRAD\"",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
@@ -9018,7 +9018,8 @@
     "colore": "WHITE WITH BLACK",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_0427",
