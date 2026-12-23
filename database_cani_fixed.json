@@ -128290,7 +128290,13 @@
     "colore": "LIGHT REDDISH WITH WHITE",
     "padre": "auto_6713",
     "madre": "auto_7935",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7936.jpg",
+      "images/auto_7936_2.jpg",
+      "images/auto_7936_3.jpg",
+      "images/auto_7936_4.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_7937",
