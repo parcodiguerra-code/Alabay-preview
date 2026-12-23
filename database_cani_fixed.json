@@ -40389,8 +40389,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "dog0551",
     "madre": "auto_2512",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_2515.jpg",
+      "images/auto_2515_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_2516",
