@@ -234323,7 +234323,9 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_2414",
     "madre": "auto_4556",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_14409.jpg"
+    ],
     "lastModified": "2026-12-23"
   }
 ]
