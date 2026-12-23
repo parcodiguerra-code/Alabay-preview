@@ -111805,8 +111805,13 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "dog2040",
     "madre": "dog2039",
-    "foto_list": [],
-    "lastModified": "2026-10-12"
+    "foto_list": [
+      "images/auto_6919.jpg",
+      "images/auto_6919_2.jpg",
+      "images/auto_6919_3.jpg",
+      "images/auto_6919_4.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_6920",
