@@ -164487,7 +164487,14 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_10102",
     "madre": "auto_10096",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10103.jpg",
+      "images/auto_10103_2.jpg",
+      "images/auto_10103_3.jpg",
+      "images/auto_10103_4.jpg",
+      "images/auto_10103_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_10104",
