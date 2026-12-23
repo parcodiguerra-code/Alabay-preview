@@ -14874,18 +14874,24 @@
   {
     "id": "dog0890",
     "sesso": "M",
-    "name": "AKAY (br. Frolov)",
+    "name": "AKAY (ow. Mihalev)",
     "allevatore": "N. FROLOV",
     "proprietario": "V. MIHALEV - V. ULAEV",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
-    "birth": "",
+    "birth": "1994-01-01",
     "note": "",
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0873",
     "madre": "auto_0524",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0890.jpg",
+      "images/dog0890_2.jpg",
+      "images/dog0890_3.jpg",
+      "images/dog0890_4.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_0708",
