@@ -52295,13 +52295,16 @@
     "proprietario": "A. BUSHNYAK",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU 00177197",
     "birth": "1995-06-09",
     "note": "",
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0269",
     "madre": "auto_0882",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3240.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_3241",
