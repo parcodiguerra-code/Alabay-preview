@@ -70848,7 +70848,11 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_2519",
     "madre": "auto_3771",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4395.jpg",
+      "images/auto_4395_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_4396",
