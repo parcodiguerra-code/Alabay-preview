@@ -234419,5 +234419,28 @@
       "images/auto_14411_5.jpg"
     ],
     "lastModified": "2026-12-23"
+  },
+  {
+    "id": "auto_14412",
+    "sesso": "M",
+    "name": "DARDAY ZUL-KADAR",
+    "allevatore": "N. BARANYUK",
+    "proprietario": "N. BARANYUK",
+    "paese": "UKRAINE",
+    "colore": "REDDISH WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2019-11-10",
+    "note": "",
+    "padre": "auto_10478",
+    "madre": "auto_14411",
+    "foto_list": [
+      "images/auto_14412.jpg",
+      "images/auto_14412_2.jpg",
+      "images/auto_14412_3.jpg",
+      "images/auto_14412_4.jpg",
+      "images/auto_14412_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   }
 ]
