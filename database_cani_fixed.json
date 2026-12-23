@@ -118297,7 +118297,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_7312",
     "madre": "auto_3153",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7313.jpg",
+      "images/auto_7313_2.jpg",
+      "images/auto_7313_3.jpg",
+      "images/auto_7313_4.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_7314",
