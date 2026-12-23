@@ -55013,7 +55013,14 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3036",
     "madre": "auto_2833",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3410.jpg",
+      "images/auto_3410_2.jpg",
+      "images/auto_3410_3.jpg",
+      "images/auto_3410_4.jpg",
+      "images/auto_3410_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_3411",
