@@ -72882,7 +72882,7 @@
   {
     "id": "auto_4517",
     "sesso": "F",
-    "name": "ERGUL AK BULAK",
+    "name": "AK BULAK ERGUL",
     "allevatore": "KENNEL \"AK BULAK\"",
     "proprietario": "V. MARKOV",
     "paese": "RUSSIA",
@@ -72893,7 +72893,11 @@
     "colore": "WHITE WITH FAWN AND BLACK",
     "padre": "dog2006",
     "madre": "auto_4516",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4517.jpg",
+      "images/auto_4517_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_4518",
