@@ -8951,13 +8951,13 @@
     "id": "auto_0423",
     "sesso": "M",
     "name": "KARAKUSH (ow. Tabunova-Rabyshko)",
-    "allevatore": "",
+    "allevatore": "COLLECTIVE FARM \"LENINGRAD\"",
     "proprietario": "T. TABUNOVA-RABYSHKO",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "BKO 335-286/87",
     "birth": "1987-10-01",
-    "note": "",
+    "note": "Preso dal Turkmenistan.",
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0425",
     "madre": "auto_0426",
@@ -8968,7 +8968,8 @@
       "images/auto_0423_4.jpg",
       "images/auto_0423_5.jpg"
     ],
-    "lastModified": "2026-12-23"
+    "lastModified": "2026-12-23",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_0424",
