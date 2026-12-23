@@ -234307,5 +234307,22 @@
       "images/auto_14408_3.jpg"
     ],
     "lastModified": "2026-12-22"
+  },
+  {
+    "id": "auto_14409",
+    "sesso": "M",
+    "name": "YAHTAR (ow. Markov)",
+    "allevatore": "V. RAEV",
+    "proprietario": "V. MARKOV",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2005-10-11",
+    "note": "",
+    "colore": "WHITE WITH GREY",
+    "padre": "auto_2414",
+    "madre": "auto_4556",
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   }
 ]
