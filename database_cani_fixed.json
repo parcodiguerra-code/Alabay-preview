@@ -72617,7 +72617,12 @@
     "colore": "WHITE",
     "padre": "auto_4355",
     "madre": "auto_4496",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4500.jpg",
+      "images/auto_4500_2.jpg",
+      "images/auto_4500_3.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_4501",
