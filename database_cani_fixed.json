@@ -128312,7 +128312,11 @@
     "colore": "TIGER STRIPES",
     "padre": "auto_6713",
     "madre": "auto_7935",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7937.jpg",
+      "images/auto_7937_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_7938",
