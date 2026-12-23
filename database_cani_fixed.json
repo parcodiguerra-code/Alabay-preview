@@ -33196,7 +33196,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "dog2051",
     "madre": "dog2050",
-    "foto_list": []
+    "foto_list": [
+      "images/dog2052.jpg",
+      "images/dog2052_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_1417",
