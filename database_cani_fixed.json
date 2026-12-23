@@ -128274,7 +128274,14 @@
     "colore": "DARK FAWN WITH WHITE",
     "padre": "auto_7934",
     "madre": "auto_7932",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7935.jpg",
+      "images/auto_7935_2.jpg",
+      "images/auto_7935_3.jpg",
+      "images/auto_7935_4.jpg",
+      "images/auto_7935_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_7936",
