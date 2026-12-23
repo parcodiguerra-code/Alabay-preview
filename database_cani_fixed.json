@@ -134513,7 +134513,7 @@
     "sesso": "F",
     "name": "YUTA IZ GRAD VLADIMIRA",
     "allevatore": "N. NARYMOV",
-    "proprietario": "T. CHEGRUNETS",
+    "proprietario": "T. CHEGRINETS",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 2738860",
@@ -134522,13 +134522,14 @@
     "colore": "BLACK",
     "padre": "auto_7811",
     "madre": "auto_7808",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_8329",
     "sesso": "M",
-    "name": "BAHMAL YAR SADALMELIK",
-    "allevatore": "T. CHEGRUNETS",
+    "name": "BAHMAL-YAR SADALMELIK",
+    "allevatore": "T. CHEGRINETS",
     "proprietario": "L. PAHANOVA",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -134538,7 +134539,8 @@
     "colore": "BLACK",
     "padre": "auto_8318",
     "madre": "auto_8328",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_8330",
@@ -182146,7 +182148,7 @@
   {
     "id": "auto_11218",
     "sesso": "F",
-    "name": "BAHMAL YAR YONSA",
+    "name": "BAHMAL-YAR YONSA",
     "allevatore": "T. CHEGRINETS",
     "proprietario": "T. CHEGRINETS",
     "paese": "RUSSIA",
@@ -182157,12 +182159,13 @@
     "colore": "WHITE",
     "padre": "auto_10067",
     "madre": "auto_10065",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_11219",
     "sesso": "F",
-    "name": "BAHMAL YAR IOLANTA",
+    "name": "BAHMAL-YAR IOLANTA",
     "allevatore": "T. CHEGRINETS",
     "proprietario": "T. CHEGRINETS",
     "paese": "RUSSIA",
@@ -182173,7 +182176,8 @@
     "colore": "WHITE WITH LIGHT REDDISH",
     "padre": "auto_8501",
     "madre": "auto_11218",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_11220",
