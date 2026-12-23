@@ -73550,9 +73550,9 @@
   {
     "id": "auto_4556",
     "sesso": "F",
-    "name": "URZA (Russia)",
+    "name": "URZA (ow. Stavtseva)",
     "allevatore": "",
-    "proprietario": "",
+    "proprietario": "A. STAVTSEVA",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
@@ -73562,13 +73562,13 @@
     "padre": "auto_2878",
     "madre": "auto_4555",
     "foto_list": [],
-    "lastModified": "2026-10-09"
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_4557",
     "sesso": "M",
     "name": "YAGUAR (ow. Stavtseva)",
-    "allevatore": "",
+    "allevatore": "A. STAVTSEVA",
     "proprietario": "A. STAVTSEVA",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -73578,7 +73578,8 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_2414",
     "madre": "auto_4556",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_4558",
