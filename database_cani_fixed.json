@@ -234396,5 +234396,28 @@
       "images/auto_14410.jpg"
     ],
     "lastModified": "2026-12-23"
+  },
+  {
+    "id": "auto_14411",
+    "sesso": "F",
+    "name": "AYLIN ZUL-KADAR",
+    "allevatore": "N. BARANYUK",
+    "proprietario": "N. BARANYUK",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0302606",
+    "birth": "2016-11-07",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_8796",
+    "madre": "auto_8389",
+    "foto_list": [
+      "images/auto_14411.jpg",
+      "images/auto_14411_2.jpg",
+      "images/auto_14411_3.jpg",
+      "images/auto_14411_4.jpg",
+      "images/auto_14411_5.jpg"
+    ],
+    "lastModified": "2026-12-23"
   }
 ]
