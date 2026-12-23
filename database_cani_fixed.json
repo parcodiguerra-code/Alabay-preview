@@ -21151,7 +21151,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_0818",
     "madre": "auto_0958",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_0957.jpg",
+      "images/auto_0957_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_0958",
