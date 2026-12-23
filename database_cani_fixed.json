@@ -123585,17 +123585,18 @@
     "id": "auto_7639",
     "sesso": "F",
     "name": "YALPA (ow. Markov)",
-    "allevatore": "",
+    "allevatore": "V. RAEV",
     "proprietario": "V. MARKOV",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1804362",
-    "birth": "",
+    "birth": "2005-11-10",
     "note": "",
     "colore": "WHITE",
     "padre": "auto_2414",
     "madre": "auto_4556",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_7640",
