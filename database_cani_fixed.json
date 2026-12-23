@@ -48009,7 +48009,12 @@
     "colore": "REDDISH",
     "padre": "auto_2985",
     "madre": "auto_2449",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2987.jpg",
+      "images/auto_2987_2.jpg",
+      "images/auto_2987_3.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_2988",
