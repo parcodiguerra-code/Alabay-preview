@@ -234334,18 +234334,20 @@
   {
     "id": "auto_14410",
     "sesso": "M",
-    "name": "BAHMAL YAR RUSLAN",
+    "name": "BAHMAL-YAR RUSLAN",
     "allevatore": "T. CHEGRINETS",
     "proprietario": "N. TERESHENKOVA - O. SUBBOTINA",
     "paese": "RUSSIA",
-    "colore": "FAWN WITH WHITE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 4894762",
     "birth": "",
     "note": "",
+    "colore": "FAWN WITH WHITE",
     "padre": "auto_10146",
     "madre": "auto_11219",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_14410.jpg"
+    ],
     "lastModified": "2026-12-23"
   }
 ]
