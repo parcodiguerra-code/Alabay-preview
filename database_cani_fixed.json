@@ -128666,7 +128666,11 @@
     "colore": "WHITE",
     "padre": "auto_7956",
     "madre": "auto_7952",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7958.jpg",
+      "images/auto_7958_2.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_7959",
