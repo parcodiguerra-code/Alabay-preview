@@ -144568,7 +144568,12 @@
     "colore": "WHITE WITH TIGER STRIPES",
     "padre": "auto_6686",
     "madre": "auto_4502",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8936.jpg",
+      "images/auto_8936_2.jpg",
+      "images/auto_8936_3.jpg"
+    ],
+    "lastModified": "2026-12-23"
   },
   {
     "id": "auto_8937",
