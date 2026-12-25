@@ -91330,7 +91330,12 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "dog0543",
     "madre": "auto_5648",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5649.jpg",
+      "images/auto_5649_2.jpg",
+      "images/auto_5649_3.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_5650",
