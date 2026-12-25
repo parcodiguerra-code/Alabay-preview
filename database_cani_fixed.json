@@ -81513,13 +81513,18 @@
     "proprietario": "V. CHERNIY",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "439-02570/2008 REG. UKF",
     "birth": "2008-01-04",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0442",
     "madre": "auto_4196",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5044.jpg",
+      "images/auto_5044_2.jpg",
+      "images/auto_5044_3.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_5045",
