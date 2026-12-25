@@ -128494,7 +128494,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5084",
     "madre": "auto_7944",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7945.jpg",
+      "images/auto_7945_2.jpg",
+      "images/auto_7945_3.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_7946",
