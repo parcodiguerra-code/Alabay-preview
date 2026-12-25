@@ -233601,26 +233601,6 @@
     "lastModified": "2026-12-20"
   },
   {
-    "id": "auto_14367",
-    "sesso": "M",
-    "name": "AZAT (ow. Galich)",
-    "allevatore": "A. GALICH",
-    "proprietario": "A. GALICH",
-    "paese": "UKRAINE",
-    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
-    "birth": "",
-    "note": "",
-    "colore": "WHITE WITH LIGHT FAWN",
-    "padre": "auto_3300",
-    "madre": "auto_4566",
-    "foto_list": [
-      "images/auto_14367.jpg",
-      "images/auto_14367_2.jpg"
-    ],
-    "lastModified": "2026-12-20"
-  },
-  {
     "id": "auto_14368",
     "sesso": "M",
     "name": "AFGHAN (ow. Kennel \"Krasnaya Zvezda\")",
