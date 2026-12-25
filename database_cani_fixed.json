@@ -73775,18 +73775,25 @@
   {
     "id": "auto_4568",
     "sesso": "M",
-    "name": "ODIS GALICHINA",
+    "name": "ODIS GALICHINA (AZAT)",
     "allevatore": "A. GALICH",
     "proprietario": "A. GALICH",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU 00619905",
     "birth": "2003-08-01",
     "note": "",
-    "colore": "WHITE WITH REDDISH",
+    "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_3300",
     "madre": "auto_4566",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4568.jpg",
+      "images/auto_4568_2.jpg",
+      "images/auto_4568_3.jpg",
+      "images/auto_4568_4.jpg",
+      "images/auto_4568_5.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_4569",
