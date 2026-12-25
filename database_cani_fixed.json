@@ -75993,18 +75993,19 @@
   {
     "id": "auto_4709",
     "sesso": "F",
-    "name": "YASHIN (ow. Begun)",
+    "name": "A-YASHIN (ow. Begun)",
     "allevatore": "L. PAVLICHENKO",
     "proprietario": "E. BEGUN",
     "paese": "UKRAINE",
     "tipo": "TURKMEN ALABAY",
-    "pedigree": "",
+    "pedigree": "RKF 2860875",
     "birth": "2010-03-15",
     "note": "",
     "colore": "WHITE WITH TIGER STRIPES",
     "padre": "auto_2888",
     "madre": "auto_2956",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_4710",
