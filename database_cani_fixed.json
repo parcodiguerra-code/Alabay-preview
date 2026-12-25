@@ -40762,12 +40762,16 @@
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
-    "birth": "2003-05-29",
+    "birth": "2002-05-29",
     "note": "",
     "colore": "FAWN WITH WHITE",
     "padre": "auto_2526",
     "madre": "auto_2534",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2536.jpg",
+      "images/auto_2536_2.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_2537",
