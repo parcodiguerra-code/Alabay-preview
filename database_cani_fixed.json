@@ -30451,11 +30451,13 @@
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
     "birth": "",
-    "note": "",
+    "note": "Presa dal Turkmenistan.",
     "colore": "GREY",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-25",
+    "note_en": "Taken from Turkmenistan."
   },
   {
     "id": "auto_1193",
