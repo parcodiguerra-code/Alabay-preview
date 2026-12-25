@@ -202666,7 +202666,11 @@
     "colore": "TIGER STRIPES WITH WHITE",
     "padre": "auto_8877",
     "madre": "auto_12484",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12485.jpg",
+      "images/auto_12485_2.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_12487",
