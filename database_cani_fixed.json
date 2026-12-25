@@ -128456,7 +128456,10 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_2452",
     "madre": "auto_2534",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7943.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_7944",
