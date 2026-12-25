@@ -138187,7 +138187,12 @@
     "colore": "BLACK WITH WHITE AND LIGHT FAWN",
     "padre": "auto_8307",
     "madre": "auto_8549",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8552.jpg",
+      "images/auto_8552_2.jpg",
+      "images/auto_8552_3.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_8553",
