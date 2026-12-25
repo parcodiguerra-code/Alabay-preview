@@ -41355,14 +41355,15 @@
     "allevatore": "",
     "proprietario": "",
     "paese": "RUSSIA",
-    "tipo": "PUREBRED TURKMEN ALABAY",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
     "birth": "",
     "note": "",
     "colore": "",
     "padre": "",
     "madre": "",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_2573",
@@ -41371,14 +41372,15 @@
     "allevatore": "",
     "proprietario": "V. ROMANOVETS",
     "paese": "RUSSIA",
-    "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
     "birth": "",
     "note": "",
     "colore": "",
     "padre": "auto_2571",
     "madre": "auto_2572",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_2574",
