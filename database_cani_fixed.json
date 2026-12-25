@@ -40720,18 +40720,22 @@
   {
     "id": "auto_2534",
     "sesso": "F",
-    "name": "CHAYN (ow. Pshenniy)",
+    "name": "CHAIN (ow. Pshenniy)",
     "allevatore": "M. PSHENNIY",
     "proprietario": "L. OBEREMKO - M. PSHENNIY",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "RKF R 1150666",
     "birth": "2000-06-28",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "dog0551",
     "madre": "auto_2530",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2534.jpg",
+      "images/auto_2534_2.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_2535",
