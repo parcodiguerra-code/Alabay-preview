@@ -234595,5 +234595,24 @@
       "images/auto_14415_2.jpg"
     ],
     "lastModified": "2026-12-25"
+  },
+  {
+    "id": "auto_14416",
+    "sesso": "F",
+    "name": "ALTYN KUMLY CHULI",
+    "allevatore": "L. OKOROCHKOVA",
+    "proprietario": "L. OKOROCHKOVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH BLACK",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "RKF 3473105",
+    "birth": "2012-10-13",
+    "note": "",
+    "padre": "auto_0446",
+    "madre": "auto_5648",
+    "foto_list": [
+      "images/auto_14416.jpg"
+    ],
+    "lastModified": "2026-12-25"
   }
 ]
