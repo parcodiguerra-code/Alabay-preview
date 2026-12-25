@@ -143689,7 +143689,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_8877",
     "madre": "auto_8064",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8876.jpg",
+      "images/auto_8876_2.jpg",
+      "images/auto_8876_3.jpg",
+      "images/auto_8876_4.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_8877",
