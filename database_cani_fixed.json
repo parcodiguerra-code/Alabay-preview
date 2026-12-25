@@ -130396,7 +130396,14 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_0915",
     "madre": "dog1743",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8064.jpg",
+      "images/auto_8064_2.jpg",
+      "images/auto_8064_3.jpg",
+      "images/auto_8064_4.jpg",
+      "images/auto_8064_5.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_8065",
@@ -202273,7 +202280,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_11253",
     "madre": "auto_12459",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12460.jpg",
+      "images/auto_12460_2.jpg",
+      "images/auto_12460_3.jpg",
+      "images/auto_12460_4.jpg",
+      "images/auto_12460_5.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_12461",
