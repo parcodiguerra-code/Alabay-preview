@@ -234546,5 +234546,25 @@
     "madre": "auto_10940",
     "foto_list": [],
     "lastModified": "2026-12-25"
+  },
+  {
+    "id": "auto_14415",
+    "sesso": "F",
+    "name": "VOKEA-ZITA GATY-HOZ",
+    "allevatore": "E. BEGUN",
+    "proprietario": "S. TARANENKO",
+    "paese": "UKRAINE",
+    "tipo": "TURKMEN ALABAY",
+    "pedigree": "439-03750/2013",
+    "birth": "2012-11-14",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_4282",
+    "madre": "auto_4709",
+    "foto_list": [
+      "images/auto_14415.jpg",
+      "images/auto_14415_2.jpg"
+    ],
+    "lastModified": "2026-12-25"
   }
 ]
