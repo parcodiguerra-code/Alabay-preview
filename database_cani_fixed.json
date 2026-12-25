@@ -91733,7 +91733,7 @@
   {
     "id": "auto_5672",
     "sesso": "M",
-    "name": "MISHOR (ow. Volchenkova)",
+    "name": "MISKHOR (ow. Volchenkova)",
     "allevatore": "R. EREMIN",
     "proprietario": "I. VOLCHENKOVA",
     "paese": "RUSSIA",
@@ -91744,7 +91744,10 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0407",
     "madre": "auto_4703",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5672.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_5673",
