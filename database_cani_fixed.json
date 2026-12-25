@@ -133472,7 +133472,11 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5044",
     "madre": "auto_8257",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8258.jpg",
+      "images/auto_8258_2.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_8259",
