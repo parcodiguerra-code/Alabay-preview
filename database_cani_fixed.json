@@ -234503,8 +234503,10 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "",
     "madre": "",
-    "foto_list": [],
-    "lastModified": "2026-12-24",
+    "foto_list": [
+      "images/auto_14413.jpg"
+    ],
+    "lastModified": "2026-12-25",
     "note_en": "Taken from Afghanistan. It is reported that this male stood 86 cm at the withers and weighed approximately 66 kg. In the USA, unfortunately, he was used for breeding Tibetan Mastiffs."
   }
 ]
