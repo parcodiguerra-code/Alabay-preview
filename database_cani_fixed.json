@@ -138161,7 +138161,14 @@
     "colore": "BLACK WITH WHITE AND REDDISH",
     "padre": "auto_8307",
     "madre": "auto_8549",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8551.jpg",
+      "images/auto_8551_2.jpg",
+      "images/auto_8551_3.jpg",
+      "images/auto_8551_4.jpg",
+      "images/auto_8551_5.jpg"
+    ],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_8552",
