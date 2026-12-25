@@ -91294,13 +91294,14 @@
     "proprietario": "L. OKOROCHKOVA",
     "paese": "RUSSIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
-    "pedigree": "",
+    "pedigree": "RKF 1742290",
     "birth": "2005-02-15",
     "note": "",
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0057",
     "madre": "dog0541",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_5649",
