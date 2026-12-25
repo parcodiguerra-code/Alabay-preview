@@ -94558,17 +94558,18 @@
     "id": "auto_5841",
     "sesso": "F",
     "name": "VOKSA GATY-HOZ",
-    "allevatore": "E. BAGUN",
+    "allevatore": "E. BEGUN",
     "proprietario": "E. DORONIN",
     "paese": "UKRAINE",
     "tipo": "TURKMEN ALABAY",
     "pedigree": "",
-    "birth": "",
+    "birth": "2012-11-14",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4282",
     "madre": "auto_4709",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-25"
   },
   {
     "id": "auto_5842",
