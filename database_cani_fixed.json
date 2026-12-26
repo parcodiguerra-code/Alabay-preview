@@ -162003,8 +162003,8 @@
     "id": "auto_9939",
     "sesso": "M",
     "name": "KARA DARGAY GURBAT",
-    "allevatore": "KENNEL \"LAHTY COAST\"",
-    "proprietario": "KENNEL \"LAHTY COAST\"",
+    "allevatore": "KENNEL \"LAHTI KOAST\"",
+    "proprietario": "KENNEL \"LAHTI KOAST\"",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 3283621",
@@ -162013,7 +162013,8 @@
     "colore": "BLACK WITH WHITE",
     "padre": "dog1666",
     "madre": "auto_9938",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_9940",
