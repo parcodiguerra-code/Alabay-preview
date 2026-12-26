@@ -162034,9 +162034,9 @@
   {
     "id": "auto_9941",
     "sesso": "F",
-    "name": "DINBAR (ow. Kennel \"Lahty Coast\")",
+    "name": "DINBAR (ow. Kennel \"Lahti Koast\")",
     "allevatore": "N. PIVINA",
-    "proprietario": "KENNEL \"LAHTY COAST\"",
+    "proprietario": "KENNEL \"LAHTI KOAST\"",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
@@ -162045,7 +162045,8 @@
     "colore": "WHITE",
     "padre": "dog1269",
     "madre": "auto_9940",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_9942",
