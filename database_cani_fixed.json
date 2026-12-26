@@ -234701,5 +234701,25 @@
       "images/auto_14417_2.jpg"
     ],
     "lastModified": "2026-12-26"
+  },
+  {
+    "id": "auto_14418",
+    "sesso": "F",
+    "name": "LAHTI KOAST CHARNIKA",
+    "allevatore": "KENNEL \"LAHTY KOAST\"",
+    "proprietario": "M. NESTERCHUK",
+    "paese": "RUSSIA",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2009-12-09",
+    "note": "",
+    "padre": "auto_10131",
+    "madre": "auto_9943",
+    "foto_list": [
+      "images/auto_14418.jpg",
+      "images/auto_14418_2.jpg"
+    ],
+    "lastModified": "2026-12-26"
   }
 ]
