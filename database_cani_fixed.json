@@ -209668,7 +209668,7 @@
     "id": "auto_12913",
     "sesso": "F",
     "name": "PETERBURG HAN PARAGUL",
-    "allevatore": "KENNEL \"LAHTY COAST\"",
+    "allevatore": "KENNEL \"LAHTI KOAST\"",
     "proprietario": "",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -209678,7 +209678,8 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_3714",
     "madre": "auto_12912",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_12914",
