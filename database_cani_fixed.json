@@ -95157,7 +95157,10 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_2707",
     "madre": "auto_5874",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5876.jpg"
+    ],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_5877",
