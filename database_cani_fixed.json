@@ -162077,7 +162077,10 @@
     "colore": "WHITE",
     "padre": "auto_9942",
     "madre": "auto_9941",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_9943.jpg"
+    ],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_9944",
