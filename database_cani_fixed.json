@@ -225023,7 +225023,10 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_6665",
     "madre": "auto_3945",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_13875.jpg"
+    ],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_13876",
