@@ -162047,7 +162047,9 @@
     "colore": "WHITE",
     "padre": "dog1269",
     "madre": "auto_9940",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_9941.jpg"
+    ],
     "lastModified": "2026-12-26"
   },
   {
