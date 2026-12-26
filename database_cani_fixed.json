@@ -161988,7 +161988,7 @@
     "sesso": "F",
     "name": "GILDIYAR SHAY SHEP",
     "allevatore": "",
-    "proprietario": "KENNEL \"LAHTY COAST\"",
+    "proprietario": "KENNEL \"LAHTI KOAST\"",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 2969553",
@@ -161997,7 +161997,8 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_8232",
     "madre": "auto_9937",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_9939",
