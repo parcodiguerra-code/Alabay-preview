@@ -234666,5 +234666,25 @@
       "images/auto_14416.jpg"
     ],
     "lastModified": "2026-12-25"
+  },
+  {
+    "id": "auto_14417",
+    "sesso": "M",
+    "name": "GALMAZ (Turkmenistan)",
+    "allevatore": "",
+    "proprietario": "",
+    "paese": "TURKMENISTAN",
+    "colore": "REDDISH WITH WHITE AND BLACK",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "padre": "",
+    "madre": "",
+    "foto_list": [
+      "images/auto_14417.jpg",
+      "images/auto_14417_2.jpg"
+    ],
+    "lastModified": "2026-12-26"
   }
 ]
