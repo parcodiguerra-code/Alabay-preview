@@ -162054,8 +162054,8 @@
     "id": "auto_9942",
     "sesso": "M",
     "name": "PETERBURG HAN ESEN BAY",
-    "allevatore": "KENNEL \"LAHTY COAST\"",
-    "proprietario": "KENNEL \"LAHTY COAST\"",
+    "allevatore": "KENNEL \"LAHTI KOAST\"",
+    "proprietario": "KENNEL \"LAHTI KOAST\"",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1447958",
@@ -162064,7 +162064,8 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_7392",
     "madre": "auto_2358",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_9943",
