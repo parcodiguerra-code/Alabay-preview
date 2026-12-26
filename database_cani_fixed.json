@@ -209652,8 +209652,8 @@
     "id": "auto_12912",
     "sesso": "F",
     "name": "PETERBURG HAN BAYZA",
-    "allevatore": "KENNEL \"LAHTY COAST\"",
-    "proprietario": "KENNEL \"LAHTY COAST\"",
+    "allevatore": "KENNEL \"LAHTI KOAST\"",
+    "proprietario": "KENNEL \"LAHTI KOAST\"",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RKF 1447965",
@@ -209662,7 +209662,8 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_7392",
     "madre": "auto_2358",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-26"
   },
   {
     "id": "auto_12913",
