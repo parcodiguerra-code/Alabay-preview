@@ -70423,7 +70423,14 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_1106",
     "madre": "auto_4360",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4362.jpg",
+      "images/auto_4362_2.jpg",
+      "images/auto_4362_3.jpg",
+      "images/auto_4362_4.jpg",
+      "images/auto_4362_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_4363",
