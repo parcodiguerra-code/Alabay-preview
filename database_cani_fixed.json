@@ -54089,7 +54089,10 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2792",
     "madre": "dog1532",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3349.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_3351",
