@@ -43102,7 +43102,14 @@
     "colore": "TIGER STRIPES WITH WHITE",
     "padre": "auto_2675",
     "madre": "auto_2676",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2677.jpg",
+      "images/auto_2677_2.jpg",
+      "images/auto_2677_3.jpg",
+      "images/auto_2677_4.jpg",
+      "images/auto_2677_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_2678",
