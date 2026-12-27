@@ -89789,14 +89789,20 @@
     "proprietario": "G. SKOROMNIY",
     "paese": "UKRAINE",
     "tipo": "PUREBRED CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU R 0052136",
     "birth": "2010-01-06",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_2523",
     "madre": "auto_2515",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_5552.jpg",
+      "images/auto_5552_2.jpg",
+      "images/auto_5552_3.jpg",
+      "images/auto_5552_4.jpg",
+      "images/auto_5552_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_5553",
