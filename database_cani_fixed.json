@@ -234838,5 +234838,25 @@
       "images/auto_14418_2.jpg"
     ],
     "lastModified": "2026-12-26"
+  },
+  {
+    "id": "auto_14419",
+    "sesso": "M",
+    "name": "MIYAT YASMIN GYULI",
+    "allevatore": "I. TESLENKO",
+    "proprietario": "I. TESLENKO",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2013-11-04",
+    "note": "",
+    "padre": "auto_5202",
+    "madre": "auto_8871",
+    "foto_list": [
+      "images/auto_14419.jpg",
+      "images/auto_14419_2.jpg"
+    ],
+    "lastModified": "2026-12-27"
   }
 ]
