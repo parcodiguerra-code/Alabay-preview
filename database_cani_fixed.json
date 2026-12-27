@@ -114128,7 +114128,7 @@
     "id": "auto_7049",
     "sesso": "F",
     "name": "RYAZAN YAKSHI KASANA",
-    "allevatore": "P. ABRAMOV (KENNEL \"SARY SHAYTAN\")",
+    "allevatore": "L. RYBAKOVA",
     "proprietario": "E. SMIRNOVA",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
@@ -114138,7 +114138,8 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_7048",
     "madre": "auto_2677",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_7050",
