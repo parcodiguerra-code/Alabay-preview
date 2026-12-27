@@ -143717,7 +143717,12 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_7624",
     "madre": "auto_2094",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8871.jpg",
+      "images/auto_8871_2.jpg",
+      "images/auto_8871_3.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_8872",
