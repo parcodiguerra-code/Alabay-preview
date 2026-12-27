@@ -234919,5 +234919,22 @@
       "images/auto_14422_5.jpg"
     ],
     "lastModified": "2026-12-27"
+  },
+  {
+    "id": "auto_14423",
+    "sesso": "F",
+    "name": "MEHIRE OSMAN GUYJE",
+    "allevatore": "A. SUBBOTINA",
+    "proprietario": "D. BOROVIK",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0225410",
+    "birth": "2014-12-15",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_8875",
+    "madre": "auto_12031",
+    "foto_list": [],
+    "lastModified": "2026-12-27"
   }
 ]
