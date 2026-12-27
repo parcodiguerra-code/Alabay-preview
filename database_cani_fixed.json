@@ -123500,7 +123500,13 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_1190",
     "madre": "dog1090",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7624.jpg",
+      "images/auto_7624_2.jpg",
+      "images/auto_7624_3.jpg",
+      "images/auto_7624_4.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_7625",
