@@ -199164,7 +199164,13 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_12260",
     "madre": "auto_5798",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_12263.jpg",
+      "images/auto_12263_2.jpg",
+      "images/auto_12263_3.jpg",
+      "images/auto_12263_4.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_12264",
