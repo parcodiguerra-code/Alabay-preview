@@ -138120,7 +138120,12 @@
     "colore": "WHITE",
     "padre": "auto_7739",
     "madre": "auto_8534",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8544.jpg",
+      "images/auto_8544_2.jpg",
+      "images/auto_8544_3.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_8545",
