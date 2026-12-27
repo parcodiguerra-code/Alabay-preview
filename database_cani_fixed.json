@@ -125306,7 +125306,11 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_4160",
     "madre": "auto_4362",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7739.jpg",
+      "images/auto_7739_2.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_7740",
