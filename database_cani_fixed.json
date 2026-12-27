@@ -88829,7 +88829,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_3310",
     "madre": "auto_5466",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5488.jpg",
+      "images/auto_5488_2.jpg",
+      "images/auto_5488_3.jpg",
+      "images/auto_5488_4.jpg",
+      "images/auto_5488_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_5489",
