@@ -234858,5 +234858,26 @@
       "images/auto_14419_2.jpg"
     ],
     "lastModified": "2026-12-27"
+  },
+  {
+    "id": "auto_14420",
+    "sesso": "M",
+    "name": "MERBET YASMIN GYULI",
+    "allevatore": "I. TESLENKO",
+    "proprietario": "V. BUHKALO",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0184240",
+    "birth": "2013-11-04",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_5202",
+    "madre": "auto_8871",
+    "foto_list": [
+      "images/auto_14420.jpg",
+      "images/auto_14420_2.jpg",
+      "images/auto_14420_3.jpg"
+    ],
+    "lastModified": "2026-12-27"
   }
 ]
