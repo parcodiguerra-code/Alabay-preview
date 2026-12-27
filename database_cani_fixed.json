@@ -234879,5 +234879,45 @@
       "images/auto_14420_3.jpg"
     ],
     "lastModified": "2026-12-27"
+  },
+  {
+    "id": "auto_14421",
+    "sesso": "F",
+    "name": "ELISHA FERUDUSH",
+    "allevatore": "E. POLOZKOVA",
+    "proprietario": "O. LAGODA",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0261128",
+    "birth": "2015-11-16",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "padre": "auto_10221",
+    "madre": "auto_10231",
+    "foto_list": [],
+    "lastModified": "2026-12-27"
+  },
+  {
+    "id": "auto_14422",
+    "sesso": "F",
+    "name": "TABITI (ow. Turchinova)",
+    "allevatore": "O. LAGODA",
+    "proprietario": "N. TURCHINOVA",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH LIGHT ORANGE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0341671",
+    "birth": "2017-09-01",
+    "note": "",
+    "padre": "auto_14419",
+    "madre": "auto_14421",
+    "foto_list": [
+      "images/auto_14422.jpg",
+      "images/auto_14422_2.jpg",
+      "images/auto_14422_3.jpg",
+      "images/auto_14422_4.jpg",
+      "images/auto_14422_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   }
 ]
