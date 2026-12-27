@@ -93948,7 +93948,7 @@
   {
     "id": "auto_5800",
     "sesso": "M",
-    "name": "KARA TEDZHEN INGYUCHLI IT",
+    "name": "E-KARA-TEDZHEN INGYUCHLI IT",
     "allevatore": "G. SKOROMNIY",
     "proprietario": "G. SKOROMNIY",
     "paese": "RUSSIA",
@@ -93959,8 +93959,14 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_5788",
     "madre": "auto_5552",
-    "foto_list": [],
-    "lastModified": "2026-11-16"
+    "foto_list": [
+      "images/auto_5800.jpg",
+      "images/auto_5800_2.jpg",
+      "images/auto_5800_3.jpg",
+      "images/auto_5800_4.jpg",
+      "images/auto_5800_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_5801",
