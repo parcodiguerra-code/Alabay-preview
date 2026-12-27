@@ -67215,7 +67215,14 @@
     "colore": "WHITE",
     "padre": "auto_0623",
     "madre": "auto_3411",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4160.jpg",
+      "images/auto_4160_2.jpg",
+      "images/auto_4160_3.jpg",
+      "images/auto_4160_4.jpg",
+      "images/auto_4160_5.jpg"
+    ],
+    "lastModified": "2026-12-27"
   },
   {
     "id": "auto_4161",
