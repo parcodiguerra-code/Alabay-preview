@@ -235081,5 +235081,22 @@
     "madre": "auto_5421",
     "foto_list": [],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14428",
+    "sesso": "F",
+    "name": "TURKMEN KALA KODA",
+    "allevatore": "L. ROGINSKAYA",
+    "proprietario": "",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 3958132",
+    "birth": "2013-12-15",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_3123",
+    "madre": "auto_5441",
+    "foto_list": [],
+    "lastModified": "2026-12-28"
   }
 ]
