@@ -52389,7 +52389,12 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_0269",
     "madre": "auto_2682",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3242.jpg",
+      "images/auto_3242_2.jpg",
+      "images/auto_3242_3.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_3243",
