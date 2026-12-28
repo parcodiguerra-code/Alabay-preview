@@ -43207,7 +43207,13 @@
     "colore": "GREY WITH WHITE",
     "padre": "auto_2683",
     "madre": "auto_0618",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2682.jpg",
+      "images/auto_2682_2.jpg",
+      "images/auto_2682_3.jpg",
+      "images/auto_2682_4.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_2684",
