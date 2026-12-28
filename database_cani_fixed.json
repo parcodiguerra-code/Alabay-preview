@@ -10816,7 +10816,12 @@
     "colore": "BROWNISH WITH WHITE",
     "padre": "auto_0507",
     "madre": "auto_0498",
-    "foto_list": []
+    "foto_list": [
+      "images/dog0631.jpg",
+      "images/dog0631_2.jpg",
+      "images/dog0631_3.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "dog0633",
