@@ -234936,5 +234936,25 @@
     "madre": "auto_12031",
     "foto_list": [],
     "lastModified": "2026-12-27"
+  },
+  {
+    "id": "auto_14424",
+    "sesso": "M",
+    "name": "PUGTA BEREG VOLCHEY REKI",
+    "allevatore": "D. BOROVIK",
+    "proprietario": "O. YANOVSKA",
+    "paese": "UKRAINE",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0303248",
+    "birth": "2016-11-23",
+    "note": "",
+    "padre": "auto_14419",
+    "madre": "auto_14423",
+    "foto_list": [
+      "images/auto_14424.jpg",
+      "images/auto_14424_2.jpg"
+    ],
+    "lastModified": "2026-12-28"
   }
 ]
