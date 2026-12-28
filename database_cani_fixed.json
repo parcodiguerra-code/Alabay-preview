@@ -235118,5 +235118,26 @@
     "madre": "auto_14428",
     "foto_list": [],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14430",
+    "sesso": "F",
+    "name": "VATAN (ow. Dudar)",
+    "allevatore": "S. UVAROV",
+    "proprietario": "V. DUDAR",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH REDDISH",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 5689819",
+    "birth": "2019-10-25",
+    "note": "",
+    "padre": "auto_5757",
+    "madre": "auto_14429",
+    "foto_list": [
+      "images/auto_14430.jpg",
+      "images/auto_14430_2.jpg",
+      "images/auto_14430_3.jpg"
+    ],
+    "lastModified": "2026-12-28"
   }
 ]
