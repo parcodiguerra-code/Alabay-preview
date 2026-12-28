@@ -94531,7 +94531,11 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_4673",
     "madre": "auto_3421",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5830.jpg",
+      "images/auto_5830_2.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_5831",
@@ -230732,10 +230736,7 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0346",
     "madre": "auto_3464",
-    "foto_list": [
-      "images/auto_14199.jpg",
-      "images/auto_14199_2.jpg"
-    ],
+    "foto_list": [],
     "lastModified": "2026-12-28"
   },
   {
