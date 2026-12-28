@@ -56203,8 +56203,11 @@
     "colore": "WHITE WITH GREY",
     "padre": "auto_0015",
     "madre": "auto_0016",
-    "foto_list": [],
-    "lastModified": "2026-11-17"
+    "foto_list": [
+      "images/auto_3473.jpg",
+      "images/auto_3473_2.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_3474",
