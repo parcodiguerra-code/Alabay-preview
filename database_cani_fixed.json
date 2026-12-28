@@ -125862,7 +125862,14 @@
     "colore": "WHITE",
     "padre": "auto_4249",
     "madre": "auto_3249",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7769.jpg",
+      "images/auto_7769_2.jpg",
+      "images/auto_7769_3.jpg",
+      "images/auto_7769_4.jpg",
+      "images/auto_7769_5.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_7770",
