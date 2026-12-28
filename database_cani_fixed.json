@@ -38633,7 +38633,7 @@
   {
     "id": "auto_2397",
     "sesso": "F",
-    "name": "BRIANNA (AYGUL)",
+    "name": "BRINA-AYGUL",
     "allevatore": "S. ANDREYCHENKO",
     "proprietario": "S. ANDREYCHENKO",
     "paese": "UKRAINE",
@@ -38644,7 +38644,8 @@
     "colore": "",
     "padre": "dog0003",
     "madre": "auto_2396",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_2398",
