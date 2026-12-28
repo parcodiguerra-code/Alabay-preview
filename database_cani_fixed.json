@@ -43189,7 +43189,9 @@
     "colore": "WHITE WITH FAWN",
     "padre": "auto_0742",
     "madre": "auto_2192",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_2683.jpg"
+    ],
     "note_en": "Taken from Turkmenistan.",
     "lastModified": "2026-12-28"
   },
