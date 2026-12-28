@@ -125871,7 +125871,14 @@
     "colore": "WHITE",
     "padre": "auto_2187",
     "madre": "auto_0881",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7770.jpg",
+      "images/auto_7770_2.jpg",
+      "images/auto_7770_3.jpg",
+      "images/auto_7770_4.jpg",
+      "images/auto_7770_5.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_7771",
