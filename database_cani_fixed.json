@@ -143742,7 +143742,11 @@
     "colore": "TIGER STRIPES WITH WHITE",
     "padre": "auto_8624",
     "madre": "auto_8871",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8872.jpg",
+      "images/auto_8872_2.jpg"
+    ],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_8873",
