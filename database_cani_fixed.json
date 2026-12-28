@@ -234964,5 +234964,25 @@
       "images/auto_14424_2.jpg"
     ],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14425",
+    "sesso": "M",
+    "name": "MAKSIMUS YASMIN GULI",
+    "allevatore": "I. TESLENKO",
+    "proprietario": "A. KASIMOV",
+    "paese": "UKRAINE",
+    "colore": "REDDISH WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0357430",
+    "birth": "2017-11-28",
+    "note": "",
+    "padre": "auto_14419",
+    "madre": "auto_8872",
+    "foto_list": [
+      "images/auto_14425.jpg",
+      "images/auto_14425_2.jpg"
+    ],
+    "lastModified": "2026-12-28"
   }
 ]
