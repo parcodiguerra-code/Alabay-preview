@@ -56095,7 +56095,7 @@
     "id": "auto_3468",
     "sesso": "F",
     "name": "ERTASHA KARAUL KHAN",
-    "allevatore": "J. BENEDEK",
+    "allevatore": "K. STOEV",
     "proprietario": "F. BATTAGLIA",
     "paese": "BULGARIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
@@ -56106,7 +56106,7 @@
     "padre": "auto_0346",
     "madre": "auto_3464",
     "foto_list": [],
-    "lastModified": "2026-10-23"
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_3469",
@@ -230722,7 +230722,7 @@
     "id": "auto_14199",
     "sesso": "F",
     "name": "ERUM KARAUL KHAN",
-    "allevatore": "J. BENEDEK",
+    "allevatore": "K. STOEV",
     "proprietario": "",
     "paese": "BULGARIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
@@ -230736,7 +230736,7 @@
       "images/auto_14199.jpg",
       "images/auto_14199_2.jpg"
     ],
-    "lastModified": "2026-11-22"
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_14200",
