@@ -43220,9 +43220,9 @@
   {
     "id": "auto_2684",
     "sesso": "M",
-    "name": "CHEMP (ow. Andryuk)",
+    "name": "CHEMP (ow. Andreyuk)",
     "allevatore": "P. SLYUSAREV",
-    "proprietario": "V. ANDRYUK",
+    "proprietario": "V. ANDREYUK",
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "",
@@ -43231,7 +43231,8 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_2683",
     "madre": "auto_0618",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_2685",
