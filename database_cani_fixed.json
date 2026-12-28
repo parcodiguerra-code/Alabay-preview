@@ -234984,5 +234984,26 @@
       "images/auto_14425_2.jpg"
     ],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14426",
+    "sesso": "F",
+    "name": "MERLIN YASMIN GULI",
+    "allevatore": "I. TESLENKO",
+    "proprietario": "A. KASIMOV",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0357435",
+    "birth": "2017-11-28",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
+    "padre": "auto_14419",
+    "madre": "auto_8872",
+    "foto_list": [
+      "images/auto_14426.jpg",
+      "images/auto_14426_2.jpg",
+      "images/auto_14426_3.jpg"
+    ],
+    "lastModified": "2026-12-28"
   }
 ]
