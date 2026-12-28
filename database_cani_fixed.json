@@ -235139,5 +235139,28 @@
       "images/auto_14430_3.jpg"
     ],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14431",
+    "sesso": "F",
+    "name": "AK-GUL (PUHLYA) (ow. Kolobaeva)",
+    "allevatore": "E. VEDEHOVA",
+    "proprietario": "U. KOLOBAEVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE",
+    "tipo": "PUREBRED TURKMEN ALABAY",
+    "pedigree": "",
+    "birth": "2010-12-15",
+    "note": "",
+    "padre": "auto_3091",
+    "madre": "auto_4007",
+    "foto_list": [
+      "images/auto_14431.jpg",
+      "images/auto_14431_2.jpg",
+      "images/auto_14431_3.jpg",
+      "images/auto_14431_4.jpg",
+      "images/auto_14431_5.jpg"
+    ],
+    "lastModified": "2026-12-28"
   }
 ]
