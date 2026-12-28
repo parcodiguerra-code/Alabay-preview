@@ -93260,13 +93260,14 @@
     "proprietario": "T. KOBZEVA - A. ISLAEV",
     "paese": "RUSSIA",
     "tipo": "TURKMEN ALABAY",
-    "pedigree": "",
+    "pedigree": "RKF 4646962",
     "birth": "2016-11-01",
     "note": "",
     "colore": "ORANGE WITH WHITE",
     "padre": "auto_5756",
     "madre": "auto_5752",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_5758",
