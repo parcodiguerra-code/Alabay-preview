@@ -235098,5 +235098,22 @@
     "madre": "auto_5441",
     "foto_list": [],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14429",
+    "sesso": "F",
+    "name": "OLTYN (ow. Uvarov)",
+    "allevatore": "S. UVAROV",
+    "proprietario": "S. UVAROV",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH REDDISH",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 4761006",
+    "birth": "",
+    "note": "",
+    "padre": "auto_14427",
+    "madre": "auto_14428",
+    "foto_list": [],
+    "lastModified": "2026-12-28"
   }
 ]
