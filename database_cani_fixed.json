@@ -87760,13 +87760,14 @@
     "proprietario": "E. VEDEHOVA - M. SEGEN",
     "paese": "RUSSIA",
     "tipo": "PUREBRED TURKMEN ALABAY",
-    "pedigree": "",
+    "pedigree": "RKF 2979129",
     "birth": "2009-11-23",
-    "note": "[Creato automaticamente come madre]",
-    "colore": "WHITE WITH FAWN",
+    "note": "",
+    "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0107",
     "madre": "auto_0108",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-28"
   },
   {
     "id": "auto_5422",
