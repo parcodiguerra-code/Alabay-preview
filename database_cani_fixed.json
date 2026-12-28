@@ -93266,7 +93266,9 @@
     "colore": "ORANGE WITH WHITE",
     "padre": "auto_5756",
     "madre": "auto_5752",
-    "foto_list": [],
+    "foto_list": [
+      "images/auto_5757.jpg"
+    ],
     "lastModified": "2026-12-28"
   },
   {
