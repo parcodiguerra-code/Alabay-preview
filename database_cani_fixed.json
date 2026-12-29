@@ -109697,7 +109697,7 @@
   {
     "id": "auto_6773",
     "sesso": "M",
-    "name": "ISMATULLA VENEVITINSKIY KORDON",
+    "name": "VENEVITINSKIY KORDON ISMATULLA",
     "allevatore": "O. VENEVITINA",
     "proprietario": "O. VENEVITINA",
     "paese": "RUSSIA",
@@ -109708,7 +109708,8 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_5340",
     "madre": "auto_5736",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-29"
   },
   {
     "id": "auto_6774",
@@ -109736,7 +109737,7 @@
   {
     "id": "auto_6775",
     "sesso": "M",
-    "name": "FARHAD VENEVITINSKIY KORDON",
+    "name": "VENEVITINSKIY KORDON FARHAD",
     "allevatore": "O. VENEVITINA",
     "proprietario": "M. SEGEN",
     "paese": "RUSSIA",
@@ -109751,12 +109752,12 @@
       "images/auto_6775.jpg",
       "images/auto_6775_2.jpg"
     ],
-    "lastModified": "2026-12-03"
+    "lastModified": "2026-12-29"
   },
   {
     "id": "auto_6776",
     "sesso": "F",
-    "name": "FERGANA VENEVITINSKIY KORDON",
+    "name": "VENEVITINSKIY KORDON FERGANA",
     "allevatore": "O. VENEVITINA",
     "proprietario": "O. VENEVITINA - G. KOCHETOVA",
     "paese": "RUSSIA",
@@ -109767,7 +109768,8 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_6773",
     "madre": "auto_4531",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-29"
   },
   {
     "id": "auto_6777",
