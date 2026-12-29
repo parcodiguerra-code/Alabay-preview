@@ -130136,7 +130136,7 @@
   {
     "id": "auto_8034",
     "sesso": "F",
-    "name": "ATA HOSH ESIL (ow. Gunkina)",
+    "name": "ATA HOSH ESIL",
     "allevatore": "I. ONOPRIENKO",
     "proprietario": "N. GUNKINA",
     "paese": "RUSSIA",
@@ -130147,7 +130147,11 @@
     "colore": "WHITE WITH REDDISH",
     "padre": "auto_8033",
     "madre": "auto_8032",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8034.jpg",
+      "images/auto_8034_2.jpg"
+    ],
+    "lastModified": "2026-12-29"
   },
   {
     "id": "auto_8035",
