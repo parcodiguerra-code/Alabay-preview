@@ -64803,8 +64803,11 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_0069",
     "madre": "auto_0070",
-    "foto_list": [],
-    "lastModified": "2026-10-11"
+    "foto_list": [
+      "images/auto_4007.jpg",
+      "images/auto_4007_2.jpg"
+    ],
+    "lastModified": "2026-12-29"
   },
   {
     "id": "auto_4008",
