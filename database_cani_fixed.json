@@ -235215,5 +235215,24 @@
       "images/auto_14432_3.jpg"
     ],
     "lastModified": "2026-12-29"
+  },
+  {
+    "id": "auto_14433",
+    "sesso": "F",
+    "name": "KARAVAN ITI ELGIN",
+    "allevatore": "R. MESHAKINA",
+    "proprietario": "A. RAZUVAEV",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH FAWN AND LIGHT REDDISH",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "",
+    "note": "",
+    "padre": "auto_1106",
+    "madre": "auto_4811",
+    "foto_list": [
+      "images/auto_14433.jpg"
+    ],
+    "lastModified": "2026-12-29"
   }
 ]
