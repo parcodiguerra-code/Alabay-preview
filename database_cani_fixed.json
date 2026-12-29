@@ -235253,5 +235253,24 @@
       "images/auto_14434.jpg"
     ],
     "lastModified": "2026-12-29"
+  },
+  {
+    "id": "auto_14435",
+    "sesso": "M",
+    "name": "VENEVITINSKIY KORDON ZABAYDA",
+    "allevatore": "O. VENEVITINA",
+    "proprietario": "Z. NIKOLIC",
+    "paese": "RUSSIA",
+    "colore": "LIGHT FAWN WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 4047471",
+    "birth": "2014-02-01",
+    "note": "",
+    "padre": "auto_8033",
+    "madre": "auto_14434",
+    "foto_list": [
+      "images/auto_14435.jpg"
+    ],
+    "lastModified": "2026-12-29"
   }
 ]
