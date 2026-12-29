@@ -15173,9 +15173,10 @@
       "images/auto_0716.jpg",
       "images/auto_0716_2.jpg",
       "images/auto_0716_3.jpg",
-      "images/auto_0716_4.jpg"
+      "images/auto_0716_4.jpg",
+      "images/auto_0716_5.jpg"
     ],
-    "lastModified": "2026-12-11"
+    "lastModified": "2026-12-29"
   },
   {
     "id": "dog0906",
@@ -235270,6 +235271,23 @@
     "foto_list": [
       "images/auto_14435.jpg"
     ],
+    "lastModified": "2026-12-29"
+  },
+  {
+    "id": "auto_14436",
+    "sesso": "F",
+    "name": "ADA SAMUIL KAN",
+    "allevatore": "S. DIMITROV",
+    "proprietario": "",
+    "paese": "BULGARIA",
+    "tipo": "TURKMEN ALABAY",
+    "pedigree": "PK 23965/14",
+    "birth": "2013-11-10",
+    "note": "",
+    "colore": "WHITE",
+    "padre": "auto_0375",
+    "madre": "auto_0649",
+    "foto_list": [],
     "lastModified": "2026-12-29"
   }
 ]
