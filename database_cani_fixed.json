@@ -11833,9 +11833,9 @@
   {
     "id": "auto_0569",
     "sesso": "F",
-    "name": "DZHAMILYA (br. Yazov)",
+    "name": "DZHAMILYA (ow. Orazberdiyev)",
     "allevatore": "YAZOV",
-    "proprietario": "",
+    "proprietario": "C.B. ORAZBERDIYEV",
     "paese": "TURKMENISTAN",
     "tipo": "PUREBRED TURKMEN ALABAY",
     "pedigree": "",
@@ -11844,7 +11844,8 @@
     "colore": "",
     "padre": "auto_0085",
     "madre": "auto_0570",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-29"
   },
   {
     "id": "auto_0570",
