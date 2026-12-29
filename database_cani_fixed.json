@@ -235234,5 +235234,24 @@
       "images/auto_14433.jpg"
     ],
     "lastModified": "2026-12-29"
+  },
+  {
+    "id": "auto_14434",
+    "sesso": "F",
+    "name": "KARAVAN ITI LOLA DLYA TURKMEN KALA",
+    "allevatore": "A. RAZUVAEV",
+    "proprietario": "O. VENEVITINA",
+    "paese": "RUSSIA",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2606623",
+    "birth": "",
+    "note": "",
+    "padre": "auto_4026",
+    "madre": "auto_14433",
+    "foto_list": [
+      "images/auto_14434.jpg"
+    ],
+    "lastModified": "2026-12-29"
   }
 ]
