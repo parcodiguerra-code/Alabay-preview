@@ -235173,5 +235173,26 @@
       "images/auto_14431_5.jpg"
     ],
     "lastModified": "2026-12-28"
+  },
+  {
+    "id": "auto_14432",
+    "sesso": "F",
+    "name": "DAMIRA TYLLA ACHAR",
+    "allevatore": "I. DIGTYAR",
+    "proprietario": "I. DIGTYAR",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2022-11-13",
+    "note": "",
+    "padre": "auto_14366",
+    "madre": "auto_14357",
+    "foto_list": [
+      "images/auto_14432.jpg",
+      "images/auto_14432_2.jpg",
+      "images/auto_14432_3.jpg"
+    ],
+    "lastModified": "2026-12-29"
   }
 ]
