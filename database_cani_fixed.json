@@ -185630,7 +185630,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_5469",
     "madre": "dog1668",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_11403.jpg",
+      "images/auto_11403_2.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_11404",
