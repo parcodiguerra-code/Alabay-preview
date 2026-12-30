@@ -88673,7 +88673,10 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_1106",
     "madre": "dog1668",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5475.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_5476",
