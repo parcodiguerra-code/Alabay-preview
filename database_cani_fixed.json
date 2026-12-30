@@ -172463,7 +172463,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_8742",
     "madre": "auto_10581",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10582.jpg",
+      "images/auto_10582_2.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_10583",
