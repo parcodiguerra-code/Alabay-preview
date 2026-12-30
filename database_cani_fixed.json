@@ -235337,5 +235337,25 @@
     "madre": "auto_0649",
     "foto_list": [],
     "lastModified": "2026-12-29"
+  },
+  {
+    "id": "auto_14437",
+    "sesso": "M",
+    "name": "PALASH MATO",
+    "allevatore": "V. VOSKOBOYNIK",
+    "proprietario": "M. SHULIKA",
+    "paese": "UKRAINE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "439-03265/2011 REG. UKF",
+    "birth": "2011-09-01",
+    "note": "",
+    "colore": "WHITE WITH BLACK",
+    "padre": "auto_4890",
+    "madre": "auto_5043",
+    "foto_list": [
+      "images/auto_14437.jpg",
+      "images/auto_14437_2.jpg"
+    ],
+    "lastModified": "2026-12-30"
   }
 ]
