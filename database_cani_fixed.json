@@ -27116,7 +27116,13 @@
     "colore": "WHITE WITH LIGHT FAWN",
     "padre": "auto_1106",
     "madre": "dog1665",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1666.jpg",
+      "images/dog1666_2.jpg",
+      "images/dog1666_3.jpg",
+      "images/dog1666_4.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_1188",
