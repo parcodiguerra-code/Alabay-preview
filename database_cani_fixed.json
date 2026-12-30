@@ -115666,7 +115666,10 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_7131",
     "madre": "auto_7136",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7135.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_7136",
