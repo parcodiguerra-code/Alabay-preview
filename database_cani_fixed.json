@@ -24339,7 +24339,13 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "dog1067",
     "madre": "dog1480",
-    "foto_list": []
+    "foto_list": [
+      "images/dog1481.jpg",
+      "images/dog1481_2.jpg",
+      "images/dog1481_3.jpg",
+      "images/dog1481_4.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_1097",
