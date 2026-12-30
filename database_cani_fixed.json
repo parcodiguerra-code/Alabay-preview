@@ -171856,7 +171856,14 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_10404",
     "madre": "auto_7968",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10539.jpg",
+      "images/auto_10539_2.jpg",
+      "images/auto_10539_3.jpg",
+      "images/auto_10539_4.jpg",
+      "images/auto_10539_5.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_10540",
