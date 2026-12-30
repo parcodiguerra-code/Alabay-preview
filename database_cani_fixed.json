@@ -129208,7 +129208,12 @@
     "colore": "BLACK WITH WHITE AND LIGHT FAWN",
     "padre": "dog1604",
     "madre": "auto_7974",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7973.jpg",
+      "images/auto_7973_2.jpg",
+      "images/auto_7973_3.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_7972",
