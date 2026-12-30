@@ -24439,7 +24439,10 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "dog1481",
     "madre": "auto_0820",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_1100.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_1101",
