@@ -88702,7 +88702,10 @@
     "colore": "LIGHT FAWN WITH WHITE",
     "padre": "auto_2400",
     "madre": "auto_5475",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5476.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_5477",
