@@ -136780,7 +136780,14 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_7635",
     "madre": "auto_8444",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_8445.jpg",
+      "images/auto_8445_2.jpg",
+      "images/auto_8445_3.jpg",
+      "images/auto_8445_4.jpg",
+      "images/auto_8445_5.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_8446",
