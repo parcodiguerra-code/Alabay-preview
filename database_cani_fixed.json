@@ -123810,7 +123810,11 @@
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_3032",
     "madre": "auto_2094",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7635.jpg",
+      "images/auto_7635_2.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_7636",
