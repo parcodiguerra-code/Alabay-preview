@@ -79057,13 +79057,14 @@
     "proprietario": "O. SOKOLOVSKIY",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "439-01328/2008",
+    "pedigree": "439-01328/2008 REG. UKF",
     "birth": "",
     "note": "",
     "colore": "BLACK WITH WHITE",
     "padre": "auto_4197",
     "madre": "dog0530",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_4891",
@@ -81617,13 +81618,14 @@
     "proprietario": "V. VOSKOBOYNIK",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "439-03000/2010",
+    "pedigree": "439-03000/2010 REG. UKF",
     "birth": "2008-01-04",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_0442",
     "madre": "auto_4196",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_5044",
@@ -132816,13 +132818,14 @@
     "proprietario": "D. APOSTOLOV",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "439-03267/2012",
+    "pedigree": "439-03267/2012 REG. UKF",
     "birth": "2011-09-01",
     "note": "",
     "colore": "WHITE WITH BLACK",
     "padre": "auto_4890",
     "madre": "auto_5043",
-    "foto_list": []
+    "foto_list": [],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_8204",
