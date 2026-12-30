@@ -36826,8 +36826,14 @@
     "colore": "WHITE",
     "padre": "auto_2276",
     "madre": "auto_2282",
-    "foto_list": [],
-    "lastModified": "2026-10-11"
+    "foto_list": [
+      "images/auto_2281.jpg",
+      "images/auto_2281_2.jpg",
+      "images/auto_2281_3.jpg",
+      "images/auto_2281_4.jpg",
+      "images/auto_2281_5.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_2282",
