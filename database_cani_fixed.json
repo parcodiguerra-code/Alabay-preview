@@ -67907,7 +67907,13 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_3350",
     "madre": "auto_2237",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_4197.jpg",
+      "images/auto_4197_2.jpg",
+      "images/auto_4197_3.jpg",
+      "images/auto_4197_4.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_4198",
