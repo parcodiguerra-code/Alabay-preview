@@ -36880,7 +36880,10 @@
     "colore": "WHITE WITH LIGHT ORANGE",
     "padre": "auto_2287",
     "madre": "auto_2288",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_2284.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_2285",
