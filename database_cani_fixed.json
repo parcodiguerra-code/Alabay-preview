@@ -61648,7 +61648,13 @@
     "colore": "WHITE WITH ORANGE",
     "padre": "auto_0474",
     "madre": "auto_0063",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3808.jpg",
+      "images/auto_3808_2.jpg",
+      "images/auto_3808_3.jpg",
+      "images/auto_3808_4.jpg"
+    ],
+    "lastModified": "2026-12-30"
   },
   {
     "id": "auto_3809",
