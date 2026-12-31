@@ -235442,5 +235442,24 @@
       "images/auto_14437_2.jpg"
     ],
     "lastModified": "2026-12-30"
+  },
+  {
+    "id": "auto_14438",
+    "sesso": "F",
+    "name": "BLESK URALA CHYPAR ZURYAT",
+    "allevatore": "N. KOKOREV",
+    "proprietario": "L. KOSTINA",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1388481",
+    "birth": "",
+    "note": "",
+    "colore": "LIGHT REDDISH WITH WHITE",
+    "padre": "auto_1397",
+    "madre": "auto_10090",
+    "foto_list": [
+      "images/auto_14438.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
