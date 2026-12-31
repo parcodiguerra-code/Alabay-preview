@@ -182743,8 +182743,10 @@
     "colore": "WHITE WITH LIGHT REDDISH",
     "padre": "auto_8501",
     "madre": "auto_11218",
-    "foto_list": [],
-    "lastModified": "2026-12-23"
+    "foto_list": [
+      "images/auto_11219.jpg"
+    ],
+    "lastModified": "2026-12-31"
   },
   {
     "id": "auto_11220",
