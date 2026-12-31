@@ -235493,5 +235493,26 @@
       "images/auto_14439_3.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14440",
+    "sesso": "F",
+    "name": "ESHKH ALMIDA",
+    "allevatore": "L. KOSTINA",
+    "proprietario": "M. TERPUGOVA",
+    "paese": "RUSSIA",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1809312",
+    "birth": "2005-10-15",
+    "note": "",
+    "colore": "TIGER STRIPES WITH WHITE AND BLACK",
+    "padre": "auto_5629",
+    "madre": "auto_14438",
+    "foto_list": [
+      "images/auto_14440.jpg",
+      "images/auto_14440_2.jpg",
+      "images/auto_14440_3.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
