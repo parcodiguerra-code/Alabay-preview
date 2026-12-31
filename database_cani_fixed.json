@@ -235472,5 +235472,26 @@
       "images/auto_14438.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14439",
+    "sesso": "F",
+    "name": "ESHKH ARDA",
+    "allevatore": "L. KOSTINA",
+    "proprietario": "V. KOROPETS",
+    "paese": "RUSSIA",
+    "colore": "TIGER STRIPES WITH WHITE AND BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2005-10-15",
+    "note": "",
+    "padre": "auto_5629",
+    "madre": "auto_14438",
+    "foto_list": [
+      "images/auto_14439.jpg",
+      "images/auto_14439_2.jpg",
+      "images/auto_14439_3.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
