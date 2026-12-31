@@ -126543,7 +126543,11 @@
     "colore": "BLACK WITH WHITE",
     "padre": "auto_5510",
     "madre": "auto_7802",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_7803.jpg",
+      "images/auto_7803_2.jpg"
+    ],
+    "lastModified": "2026-12-31"
   },
   {
     "id": "auto_7804",
