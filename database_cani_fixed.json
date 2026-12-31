@@ -33810,7 +33810,7 @@
     "paese": "RUSSIA",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "RFK 1265163",
-    "birth": "2004-01-12",
+    "birth": "2002-01-29",
     "note": "",
     "colore": "REDDISH WITH WHITE",
     "padre": "auto_2081",
@@ -235628,6 +235628,23 @@
       "images/auto_14445_4.jpg",
       "images/auto_14445_5.jpg"
     ],
+    "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14446",
+    "sesso": "F",
+    "name": "BAKYRA LEFRED",
+    "allevatore": "E. VOPLAKAL",
+    "proprietario": "P. KUCERA",
+    "paese": "CZECH REPUBLIC",
+    "colore": "REDDISH WITH WHITE AND BLACK",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "CMKU/SAO/2199/04",
+    "birth": "2004-11-12",
+    "note": "",
+    "padre": "auto_2083",
+    "madre": "auto_7179",
+    "foto_list": [],
     "lastModified": "2026-12-31"
   }
 ]
