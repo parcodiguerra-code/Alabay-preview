@@ -235586,5 +235586,25 @@
       "images/auto_14443_4.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14444",
+    "sesso": "F",
+    "name": "SHAHEN SHAH-KARA RIANNA ARASSA KAN",
+    "allevatore": "E. BILINETS",
+    "proprietario": "E. BILINETS",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0444626",
+    "birth": "2019-11-15",
+    "note": "",
+    "padre": "auto_14410",
+    "madre": "auto_10475",
+    "foto_list": [
+      "images/auto_14444.jpg",
+      "images/auto_14444_2.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
