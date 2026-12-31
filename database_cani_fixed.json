@@ -235606,5 +235606,28 @@
       "images/auto_14444_2.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14445",
+    "sesso": "F",
+    "name": "SHAHEN SHAH-KARA SONATA",
+    "allevatore": "E. BILINETS",
+    "proprietario": "E. BILINETS",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "UKU 0613130",
+    "birth": "2023-11-25",
+    "note": "",
+    "padre": "auto_11217",
+    "madre": "auto_14444",
+    "foto_list": [
+      "images/auto_14445.jpg",
+      "images/auto_14445_2.jpg",
+      "images/auto_14445_3.jpg",
+      "images/auto_14445_4.jpg",
+      "images/auto_14445_5.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
