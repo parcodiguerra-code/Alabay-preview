@@ -62537,7 +62537,7 @@
   {
     "id": "auto_3862",
     "sesso": "M",
-    "name": "SHER AZHDAR HARAKS YURT",
+    "name": "SHER-ASHDAR HARAKS YURT",
     "allevatore": "A. NAUMENKO",
     "proprietario": "S. PANCHENKO",
     "paese": "UKRAINE",
@@ -62548,7 +62548,14 @@
     "colore": "DARK FAWN WITH LIGHT FAWN",
     "padre": "auto_0449",
     "madre": "auto_3861",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3862.jpg",
+      "images/auto_3862_2.jpg",
+      "images/auto_3862_3.jpg",
+      "images/auto_3862_4.jpg",
+      "images/auto_3862_5.jpg"
+    ],
+    "lastModified": "2026-12-31"
   },
   {
     "id": "auto_3863",
