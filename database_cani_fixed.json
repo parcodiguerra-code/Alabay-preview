@@ -91190,7 +91190,12 @@
     "colore": "WHITE WITH BLACK",
     "padre": "auto_2436",
     "madre": "auto_3644",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_5629.jpg",
+      "images/auto_5629_2.jpg",
+      "images/auto_5629_3.jpg"
+    ],
+    "lastModified": "2026-12-31"
   },
   {
     "id": "auto_5630",
