@@ -178967,7 +178967,10 @@
     "colore": "WHITE WITH LIGHT REDDISH",
     "padre": "auto_5485",
     "madre": "auto_3909",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_10980.jpg"
+    ],
+    "lastModified": "2026-12-31"
   },
   {
     "id": "auto_10981",
