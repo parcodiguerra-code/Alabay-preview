@@ -235518,5 +235518,25 @@
       "images/auto_14440_3.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14441",
+    "sesso": "M",
+    "name": "SHEMAL KARA YULDYZ",
+    "allevatore": "V. KOROPETS",
+    "proprietario": "",
+    "paese": "UKRAINE",
+    "colore": "BLACK WITH WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "",
+    "birth": "2007-09-19",
+    "note": "",
+    "padre": "auto_7803",
+    "madre": "auto_14439",
+    "foto_list": [
+      "images/auto_14441.jpg",
+      "images/auto_14441_2.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
