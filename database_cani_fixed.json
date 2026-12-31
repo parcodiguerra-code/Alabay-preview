@@ -235538,5 +235538,25 @@
       "images/auto_14441_2.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14442",
+    "sesso": "F",
+    "name": "EKSPO MARGARET'S TAGMA",
+    "allevatore": "M. TERPUGOVA",
+    "proprietario": "M. TERPUGOVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 2365092",
+    "birth": "2018-11-10",
+    "note": "",
+    "padre": "auto_0443",
+    "madre": "auto_14440",
+    "foto_list": [
+      "images/auto_14442.jpg",
+      "images/auto_14442_2.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
