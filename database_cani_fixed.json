@@ -235558,5 +235558,27 @@
       "images/auto_14442_2.jpg"
     ],
     "lastModified": "2026-12-31"
+  },
+  {
+    "id": "auto_14443",
+    "sesso": "F",
+    "name": "AYSHIK DLYA ESHKH",
+    "allevatore": "L. KOSTINA",
+    "proprietario": "E. SHLYUTOVA",
+    "paese": "RUSSIA",
+    "colore": "WHITE WITH TIGER STRIPES",
+    "tipo": "CENTRAL ASIAN SHEPHERD DOG",
+    "pedigree": "RKF 1996217",
+    "birth": "",
+    "note": "",
+    "padre": "auto_5629",
+    "madre": "auto_8407",
+    "foto_list": [
+      "images/auto_14443.jpg",
+      "images/auto_14443_2.jpg",
+      "images/auto_14443_3.jpg",
+      "images/auto_14443_4.jpg"
+    ],
+    "lastModified": "2026-12-31"
   }
 ]
