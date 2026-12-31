@@ -62565,13 +62565,20 @@
     "proprietario": "S. PANCHENKO",
     "paese": "UKRAINE",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
-    "pedigree": "",
+    "pedigree": "UKU R 00062006",
     "birth": "2002-03-15",
     "note": "",
     "colore": "WHITE WITH FAWN",
     "padre": "auto_3862",
     "madre": "auto_3420",
-    "foto_list": []
+    "foto_list": [
+      "images/auto_3863.jpg",
+      "images/auto_3863_2.jpg",
+      "images/auto_3863_3.jpg",
+      "images/auto_3863_4.jpg",
+      "images/auto_3863_5.jpg"
+    ],
+    "lastModified": "2026-12-31"
   },
   {
     "id": "auto_3864",
