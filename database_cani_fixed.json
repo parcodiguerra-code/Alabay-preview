@@ -235638,14 +235638,20 @@
     "allevatore": "E. VOPLAKAL",
     "proprietario": "P. KUCERA",
     "paese": "CZECH REPUBLIC",
-    "colore": "REDDISH WITH WHITE AND BLACK",
     "tipo": "CENTRAL ASIAN SHEPHERD DOG",
     "pedigree": "CMKU/SAO/2199/04",
     "birth": "2004-11-12",
     "note": "",
+    "colore": "REDDISH WITH WHITE AND BLACK",
     "padre": "auto_2083",
     "madre": "auto_7179",
-    "foto_list": [],
-    "lastModified": "2026-12-31"
+    "foto_list": [
+      "images/auto_14446.jpg",
+      "images/auto_14446_2.jpg",
+      "images/auto_14446_3.jpg",
+      "images/auto_14446_4.jpg",
+      "images/auto_14446_5.jpg"
+    ],
+    "lastModified": "2027-01-01"
   }
 ]
